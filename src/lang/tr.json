@@ -1,0 +1,1167 @@
+{
+ "name": "Türkçe",
+ "plural": "one other",
+ "ui": {
+  "lede": "{phone} için adım adım kamera ayarları",
+  "search": "Tarif ara",
+  "search.short": "Ara",
+  "search.ph": "Ara: gün batımı, köpek, doğum günü…",
+  "q.what": "Ne çekiyorsunuz?",
+  "c.special": "iPhone'uma özel",
+  "q.when": "Ne zaman?",
+  "now": "Şimdi",
+  "clear": "Temizle",
+  "tab.recipes": "Tarifler",
+  "tab.saved": "Kaydedilen",
+  "tab.settings": "Ayarlar",
+  "nav": "Bölümler",
+  "skip": "Tariflere geç",
+  "filters": "Filtreler",
+  "count": "{n} tarif|{n} tarif",
+  "fine": "Apple'ın iOS 27 Kamera sayfaları ve incelemelerle karşılaştırılarak denetlendi, Ekim 2026. Değerler birer başlangıç noktasıdır.",
+  "version": "Sürüm {v}.",
+  "about.privacy": "Gizlilik Politikası",
+  "about.help": "Yardım ve iletişim",
+  "about.sources": "Ayarlar nereden geliyor",
+  "set.phone": "iPhone'um",
+  "set.text": "Metin Boyutu",
+  "text.about": "Bu yazı rahat okunana kadar sürgüyü sürükleyin.",
+  "text.larger": "Daha Büyük Erişilebilirlik Boyutları",
+  "text.bold": "Kalın Metin",
+  "set.look": "Görünüm",
+  "set.about": "Hakkında",
+  "set.lang": "Dil",
+  "lang.auto": "Otomatik",
+  "look.system": "Sistem",
+  "look.light": "Açık",
+  "look.dark": "Koyu",
+  "phone.title": "Hangi iPhone'unuz var?",
+  "phone.hint": "Emin değil misiniz? Ayarlar › Genel › Hakkında'yı açın ve Model Adı'na bakın.",
+  "phone.why": "Her tarif bu iPhone'a göre uyarlanır.",
+  "phone.other": "Listede yok mu? Arkada bir kamera varsa iPhone 16e'yi, iki varsa iPhone 15'i, üç varsa iPhone 15 Pro'yu seçin.",
+  "phone.assumed": "iPhone'unuzu seçene kadar adımlar {dev} içindir.",
+  "phone.pick": "Seç",
+  "phone.auto": "Otomatik · {phone}",
+  "phone.all": "Tüm modelleri göster",
+  "phone.not": "Adımlar {dev} içindir, bu iPhone için değil.",
+  "c.people": "İnsanlar",
+  "c.kids": "Çocuklar",
+  "c.pets": "Evcil hayvan",
+  "c.landscape": "Manzaralar",
+  "c.street": "Sokak",
+  "c.architecture": "Binalar",
+  "c.food": "Yemek",
+  "c.product": "Ürün",
+  "c.detail": "Yakın çekimler",
+  "c.sky": "Gökyüzü ve gün batımı",
+  "c.action": "Spor ve hareket",
+  "c.events": "Parti ve etkinlikler",
+  "c.interiors": "İç mekânlar",
+  "c.day": "Gündüz",
+  "c.golden": "Gün doğumu ve batımı",
+  "c.blue": "Alacakaranlık",
+  "c.night": "Gece",
+  "c.backlight": "Ters ışık",
+  "c.hardsun": "Sert güneş",
+  "c.soft": "Yumuşak",
+  "c.lowlight": "Az ışık",
+  "c.artificial": "Yapay",
+  "c.neon": "Neon",
+  "c.photo": "Fotoğraf",
+  "c.video": "Video",
+  "c.city": "Şehir",
+  "c.coast": "Sahil",
+  "c.mountain": "Dağ",
+  "c.forest": "Orman",
+  "c.desert": "Çöl",
+  "c.snowfield": "Karlı arazi",
+  "c.indoor": "Kapalı alan",
+  "c.clear": "Açık",
+  "c.cloudy": "Bulutlu",
+  "c.rain": "Yağmur",
+  "c.fog": "Sis",
+  "c.snow": "Kar",
+  "c.modern": "Modern",
+  "c.retro": "Retro",
+  "kw.people": "kişi insan insanlar portre yüz aile arkadaş arkadaşlar çift sevgili selfie özçekim grup anneanne babaanne dede nine büyükanne büyükbaba anne baba ebeveyn profil vesikalık takım ekip kalabalık ayna",
+  "kw.kids": "çocuk çocuklar bebek bebekler yenidoğan torun torunlar oğlum kızım evlat yeğen doğum günü aile okul oyuncak oyuncaklar çocuğu bebeği",
+  "kw.pets": "evcil hayvan hayvanlar köpek köpekler kedi kediler yavru kuş tavşan patili atlar kedicik pisi köpeği",
+  "kw.food": "yemek yemekler sofra kahvaltı restoran lokanta tabak pasta kek tatlı kahve çay içecek pizza şarap kokteyl meyve sebze piknik",
+  "kw.landscape": "doğa manzara manzaralar görünüm bahçe park gezi seyahat tatil yürüyüş göl deniz plaj sahil dağ orman sonbahar yaz nehir ırmak kamp kampçılık",
+  "kw.sky": "gün batımı günbatımı gün doğumu yıldız yıldızlar ay dolunay havai fişek aurora kuzey ışıkları bulut bulutlar gökkuşağı tutulma samanyolu galaksi astrofotoğrafçılık astrofotoğraf",
+  "kw.events": "parti partiler düğün nişan doğum günü konser festival kutlama kutlamalar bayram davet yılbaşı mezuniyet noel cadılar halloween yıldönümü dans tiyatro ramazan kurban şeker iftar kına sünnet söz nikah nevruz hıdrellez kandil cumhuriyet",
+  "kw.action": "spor maç oyun futbol basketbol voleybol tenis koşu yarış hızlı hareket hareketli yüzme havuz",
+  "kw.detail": "yakın çekim makro çiçek çiçekler böcek böcekler mücevher takı yüzük küçük minik ufak kelebek bitki bitkiler ayçiçeği lale laleler çiçeklenme",
+  "kw.street": "şehir şehirler kent kasaba sokaklar cadde yürüyüş gezinti çarşı mahalle pazar alışveriş",
+  "kw.architecture": "bina binalar ev evler cami kilise köprü kule kuleler siluet gökdelen saray kale yapı",
+  "kw.interiors": "oda odalar ev daire salon mutfak yatak odası banyo iç mekân dekorasyon",
+  "kw.product": "satış satmak satılık ürün ürünler eşya eşyalar nesne obje ilan mağaza dükkân ikinci el",
+  "kw.day": "sabah öğle öğlen öğleden sonra gün ışığı güneşli gündüz aydınlık",
+  "kw.golden": "gün batımı günbatımı gün doğumu akşam akşamüstü sabah sıcak",
+  "kw.blue": "alacakaranlık akşam karanlığı akşamüstü şafak tan seher erken sabah",
+  "kw.night": "karanlık akşam ışıklar gece ışıkları lamba lambalar loş geceleyin fener",
+  "kw.retro": "vintage eski nostalji nostaljik film analog eskitme klasik estetik",
+  "kw.video": "film klip klipler kayıt kaydetmek çekim vlog videolar",
+  "kw.snow": "kış buz don donmuş kayak kardan",
+  "kw.coast": "okyanus kıyı sahil deniz dalga dalgalar sörf liman plaj kumsal koy iskele",
+  "kw.indoor": "ev evde içeride oda odası salon oturma yatak mutfak daire apartman",
+  "kw.tele": "telefoto tele",
+  "kw.wide": "ultra geniş",
+  "kw.skip": "fotoğraf fotoğrafı fotoğrafları fotoğrafçılık resim resmi resimler çek çekmek çekimi nasıl iyi güzel fikir fikirler ipucu ipuçları ayar ayarlar ayarları kamera iphone için ile bir benim mod modu çekilir çekerim çekebilirim",
+  "kw.m.Portrait": "portre bulanık arka plan arkaplan bokeh flu diyafram",
+  "kw.m.Video": "video videolar film klip kayıt çekim",
+  "kw.m.Cinematic": "sinematik sinema film odak netlik bulanık",
+  "kw.m.Slo-mo": "ağır çekim yavaş hareket slow motion slowmo",
+  "kw.m.Time-lapse": "hızlandırılmış timelapse time lapse hızlı ileri sarma",
+  "kw.m.Pano": "pano panorama panoramik geniş manzara",
+  "kw.m.Selfie": "selfie selfi özçekim ön kamera",
+  "empty.saved": "Henüz kaydedilen bir şey yok. Bir tarifi açın ve Kaydet'e dokunun ya da kendi tarifinizi yapmak için Yeni tarif'e dokunun.",
+  "search.near": "Tam eşleşme yok. Bunlar yakın:",
+  "search.close": "Bunlar yakın:",
+  "empty.all": "Eşleşen tarif yok. Yazımı kontrol edin ya da aile, bahçe veya doğum günü gibi daha basit bir kelime deneyin.",
+  "empty.choice": "Bu seçimlerle eşleşen tarif yok. Hepsini görmek için Temizle'ye dokunun.",
+  "empty.special": "iPhone'unuza özel tariflerden hiçbiri bu seçime uymuyor.",
+  "empty.choiceOne": "Seçtiklerinizle birlikte {what} seçeneğine uyan tarif yok.",
+  "now.day": "Şu an gündüz. Gün batımı ışığının başlangıcı: {t}.",
+  "now.night": "Şu an gece. Şafağın başlangıcı: {t}.",
+  "now.sunrise": "{t} saatine kadar gün doğumu ışığı var.",
+  "now.sunset": "{t} saatine kadar gün batımı ışığı var.",
+  "now.dawn": "{t} saatine kadar şafak.",
+  "now.dusk": "{t} saatine kadar alacakaranlık.",
+  "now.about": "yaklaşık {t}",
+  "m.Photo": "Fotoğraf",
+  "m.Portrait": "Portre",
+  "m.Video": "Video",
+  "m.Cinematic": "Sinematik",
+  "m.Slo-mo": "Ağır Çekim",
+  "m.Time-lapse": "Hızlandırılmış",
+  "m.Pano": "Pano",
+  "m.Selfie": "Selfie",
+  "mine.tag": "Benim",
+  "v.off": "Kapalı",
+  "v.on": "Açık",
+  "v.auto": "Oto",
+  "v.max": "Maks.",
+  "saved.aria": "Kaydedildi",
+  "mix.standard": "Standart",
+  "mix.inframe": "Kadraj İçi",
+  "mix.studio": "Stüdyo",
+  "mix.cinematic": "Sinematik",
+  "wb.auto": "AWB (otomatik)",
+  "wb.tungsten": "Tungsten",
+  "wb.fluorescent": "Floresan",
+  "wb.daylight": "Gün Işığı",
+  "wb.cloudy": "Bulutlu",
+  "wb.shade": "Gölge",
+  "tex.none": "Standart",
+  "tex.soft": "Yumuşak Cilt",
+  "tex.glow": "Işıltı",
+  "tex.film": "Film",
+  "s.Standard": "Standart",
+  "s.Amber": "Kehribar",
+  "s.Gold": "Altın",
+  "s.Rose Gold": "Roze Altın",
+  "s.Neutral": "Nötr",
+  "s.Cool Rose": "Soğuk Roze",
+  "s.Bright": "Parlak",
+  "s.Vibrant": "Canlı",
+  "s.Natural": "Doğal",
+  "s.Luminous": "Işıltılı",
+  "s.Dramatic": "Dramatik",
+  "s.Quiet": "Sakin",
+  "s.Cozy": "Sıcacık",
+  "s.Ethereal": "Eterik",
+  "s.Muted B&W": "Soluk S&B",
+  "s.Stark B&W": "Sert S&B",
+  "s.Rich Contrast": "Zengin Kontrast",
+  "s.Warm": "Sıcak",
+  "s.Cool": "Soğuk",
+  "pl.Natural": "Doğal Işık",
+  "pl.Studio": "Stüdyo Işığı",
+  "pl.Contour": "Kontur Işığı",
+  "pl.Stage": "Sahne Işığı",
+  "pl.Stage Mono": "Mono Sahne Işığı",
+  "pl.High-Key Mono": "Mono High-Key Işığı",
+  "n.noCenterStage": "{dev} modelinde Center Stage özellikli ön kamera yok. Telefonu daha uzakta tutun ya da bir yüzeye koyup arka kamerayı 10 s zamanlayıcıyla kullanın.",
+  "n.noLens": "{dev} modelinde {want} lens yok. {lens} kullanın ve {how}.",
+  "n.closer": "biraz yaklaşın ya da sonra kırpın",
+  "n.back": "mümkünse kadraja daha çok şey sığsın diye biraz geri çekilin",
+  "n.noRaw": "ProRAW yalnızca Pro modellerde var, bu yüzden bu tarif HEIF Max (48 MP) kullanır.",
+  "n.noMacro": "Makro için Ultra Geniş kamera gerekir ve {dev} modelinde bu kamera yok. Biraz daha uzaktan 2x ile çekip kırpın.",
+  "n.noMacroAF": "{dev} modelindeki Ultra Geniş kamera yakından odaklanamaz, bu yüzden makro yok. Biraz daha uzaktan 2x ile çekip kırpın.",
+  "n.lens12": "{dev} modelinde {lens} fotoğrafları 12 MP olarak kaydeder; bu yüzden orada 48 MP sunulmaz.",
+  "n.noAction": "{dev} modelinde Aksiyon modu yok. 4K 60 fps kaydedin ve telefonu iki elinizle tutun.",
+  "n.no120": "{dev} modeli 4K videoyu en fazla 60 fps ile kaydeder, bu yüzden bu tarif 4K 60 fps kullanır.",
+  "n.crop12": "2x ve 8x, 12 MP olarak kaydedilen kırpmalardır; bu yüzden orada 48 MP sunulmaz.",
+  "n.noRaw12": "ProRAW yalnızca Pro modellerde var, bu yüzden bu tarif normal bir 24 MP fotoğraf kaydeder.",
+  "n.noRawAt12": "ProRAW yalnızca Pro modellerde var, bu yüzden bu tarif normal bir 12 MP fotoğraf kaydeder.",
+  "n.crop35": "{mm} mm görünümü için fotoğrafı Fotoğraflar'da biraz kırpın.",
+  "n.cineIf": "Kamera uygulamanızda Sinematik mod yoksa bunun yerine Video modunda 4K · 30 fps kaydedin.",
+  "n.slo120": "{dev} modelinde Ağır Çekim için yalnızca 120 fps varsa onu kullanın.",
+  "n.noPro1": "{what}: yalnızca iPhone 18 Pro'da. {dev} bunu otomatik olarak ayarlar.",
+  "n.noTex": "Doku yalnızca iPhone 18 Pro ve iPhone Duo'da var, bu yüzden {dev} modelinde fotoğraflar doku olmadan çekilir.",
+  "n.oldStyle": "{dev} modelinde Fotografik Stiller'in önceki nesli var ve bu görünüm onlarla tam olarak elde edilemez. Adımlar size olabildiğince yakın bir sonuç verir.",
+  "n.bw": "Siyah beyaz için renkli çekin, ardından Fotoğraflar'da Düzenle › Filtreler'e dokunun ve Mono ya da Noir filtresini seçin.",
+  "n.12mp": "48 MP, {why} açıkken kullanılamaz; bu yüzden kamera bu fotoğrafı daha düşük çözünürlükte kaydeder.",
+  "n.nightMode": "Gece modu",
+  "n.flash": "flaş",
+  "n.macro": "makro",
+  "n.and": " ve ",
+  "n.live24": "Live Photo'lar en fazla 24 MP olarak kaydedilir. Tam 48 MP için Live'ı kapatın.",
+  "n.nightPortrait": "{dev} modelinde Portre modunda Gece modu yok. Loş ışıkta Gece moduyla Fotoğraf modunu kullanın ya da bir lamba ekleyin.",
+  "n.ppl": "{dev} modelinde Portre modu yalnızca insanlarla çalışır; bu yüzden burada 2x ile Fotoğraf modu kullanılır. Daha yumuşak bir arka plan için çektiğiniz şeyin arkasında boşluk bırakın.",
+  "n.noCine": "{dev} modelinde Sinematik mod yok, bu yüzden bu tarif {v} ile normal video kaydeder. Arka planı bulanıklaştırmak için fotoğraflarda Portre modunu kullanın.",
+  "n.cineMax": "{dev} modelinde Sinematik mod en fazla {v} kaydeder, bu yüzden bu tarif {v} kullanır.",
+  "n.noSlo4k": "{dev} modelinde 4K Ağır Çekim yok, bu yüzden bu tarif 240 fps ile 1080p kaydeder.",
+  "n.noDual": "{dev} modelinde Çift Çekim yok, bu yüzden bu tarif yalnızca arka kamerayla kayıt yapar.",
+  "n.noFold": "{dev} modelinde dış ekran yok, bu yüzden arka kameralar size bakarken kadrajı gösteremez. Adımları izleyin, telefonu bir yere koyun, Zamanlayıcı adımında 3 s yerine 10 s seçin ve kadraja girin; ya da sadece ön kamerayı kullanın.",
+  "setup": "Başlamadan önce: bunu Ayarlar uygulamasında bir kez yapın",
+  "su.raw48": "Ayarlar › Kamera › Formatlar: ProRAW ve Çözünürlük Denetimi'ni açın ve Pro Saptanmış ayarını ProRAW Max yapın.",
+  "su.raw12": "Ayarlar › Kamera › Formatlar: ProRAW ve Çözünürlük Denetimi'ni açın ve Pro Saptanmış ayarını ProRAW 12 MP yapın.",
+  "su.heifPro": "Ayarlar › Kamera › Formatlar: ProRAW ve Çözünürlük Denetimi'ni açın ve Pro Saptanmış ayarını HEIF Max yapın.",
+  "su.heif": "Ayarlar › Kamera › Formatlar: Çözünürlük Denetimi'ni açın.",
+  "st.lenses": "Ayarlar › Kamera › Fusion Kamera › Ek Lensler: 28 mm ve 35 mm'yi açın (Fotoğraf Modu 24 MP olmalı).",
+  "st.lensesMain": "Ayarlar › Kamera › Ana Kamera › Ek Lensler: 28 mm ve 35 mm'yi açın (Fotoğraf Modu 24 MP olmalı).",
+  "st.grid": "Ayarlar › Kamera: Izgara'yı ve Düzey'i açın.",
+  "st.stab": "Ayarlar › Kamera › Video Kaydı: Geliştirilmiş Sabitleme'yi açın (görüntüyü biraz kırpar).",
+  "st.openSelfie": "Kamera'yı Fotoğraf modunda açın ve ön kameraya geçin.",
+  "st.openSelfieDuo": "iPhone Duo'yu kapatın ve dış ekranda Kamera'yı açın, Fotoğraf modunu seçin ve ön kameraya geçin.",
+  "st.flip": "iPhone Duo'yu açın ve arka kameralar size bakacak şekilde çevirin, sonra Outer Display Options'a dokunun ve kamera görüntüsünü dış ekrana taşıyın.",
+  "st.open": "Kamera'yı açın ve {mode} modunu seçin.",
+  "st.centerStage": "Ön kamera görüntüsünde Center Stage düğmesine dokunun; Otomatik Büyütme'yi ve Otomatik Döndürme'yi açın.",
+  "st.tap2": "{lens} düğmesine dokunun.",
+  "st.tapCycle2": "{lens} görünene kadar 1x'e dokunun.",
+  "st.macro": "Birkaç santimetre yaklaşın. Çiçek simgesi görünürse açık bırakın.",
+  "st.rawOn": "Ekranın üst kısmında HEIC'e (veya JPEG'e), sonra RAW'a dokunun. Bulamazsanız önce “Başlamadan önce” bölümündeki ayarı yapın.",
+  "st.heifOn": "Ekranın üst kısmında HEIC'e (veya JPEG'e) dokunun, sonra 48 MP (HEIF Max) seçeneğini seçin. Bulamazsanız önce “Başlamadan önce” bölümündeki ayarı yapın.",
+  "st.depth": "Derinlik'e (veya Diyafram'a) dokunun ve görüntünün altındaki sürgüyü {f} değerine sürükleyin.",
+  "st.light": "Deklanşörün üstündeki Portre Işıklandırması kadranını {light} seçeneğine sürükleyin.",
+  "st.tl": "Telefonu sabit bir yere koyun. Loş ışıkta Hızlandırılmış çekim Gece modunu otomatik olarak kullanır.",
+  "st.action": "Aksiyon modunu açmak için Aksiyon'a dokunun. Bu mod en fazla 2.8K, 60 fps kaydeder.",
+  "st.video": "Ekranın üst kısmındaki sayılara, {v} görünene kadar dokunun.",
+  "st.ctlOpen": "Kamera Denetimleri'ni açmak için sağ alttaki (iOS 26'da sağ üstteki) altı noktaya dokunun.",
+  "st.ctlOpenDuo": "Kamera Denetimleri'ni açmak için altı noktaya dokunun.",
+  "st.styleIn": "Stiller'e dokunun ve {style} stilini seçin.",
+  "st.pad": "Varsa Özelleştir'e dokunun, sonra kare alanda parmağınızı Ton {t} ve Renk {c} görünene kadar sürükleyin.",
+  "st.padTone": "Varsa Özelleştir'e dokunun, sonra kare alanda parmağınızı Ton {t} görünene kadar sürükleyin.",
+  "st.padColor": "Varsa Özelleştir'e dokunun, sonra kare alanda parmağınızı Renk {c} görünene kadar sürükleyin.",
+  "st.palette": "Kare alanın altındaki Palet sürgüsünü {p} değerine sürükleyin.",
+  "st.apIn": "Lens Diyaframı'na dokunun ve {f} değerini seçin.",
+  "st.shIn": "Deklanşör hızı'na dokunun ve {v} olarak ayarlayın.",
+  "st.wbIn": "Beyaz dengesi'ne dokunun ve {v} seçeneğini seçin.",
+  "st.evSet": "Pozlama'ya dokunun ve sürgüyü {v} değerine sürükleyin.",
+  "st.timerSet": "Zamanlayıcı'ya dokunun ve {v} seçeneğini seçin.",
+  "st.flashOn": "Flaş'a dokunun ve Açık'ı seçin.",
+  "st.flashOff": "Flaş'a dokunun ve Kapalı'yı seçin.",
+  "st.liveOn": "Live'a dokunun ve Açık'ı seçin.",
+  "st.liveOff": "Live'a dokunun ve Kapalı'yı seçin.",
+  "st.ratio": "En-boy oranına dokunun ve {v} seçeneğini seçin.",
+  "st.nightMax": "Üstte sarı ay (Gece modu) belirince ona dokunun ve sürgüyü En Çok'a sürükleyin. Telefonu sabit tutun.",
+  "st.nightOff": "Üstte sarı bir ay (Gece modu) belirirse ona dokunun ve sürgüyü Kapalı'ya sürükleyin.",
+  "st.tex": "Stiller'de Özelleştir'e dokunun ve Doku'yu {v} olarak ayarlayın.",
+  "st.dual": "Açmak için Çift Çekim'e dokunun; kendi yüzünüz görüntünün üzerinde küçük bir pencerede görünür.",
+  "st.lock": "Fotoğrafını çektiğiniz kişiye veya nesneye, AE/AF KİLİDİ görünene kadar dokunup basılı tutun; böylece odak ve parlaklık sabit kalır.",
+  "st.burst": "Seri çekim yapmak için deklanşör düğmesini sola sürükleyip basılı tutun.",
+  "st.cineFocus": "Kayıt sırasında odağı bir yüze taşımak için ona dokunun; odağı kilitleyip kişiyi izlemesi için bir kez daha dokunun. Odağı daha sonra Fotoğraflar › Düzenle'de değiştirebilirsiniz.",
+  "st.pano": "Deklanşöre basın ve oku çizginin üzerinde tutarak yavaşça dönün. Bitirmek için deklanşöre yeniden dokunun.",
+  "st.sloTrim": "Fotoğraflar'da Düzenle'ye dokunun ve yavaş bölümün nerede başlayıp biteceğini seçmek için videonun altındaki dikey çubukları sürükleyin.",
+  "st.mix": "Kayıttan sonra videoyu Fotoğraflar'da açın, Düzenle › Ses Miksajı'na dokunun ve {v} seçeneğini seçin (Uzamsal Ses kayıt formatı gerekir; Ayarlar › Kamera › Ses Kaydı'nda saptanmış olarak budur).",
+  "st.after": "Sonra Stiller'i yeniden Standart yapın; böylece sonraki fotoğraflarınız normal görünür.",
+  "st.afterPro": "Sonra Stiller'i ve Doku'yu yeniden Standart, Beyaz Dengesi'ni de Otomatik yapın; böylece sonraki fotoğraflarınız normal görünür.",
+  "st.afterTex": "Sonra Stiller'i ve Doku'yu yeniden Standart yapın; böylece sonraki fotoğraflarınız normal görünür.",
+  "st.afterWb": "Sonra Stiller'i yeniden Standart ve Beyaz Dengesi'ni Otomatik yapın; böylece sonraki fotoğraflarınız normal görünür.",
+  "why": "Neden?",
+  "why.wide": "Daha geniş lens kadraja daha çok şey sığdırır: geniş manzaralar, odalar ve gruplar.",
+  "why.selfieDuo": "Telefon kapalıyken ön kamera, dış ekrandaki 12 MP Center Stage kamerasıdır. Telefon açıkken ön kamera, iç ekranın altındaki, FaceTime aramaları için yapılmış küçük kameradır.",
+  "why.tele": "Yakınlaştırmak konunuzu yaklaştırır ve arka planı daha büyük ve daha yumuşak gösterir.",
+  "why.ev": "Pozlama tüm fotoğrafı daha aydınlık (+) ya da daha karanlık (−) yapar. Biraz karanlık tutmak, parlak gökyüzünün ve ışıkların bembeyaz olmasını önler.",
+  "why.evUp": "Pozlama tüm fotoğrafı daha aydınlık (+) ya da daha karanlık (−) yapar. Biraz aydınlık tutmak; karın, sisin ve açık renkli sahnelerin gri değil beyaz görünmesini sağlar.",
+  "why.timer": "Zamanlayıcı, dokunduktan sonra birkaç saniye bekler; böylece fotoğraf çekilirken telefon artık sallanmaz.",
+  "why.flashOn": "Flaş, önünüzdeki yüzleri aydınlatır ve parlak, net bir anlık fotoğraf havası verir.",
+  "why.flashOff": "Yoksa flaş kendiliğinden çakabilir ve ışığı da ortamın havasını da düzleştirebilir.",
+  "why.live": "Live Photo, çekimden hemen önceki ve sonraki anı da kaydeder. Fotoğraflar'da bunu yumuşak bir uzun pozlamaya dönüştürebilirsiniz.",
+  "why.liveOff": "Live Photo'lar en fazla 24 MP olarak kaydedilir; Live kapalıyken tam 48 MP elde edersiniz.",
+  "why.night": "Gece modu ışığı daha uzun süre toplar. Maks. en uzun süreyi kullanır; bu yüzden telefonu sabit bir şeyin üzerine koyun.",
+  "why.style": "Fotografik Stil, fotoğraflarınızın renklerini ve havasını daha çekerken belirler.",
+  "why.raw": "RAW, sonradan düzenlemek için en fazla detayı ve rengi korur. Dosyalar çok daha büyüktür.",
+  "why.max": "HEIF Max 48 megapiksel kaydeder: büyük baskılar ve sonradan kırpmak için ekstra detay.",
+  "why.macro": "Makro, kameranın yalnızca birkaç santimetre uzağa odaklanmasını sağlar.",
+  "why.depth": "Daha küçük bir sayı arka planı daha çok bulanıklaştırır; daha büyük bir sayı arka planın daha çoğunu net tutar.",
+  "why.act": "Aksiyon modu çok sarsıntılı videoyu bile akıcı tutar; sanki telefon bir sabitleyicinin üzerindeymiş gibi.",
+  "why.lock": "Kilit, doğru anı beklerken odağın ve parlaklığın değişmesini önler.",
+  "why.burst": "Seri çekim saniyede çok sayıda fotoğraf çeker; böylece en net olanı saklayabilirsiniz.",
+  "sheet.on": "{dev} modelinde",
+  "sheet.how": "Nasıl ayarlanır",
+  "sheet.done": "· {n}/{total} tamamlandı",
+  "sheet.start": "Her adımı Kamera uygulamasında yapın, sonra burada işaretleyin.",
+  "sheet.ready": "Her şey hazır: çekime başlayabilirsiniz.",
+  "sheet.tips": "İpuçları",
+  "close": "Kapat",
+  "save": "Kaydet",
+  "saved": "Kaydedildi",
+  "edit": "Düzenle",
+  "delete": "Sil",
+  "copy": "Kendi sürümümü yap",
+  "share": "Paylaş",
+  "new": "Yeni tarif",
+  "ed.newName": "Tarifim",
+  "share.copied": "Bağlantı kopyalandı",
+  "deleted": "“{name}” silindi",
+  "undo": "Geri Al",
+  "added": "“{name}” kaydedilenlere eklendi.",
+  "ed.copy": "Benim sürümüm",
+  "ed.myName": "{name} (benim sürümüm)",
+  "ed.edit": "Tarifi düzenle",
+  "ed.name": "Ad",
+  "ed.note": "Not",
+  "ed.tips": "İpuçları, her satıra bir tane",
+  "ed.needName": "Tarife bir ad verin.",
+  "ed.tipsLong": "En fazla 20 ipucu, her biri en çok 300 karakter.",
+  "ed.discard": "Değişiklikler silinsin mi?",
+  "ed.discardBtn": "Değişiklikleri sil",
+  "ed.more": "Daha fazla ayar",
+  "ed.about": "Kamera uygulamasının kendi ayarları, {phone} üzerindeki gibi. Bu modda ya da telefonunuzda olmayanlar gizlenir. Kaydet'e dokunduğunuzda seçimleriniz adımlara dönüşür.",
+  "f.mode": "Mod",
+  "f.zoom": "Lens",
+  "f.st": "Fotografik Stil",
+  "f.tone": "Ton",
+  "f.color": "Renk",
+  "f.palette": "Palet",
+  "f.ev": "Pozlama",
+  "f.timer": "Zamanlayıcı",
+  "f.flash": "Flaş",
+  "f.night": "Gece modu",
+  "f.fmt": "Format",
+  "f.ratio": "En-boy oranı",
+  "f.depth": "Portre derinliği",
+  "f.light": "Portre Işıklandırması",
+  "f.video": "Video formatı",
+  "f.ap": "Diyafram",
+  "f.live": "Live Photo",
+  "f.grid": "Izgara ve Düzey",
+  "f.macro": "Makro",
+  "f.act": "Aksiyon modu",
+  "f.cine": "Sinematik formatı",
+  "f.slo": "Ağır Çekim formatı",
+  "f.stab": "Geliştirilmiş Sabitleme",
+  "f.dual": "Çift Çekim",
+  "f.mix": "Ses Miksajı",
+  "f.lock": "AE/AF kilidi",
+  "f.burst": "Seri Çekim",
+  "f.sh": "Deklanşör hızı",
+  "f.wb": "Beyaz dengesi",
+  "f.tex": "Doku",
+  "o.heif24": "HEIF 24 MP",
+  "o.heif48": "HEIF Max 48 MP",
+  "o.raw12": "ProRAW 12 MP",
+  "o.raw48": "ProRAW Max 48 MP",
+  "o.s": "{n}s",
+  "update": "Yeni sürüm hazır",
+  "reload": "Yeniden yükle"
+ },
+ "recipes": {
+  "plain-daylight": [
+   "Sade Gün Işığı",
+   "Parlak alanları kontrol altında tutan, gerçeğe uygun renkler.",
+   [
+    "Konunuza dokunun; gökyüzü beyazlaşırsa güneş simgesini aşağı sürükleyin."
+   ]
+  ],
+  "midday-shadows": [
+   "Öğle Gölgeleri",
+   "Öğle saatlerinde derin gölgeler ve grafik şekiller.",
+   [
+    "Sahnenin güneş alan tarafına dokunun; o taraf doğru çıkar, gölgeler siyaha döner.",
+    "Birinin ışık alan bir bölgeye girmesini bekleyin."
+   ]
+  ],
+  "cloudy-day": [
+   "Bulutlu Gün",
+   "Eşit ışık, hafif kontrast, temiz cilt tonları.",
+   [
+    "Bulutlar dev bir softbox gibi davranır; insanlar ve yeşillikler için idealdir.",
+    "Düz beyaz gökyüzünü kadrajın dışında tutun."
+   ]
+  ],
+  "rain-reflections": [
+   "Yağmur Yansımaları",
+   "Rengi ikiye katlayan su birikintileri ve ıslak sokaklar.",
+   [
+    "iPhone'u bir su birikintisinin hemen üzerinde tutun ve yansımayı yakalamak için eğin.",
+    "Her çekimden önce lensteki yağmur damlalarını silin.",
+    "Şemsiyeler, kadrajı sabitleyen tek ve güçlü bir renk sağlar."
+   ]
+  ],
+  "in-the-fog": [
+   "Siste",
+   "Hafif katmanlar ve tek bir koyu konu.",
+   [
+    "Sis fotoğrafta gri çıkabilir; beyaz görünene kadar pozlamayı artırın.",
+    "Konu olarak tek bir ağaç, kişi ya da sokak lambası yeterlidir."
+   ]
+  ],
+  "bright-snow": [
+   "Parlak Kar",
+   "Beyaz kalan beyaz kar, dokusuyla birlikte.",
+   [
+    "Kar varsayılan olarak gri görünür; beyaz olana ama dokusu korunana kadar pozlamayı artırın.",
+    "Soğuk pili hızla tüketir; bu yüzden iPhone'u iç cebinizde taşıyın."
+   ]
+  ],
+  "ski-action": [
+   "Kayak Aksiyonu",
+   "Hareket hâlinde, elde akıcı video.",
+   [
+    "Aksiyon modu iyi ışık ister; en iyi aydınlık günlerde çalışır.",
+    "iPhone'u iki elinizle, göğsünüze yakın tutun."
+   ]
+  ],
+  "coastline-blue": [
+   "Mavi Kıyı",
+   "Düz bir ufukla geniş deniz ve gökyüzü.",
+   [
+    "Düzey'i açın ve ufku ortaya değil, bir ızgara çizgisine yerleştirin.",
+    "Geniş açılı lense derinlik katmak için ön plana kaya veya kum alın."
+   ]
+  ],
+  "golden-glow": [
+   "Altın Işıltı",
+   "Güneş konunuzun arkasındayken sıcak, parıldayan bir dış hat.",
+   [
+    "Güneşe doğru çekin, ardından siluet olmaması için bir yüze dokunun.",
+    "Lens parlaması çizgilerini kontrol edin ve lensi silin."
+   ]
+  ],
+  "70s-sunset": [
+   "70'ler Gün Batımı",
+   "Solmuş slayt filmi gibi doygun turuncu gökyüzü.",
+   [
+    "Güneş yuvarlak bir disk, gökyüzü de koyu turuncu kalsın diye pozlamayı düşük tutun.",
+    "İnsanları, palmiyeleri ya da tekneleri gökyüzüne karşı siluet olarak çekin."
+   ]
+  ],
+  "golden-portrait": [
+   "Altın Portre",
+   "Sıcak akşam ışığında yumuşak arka plan bulanıklığı.",
+   [
+    "Parlayan bir dış hat için güneşi konunun arkasına alın.",
+    "Bulanıklığı ve odak noktasını daha sonra Fotoğraflar'da değiştirebilirsiniz.",
+    "iPhone Duo açıkken Outer Display Options'a, sonra Duo Preview'ya dokunun: karşınızdaki kişi kadrajı dış ekranda görür ve siz çekmeden önce pozunu düzeltebilir."
+   ]
+  ],
+  "window-portrait": [
+   "Pencere Portresi",
+   "Tek bir pencereden gelen klasik yan ışık.",
+   [
+    "Yüzü pencereye doğru yaklaşık 45° çevirin.",
+    "Renkler karışmasın diye tavan lambalarını kapatın.",
+    "iPhone Duo açıkken Outer Display Options'a, sonra Duo Preview'ya dokunun: karşınızdaki kişi kadrajı dış ekranda görür ve siz çekmeden önce pozunu düzeltebilir."
+   ]
+  ],
+  "instant-square": [
+   "Şipşak Kare",
+   "Kare kadraj, yumuşak gölgeler, pastel renkler.",
+   [
+    "Konuyu ortalayın; kare kadraj simetriyi sever.",
+    "Ton +30, karanlık bölgeleri şipşak fotoğraftaki gibi yumuşak ve açık tutar."
+   ]
+  ],
+  "faded-film-35": [
+   "Solgun Film 35",
+   "Soluk renkler ve klasik 35 mm sokak bakışı.",
+   [
+    "35 mm, filmle yapılan sokak fotoğrafçılığının klasik odak uzaklığıdır.",
+    "Doğal anlar için bel hizasından çekin."
+   ]
+  ],
+  "disposable-flash": [
+   "Tek Kullanımlık Flaş",
+   "Doğrudan flaş, sıcak ton, 90'lar parti fotoğrafı.",
+   [
+    "2–3 m içinde kalın; flaşın etkisi hızla azalır.",
+    "Sert gölgeler bu görünümün parçasıdır; bu yüzden kişileri bir duvarın yakınına yerleştirin."
+   ]
+  ],
+  "noir-rain": [
+   "Noir Yağmur",
+   "Sokak lambaları altında yüksek kontrastlı siyah beyaz.",
+   [
+    "Damlalar parlasın diye yağmurun arkasında bir sokak lambası bulun.",
+    "Siluetler ve şemsiyeler monokromda iyi okunur."
+   ]
+  ],
+  "blue-hour-skyline": [
+   "Mavi Saatte Şehir",
+   "Koyu mavi gökyüzüyle dengelenmiş şehir ışıkları.",
+   [
+    "Gün batımından 10–25 dakika sonra, gökyüzü ışıklarla dengelendiğinde çekin.",
+    "iPhone'u bir korkuluğa veya tripoda yerleştirin; 3 s zamanlayıcı titremeyi önler."
+   ]
+  ],
+  "night-street": [
+   "Gece Sokağı",
+   "Zengin, temiz siyahlarla elde gece çekimleri.",
+   [
+    "Dirseklerinizi gövdenize dayayın ve Gece modu bitene kadar kıpırdamayın.",
+    "Neon tabelalar patlamasın diye pozlamayı düşürün."
+   ]
+  ],
+  "neon-signs": [
+   "Neon Tabelalar",
+   "Neon tabelalar, yakınlaştırılmış.",
+   [
+    "Geri çekilip yakınlaştırarak birkaç tabelayı tek kadrajda üst üste dizin."
+   ]
+  ],
+  "starry-sky": [
+   "Yıldızlı Gökyüzü",
+   "Yıldızlar için uzun Gece modu pozlaması.",
+   [
+    "Tripod kullanın; en uzun Gece modu süreleri (30 s'ye kadar) yalnızca iPhone tamamen sabitken görünür.",
+    "Şehir ışıklarından uzaklaşın ve parlak ayın olduğu gecelerden kaçının.",
+    "Ölçek için ağaç veya kaya gibi bir ön plan ekleyin.",
+    "Tripodunuz yok mu? iPhone Duo'yu yarıya kadar açın ve bir duvarın ya da kayanın üzerine dik koyun: kendi kendine sabit durur."
+   ],
+   "samanyolu takımyıldız meteor"
+  ],
+  "moonlit-snow": [
+   "Ay Işığında Kar",
+   "Taze kar üzerinde sakin, mavi gece sahneleri.",
+   [
+    "Kar ay ışığını yansıtır; bu yüzden Gece modu her zamankinden daha kısa süre ister.",
+    "Lensin yakınında yağan kar bulanık görünür; elinizle siper edin.",
+    "iPhone'u sağlam bir yere koyun; en uzun Gece modu süreleri yalnızca iPhone sabitken görünür.",
+    "Yarıya kadar açıldığında iPhone Duo, bir duvarın ya da araba tavanının üzerinde kendi kendine dik durur."
+   ]
+  ],
+  "cozy-cabin": [
+   "Sıcacık Kulübe",
+   "İç mekânda sıcak lambalar, mumlar ve peri ışıkları.",
+   [
+    "Sıcak ışığı korumak için flaşı kapalı tutun.",
+    "Işık kaynağı olarak kadraja bir lamba veya mum alın."
+   ]
+  ],
+  "cafe-table": [
+   "Kafe Masası",
+   "Aydınlık, iştah açıcı yiyecek ve içecekler.",
+   [
+    "Bir pencerenin yanına oturun ve ışık yandan gelirken çekin.",
+    "Yukarıdan 2x ile çekmek, geniş açılı lensin bükülen kenarlarını önler.",
+    "Latte art için yaklaşın; desteklenen iPhone'larda Makro kendiliğinden devreye girer."
+   ]
+  ],
+  "concert-lights": [
+   "Konser Işıkları",
+   "Renkli sahne ışığı altında net sanatçılar.",
+   [
+    "Parlak sahne ışıkları yüzleri bembeyaz yapabilir; yüzleri net görene kadar pozlamayı düşürün.",
+    "Odağı ve pozlamayı kilitlemek için sanatçıya dokunup basılı tutun.",
+    "Seri çekim yapmak için deklanşör düğmesini sola sürükleyip basılı tutun."
+   ]
+  ],
+  "forest-macro": [
+   "Orman Makrosu",
+   "Yakından yosun, çiy ve yaprak detayları.",
+   [
+    "Yapraklardaki damlacıklar için yağmurdan hemen sonra çekin."
+   ]
+  ],
+  "garden-flowers": [
+   "Bahçe Çiçekleri",
+   "Yumuşak bir arka plan önünde canlı renkli taç yapraklar.",
+   [
+    "Sabah ya da bulutlu bir günde çekin: yumuşak ışık taç yaprakların renklerini canlı tutar.",
+    "Çiçeğin hizasına inin ve arka planı çiçeğin çok gerisinde bırakın.",
+    "Odaklamak için çiçeğe dokunun.",
+    "Tek bir çiçeği çok yakından çekmek için bunun yerine Orman Makrosu'nu kullanın."
+   ]
+  ],
+  "silky-water": [
+   "İpeksi Su",
+   "Live Photo'dan yumuşacık akan su.",
+   [
+    "Live Photo boyunca iPhone'u sabit tutun.",
+    "Fotoğraflar'da çekimi açın, LIVE'a dokunun ve Uzun Pozlama'yı seçin."
+   ]
+  ],
+  "faraway-hills": [
+   "Uzak Tepeler",
+   "Uzak tepeler ve kumullar, üst üste dizilmiş görünsün diye yakınlaştırılmış.",
+   [
+    "Yakınlaştırınca uzaktaki sırtlar birbirine yakın, katman katman dizilmiş görünür.",
+    "Alçaktan gelen yan ışık, kum ve kardaki dalgalanmaları ortaya çıkarır."
+   ]
+  ],
+  "postcard-1975": [
+   "Kartpostal 1975",
+   "Güneşli, doygun tatil renkleri.",
+   [
+    "Mavi gökyüzü için güneşi arkanıza alın.",
+    "Kartpostal tarzında, simge bir yapıyı tam ortaya yerleştirin."
+   ]
+  ],
+  "sunrise-pano": [
+   "Gün Doğumu Panoraması",
+   "İlk ışıkta dağları veya denizi geniş bir taramayla yakalayın.",
+   [
+    "Diğer yöne taramak için oka dokunun."
+   ]
+  ],
+  "group-selfie": [
+   "Grup Selfie'si",
+   "Ön kamerayla herkes kadrajda.",
+   [
+    "Center Stage kadrajı genişletir ve siz iPhone'u dik tutarken yatay görüntüye geçebilir.",
+    "Arkanızdaki pencereye değil, ışığa dönün.",
+    "iPhone Duo kullanıyorsanız telefonu açıp arkasını kendinize çevirin, sonra Outer Display Options'a dokunun ve kamera görüntüsünü dış ekrana taşıyın: selfie'yi arka kameralar çeker, kadrajı da orada görürsünüz.",
+    "iPhone Duo'da telefonu bir yere koyun ya da tamamen sabit tutun ve Smart Take'e dokunun (düğme görünmüyorsa Kamera Denetimleri'ni açıp oradan dokunun): herkes poz verdiği her seferinde kendi kendine fotoğraf çeker; durdurmak için düğmeye yeniden dokunun."
+   ]
+  ],
+  "back-camera-selfie": [
+   "Arka Kamerayla Selfie",
+   "Dış ekrandan kadrajlanan, arka kameralarla daha net bir selfie.",
+   [
+    "Kadrajı ve deklanşörü dış ekranda görürsünüz.",
+    "Kolunuzu uzatıp telefonu göz hizasında ya da biraz yukarıda tutun; 0.5x ile hem siz hem de arkanızdaki yer kadraja sığar.",
+    "Arka kameralar ön kameradan daha fazla ayrıntı görür; bu yüzden saklamaya değer selfie budur."
+   ],
+   "selfie arka katlanabilir katlanır duo dış ekran"
+  ],
+  "rainy-window": [
+   "Yağmurlu Pencere",
+   "Camdaki damlaların ardında yumuşak şehir ışıkları.",
+   [
+    "Oraya odaklanmak için camdaki bir damlaya dokunun; arkadaki ışıklar yumuşak dairelere dönüşür.",
+    "Yansımaları önlemek için odanın ışıklarını kapatın."
+   ]
+  ],
+  "fireworks": [
+   "Havai Fişekler",
+   "Net patlamalar ya da Live Photo'dan ışık izleri.",
+   [
+    "Odağı ve pozlamayı kilitlemek için patlamaların açıldığı yere dokunup basılı tutun.",
+    "İzler için fotoğrafı Fotoğraflar'da açın, LIVE'a dokunun ve Uzun Pozlama'yı seçin."
+   ],
+   "yılbaşı cumhuriyet maytap +yeniyıl"
+  ],
+  "northern-lights": [
+   "Kuzey Işıkları",
+   "Karanlık bir manzara üzerinde aurora, tripoddan.",
+   [
+    "Tripod kullanın ya da iPhone'u sağlam bir yere koyun; en uzun Gece modu süreleri yalnızca iPhone sabitken görünür.",
+    "Aurora hızlı hareket ediyorsa şekillerini korumak için daha kısa bir Gece modu süresi seçin.",
+    "Ölçek için kadraja bir ağaç, kulübe veya sırt alın.",
+    "Tripodunuz yok mu? iPhone Duo'yu yarıya kadar açın ve bir duvarın ya da kayanın üzerine dik koyun: kendi kendine sabit durur."
+   ],
+   "kutup norveç izlanda laponya"
+  ],
+  "sunset-silhouette": [
+   "Gün Batımı Silueti",
+   "Parlayan gökyüzüne karşı koyu şekiller.",
+   [
+    "Gökyüzünün en parlak kısmına dokunun, ardından gökyüzünün rengi zenginleşene kadar pozlamayı düşürün.",
+    "Dış hatlar net okunsun diye kollarla gövde arasında boşluk bırakın."
+   ]
+  ],
+  "pet-portrait": [
+   "Evcil Hayvan Portresi",
+   "Köpekler ve kediler için göz hizasında yumuşak arka plan.",
+   [
+    "Evcil hayvanınızın göz hizasına inin.",
+    "Göz teması kurmak için lensin hemen üzerinde bir ödül maması tutun.",
+    "Portre modu insanların yanı sıra köpekleri ve kedileri de tanır.",
+    "iPhone Duo açıkken Outer Display Options'a, sonra Kid Cue'ya dokunun: dış ekranda bir animasyon oynar, böylece çocuklar ve evcil hayvanlar kameraya bakar."
+   ]
+  ],
+  "architecture-lines": [
+   "Mimari Çizgiler",
+   "Düz dikeyler ve tekrar eden şekiller.",
+   [
+    "Binalar eğik görünmesin diye Düzey'i izleyin ve iPhone'u dik tutun.",
+    "Tam karşıdan çekin ve kadrajı tekrar eden tek bir desenle doldurun."
+   ]
+  ],
+  "cinematic-walk": [
+   "Sinematik Yürüyüş",
+   "Film hissi veren akıcı 24 fps video.",
+   [
+    "Daha akıcı görüntüler için yavaş yürüyün ve dirseklerinizi gövdenize yakın tutun.",
+    "Parlaklık sıçramasın diye konuya dokunup basılı tutarak odağı ve pozlamayı kilitleyin."
+   ]
+  ],
+  "streetlight-glow": [
+   "Sokak Lambası Işığı",
+   "Film dönemi havasında sıcak sokak lambası ışıltısı.",
+   [
+    "Derinlik için lambalarla dizili bir sokak boyunca çekin.",
+    "Turuncu sokak lambalarıyla birlikte Sıcak stili, eski sokak lambalarının rengini verir."
+   ]
+  ],
+  "pink-peaks-at-sunset": [
+   "Gün Batımında Pembe Zirveler",
+   "Gün batımından hemen sonra zirvelerde pembe ışık.",
+   [
+    "Gün batımını izleyen dakikalarda, ışıltı pembeye döndüğünde zirveleri izleyin.",
+    "Işıltı rengini korusun diye pozlamayı düşürün; iPhone'u sabit bir yere koyun."
+   ]
+  ],
+  "ski-trip-84": [
+   "Kayak Tatili ’84",
+   "Eski bir albüm gibi solgun, sıcak kar fotoğrafları.",
+   [
+    "Solgun görünümde kar beyaz kalsın diye pozlamayı artırın.",
+    "Parlak renkli kayak kıyafetleri soluk renkler arasında öne çıkar."
+   ]
+  ],
+  "desert-midday": [
+   "Öğle Vakti Çöl",
+   "Güçlü güneşte sert gölgeler ve yalın şekiller.",
+   [
+    "Tek bir şekil ve onun gölgesini arayın; öğle ışığı ikisini de grafik hâle getirir.",
+    "Aşırı ısınmasın diye çekimler arasında iPhone'u doğrudan güneş ışığından uzak tutun."
+   ]
+  ],
+  "campfire": [
+   "Kamp Ateşi",
+   "Yalnızca ateşle aydınlanan yüzler ve alevler.",
+   [
+    "Alevler şeklini korusun diye pozlamayı düşürün.",
+    "Ateşle yandan aydınlanan yüzler en iyi görünür; kişilerden kıpırdamamalarını isteyin."
+   ],
+   "şenlik kampçılık marshmallow çadır köz"
+  ],
+  "snowfall-blue": [
+   "Mavi Kar Yağışı",
+   "Sokak lambaları altında parıldayan, yağan kar.",
+   [
+    "Bir sokak lambası yağan karın arkasında kalacak şekilde durun; kar taneleri ışıldar.",
+    "Kar tanelerinin beyaz noktalar gibi aydınlanmasını istemiyorsanız flaşı kapalı tutun."
+   ]
+  ],
+  "film-portrait": [
+   "Film Portresi",
+   "Hafif gölgelerle sıcak, yumuşak bir portre.",
+   [
+    "Sıcak bir dış hat için alçaktaki güneşi konunun arkasına alın.",
+    "Ton +30, karanlık bölgeleri eski bir baskıdaki gibi yumuşak ve açık tutar."
+   ]
+  ],
+  "playground-burst": [
+   "Oyun Parkında Seri Çekim",
+   "Zıplayan çocukların havadaki net kareleri.",
+   [
+    "Deklanşörü yalnızca basılı tutmak video kaydeder; seri çekim için sola sürükleyin, ardından Fotoğraflar'da en iyi kareyi seçin.",
+    "iPhone Duo açıkken Outer Display Options'a, sonra Kid Cue'ya dokunun: dış ekranda bir animasyon oynar, böylece çocuklar ve evcil hayvanlar kameraya bakar."
+   ]
+  ],
+  "bedtime-story": [
+   "Uyku Masalı",
+   "Kitap okuyan çocuğa yumuşak lamba ışığı, flaşsız.",
+   [
+    "Flaşı kapalı tutun ve ay simgesi sarıya dönerse Gece modunu kapatın: Uzun bir Gece pozlaması hareket eden çocuğu bulanıklaştırır ve Live Photo'yu kapatır.",
+    "Live Photo anın öncesini ve sonrasını yakalar; bu da yerinde duramayan küçük okurlarda işe yarar."
+   ]
+  ],
+  "birthday-candles": [
+   "Doğum Günü Mumları",
+   "Pastayla aydınlanan yüzler, hâlâ yanan mumlar.",
+   [
+    "Mumlar üflenmeden hemen önceki saniyede seri çekim yapın."
+   ],
+   "parti üfleme dilek kutlama doğumgünü"
+  ],
+  "things-on-a-table": [
+   "Masanın Üstündeki Şeyler",
+   "Pencere ışığında tam yukarıdan nesneler.",
+   [
+    "Masanın üzerinde durun; iPhone düz olduğunda iki artı işareti birleşir.",
+    "Nesneleri düz bir yüzeye yerleştirin ve aralarında boşluk bırakın."
+   ]
+  ],
+  "listing-photo": [
+   "İlan Fotoğrafı",
+   "İnternette satış için temiz, dürüst ürün çekimleri.",
+   [
+    "Geniş açının uzatmasından kaçınmak için bir adım geri çekilip 2x kullanın.",
+    "Doğru renkler için pencereden gelen gün ışığı tavan lambalarından iyidir.",
+    "Her tarafı ve her kusuru çekin; alıcılar buna güvenir."
+   ]
+  ],
+  "jewelry-macro": [
+   "Mücevher Makrosu",
+   "Arka planı eriyip giden minik detaylar.",
+   [
+    "iPhone sabit kalsın diye bir kitaba dayayın; 3 s zamanlayıcı dokunmanın yarattığı titremeyi önler.",
+    "1x'te kalın; makro destekli iPhone'lar kendiliğinden Ultra Geniş'e geçer. Çiçek simgesi görünene kadar iPhone'u değil, takıyı hareket ettirin."
+   ]
+  ],
+  "dog-run": [
+   "Koşan Köpek",
+   "Koşan bir köpek, net ve bulanık değil.",
+   [
+    "Alçağa çömelin ve köpeğin size doğru koşmasına izin verin.",
+    "Parlak gün ışığı hareketi donduran yüksek deklanşör hızını sağlar; seri çekim de en neti seçmeniz için çok sayıda kare verir."
+   ],
+   "park frizbi koşu"
+  ],
+  "cat-by-the-window": [
+   "Pencere Kenarında Kedi",
+   "Yumuşak yan ışık ve odakta bıyıklar.",
+   [
+    "Portre modu insanların yanı sıra kedileri de tanır.",
+    "Oraya odaklanmak için kedinizin gözüne dokunun.",
+    "Yandan gelen pencere ışığı tüylerin dokusunu ortaya çıkarır.",
+    "iPhone Duo açıkken Outer Display Options'a, sonra Kid Cue'ya dokunun: dış ekranda bir animasyon oynar, böylece çocuklar ve evcil hayvanlar kameraya bakar."
+   ]
+  ],
+  "restaurant-plate": [
+   "Restoran Tabağı",
+   "Sıcak restoran lambaları altında iştah açıcı yemekler.",
+   [
+    "Kâseler için 45° açıdan, düz tabaklar için yukarıdan çekin."
+   ]
+  ],
+  "street-food-clip": [
+   "Sokak Lezzeti Klibi",
+   "Hazırlanan yemeklerin kısa, sabit klipleri.",
+   [
+    "iPhone'u iki elinizle tutun ve yavaş hareket edin; gerisini Geliştirilmiş Sabitleme yumuşatır.",
+    "Eller hareket ederken parlaklık sıçramasın diye odağı ve pozlamayı yemeğe kilitleyin."
+   ]
+  ],
+  "sidelines": [
+   "Saha Kenarı",
+   "Saha kenarından oyuncular ve aksiyon.",
+   [
+    "Kamera pozlamayı oyuncuya göre yapsın diye oyuncuya bir kez dokunun, ardından seri çekimi basılı tutun; oyuncular hareket ettiği için odağı kilitlemeyin."
+   ]
+  ],
+  "skate-slow-mo": [
+   "Ağır Çekim Kaykay",
+   "Saniyede 240 kareyle uzatılmış bir hareket.",
+   [
+    "Ağır Çekim parlak ışık ister; gün ışığında veya güçlü lambalar altında çekin.",
+    "Kayda hareketten önce başlayın ve yavaş bölümü iniş anına göre ayarlayın."
+   ]
+  ],
+  "room-for-rent": [
+   "Kiralık Oda",
+   "İlanlar için aydınlık, düz odalar.",
+   [
+    "iPhone dikken bir köşeden göğüs hizasında çekin; Düzey çizgisi sarıya dönene kadar kapı kasalarını ızgarayla hizalayın.",
+    "Perdeleri açın ve tüm lambaları yakın.",
+    "Lens Düzeltme geniş açının kenarlarını düzeltir."
+   ]
+  ],
+  "museum-hall": [
+   "Müze Salonu",
+   "Loş, karışık ışıkta görkemli iç mekânlar.",
+   [
+    "Kıpırdamadan durun ve Gece modunun tamamlanmasını bekleyin; müzeler nadiren tripoda veya flaşa izin verir.",
+    "Simetrik bir salonu ortalayın ve tavanın kadrajın üst kısmını doldurmasına izin verin."
+   ]
+  ],
+  "texture-macro": [
+   "Doku Makrosu",
+   "Yakından ağaç kabuğu, kumaş, pas ve taş.",
+   [
+    "Yandan gelen ışık dokuyu öne çıkarır; gölgeler görünene kadar konunun çevresinde dolaşın.",
+    "Tüm alan net kalsın diye iPhone'u yüzeye paralel tutun."
+   ]
+  ],
+  "travel-dual-capture": [
+   "Seyahatte Çift Çekim",
+   "Siz ve manzara tek bir klipte.",
+   [
+    "Rüzgar Gürültüsünü Azaltma en çok kıyılarda ve sırtlarda işe yarar."
+   ]
+  ],
+  "waterfall-time-lapse": [
+   "Hızlandırılmış Şelale",
+   "Birkaç dakikada hızlandırılmış bulutlar ve su.",
+   [
+    "iPhone'u bir kayaya veya tripoda yerleştirin ve üç ila beş dakika kayıt yapın.",
+    "Hareket eden su ve bulutların karşısında duran bir şey olsun diye kadraja sabit bir ön plan (kayalar, bir ağaç) alın.",
+    "iPhone Duo'yu yarıya kadar açıp bir kayanın ya da duvarın üzerine dik koyun; böylece hızlandırılmış çekim tripod olmadan da sabit kalır."
+   ]
+  ],
+  "cinematic-portrait": [
+   "Sinematik Portre",
+   "Bulanık arka planlı, film tarzı video.",
+   [
+    "24 fps sinemanın kare hızıdır; buna uysun diye hareketlerinizi yavaş tutun.",
+    "Konunuzla arka plan arasında birkaç metre bırakın; Sinematik bulanıklık, kişinin arkasında gerçek bir mesafe olduğunda en doğal görünür.",
+    "Sinematik Ses Miksajı sesleri önde tutar ve arka planı kısar."
+   ]
+  ],
+  "light-trails": [
+   "Işık İzleri",
+   "Gece sokağı boyunca çizilen araba farları.",
+   [
+    "Live Photo boyunca iPhone'u sabit tutun.",
+    "İzler için fotoğrafı Fotoğraflar'da açın, LIVE'a dokunun ve Uzun Pozlama'yı seçin.",
+    "Trafiğin size doğru aktığı bir köprüde veya köşede durun."
+   ]
+  ],
+  "studio-headshot": [
+   "Stüdyo Portresi",
+   "Tek bir lamba altında temiz, eşit portre.",
+   [
+    "Lambayı yüze 45° açıyla ve göz hizasının biraz üzerine yerleştirin.",
+    "Gün ışığı ampulü kullanmak ya da lambanın ışığını beyaz bir duvardan yansıtmak, cildin turuncu görünmesini önler.",
+    "iPhone Duo açıkken Outer Display Options'a, sonra Duo Preview'ya dokunun: karşınızdaki kişi kadrajı dış ekranda görür ve siz çekmeden önce pozunu düzeltebilir."
+   ]
+  ],
+  "panning-blur": [
+   "Akan Arka Plan",
+   "Çizgi çizgi akan bir arka plan önünde net bir bisikletli.",
+   [
+    "Yola yan dönük durun ve seri çekimden önce, sırasında ve sonrasında tüm üst gövdenizi bisikletliyle birlikte çevirin.",
+    "Vitrinler ya da bir çit gibi kalabalık, renkli bir arka plan en güzel çizgileri verir; bu yüzden parlak gökyüzünü kadrajın dışında tutun.",
+    "Gölgede ya da güneş binaların arkasına indikten sonra çekin, çünkü doğrudan güneş fotoğrafları fazla aydınlık yapar; alacakaranlık çökünce de çekimi bırakın, çünkü fotoğraflar kumlanmaya başlar."
+   ]
+  ],
+  "no-blur-living-room": [
+   "Bulanıksız Salon",
+   "Evde koşturan çocuklar ve evcil hayvanlar, bulanıklık olmadan.",
+   [
+    "Bütün lambaları yakın ve perdeleri açın, çünkü yüksek deklanşör hızında loş bir oda kumlu çıkar.",
+    "Onları odanın bir ucundan öbür ucuna koşarken değil, size doğru gelirken yakalayın; böylece dondurulacak hareket azalır.",
+    "LED lambaların altında fotoğrafta çizgiler belirirse, çizgiler kaybolana kadar Deklanşör hızı'nı biraz daha yavaşa kaydırın."
+   ]
+  ],
+  "tungsten-blue-night": [
+   "Mavi Tungsten Gecesi",
+   "Yumuşakça parlayan ışıklarla, sinema filmi gibi soğuk maviler.",
+   [
+    "Gün batımından sonraki yarım saatte, gökyüzü en koyu mavisindeyken çıkın ve vitrinlerin, tabelaların ve lambaların karıştığı bir sokak bulun.",
+    "Bu ışıkta yüzler maviye döner; bu yüzden insanları kadrajda küçük ya da koyu siluetler olarak tutun."
+   ]
+  ],
+  "cinematic-chase": [
+   "Sinematik Kovalamaca",
+   "Oynayan çocukların arka planı bulanık, akıcı 60 fps videosu.",
+   [
+    "Çocukların boyuna inecek kadar çömelin; sizden uzağa değil, önünüzden geçerek ya da size doğru koşsunlar, siz de yanlarında koşmak yerine olduğunuz yerde onlarla birlikte dönün.",
+    "Dışarıda, gün ışığında çekin; Sinematik mod bol ışık ister ve kare hızı yükseldikçe her kare daha az ışık alır, bu yüzden iç mekânda klip kumlu görünebilir."
+   ]
+  ],
+  "summer-film-roll": [
+   "Bir Rulo Yaz",
+   "Sıcak tonlu, film görünümlü tatil fotoğrafları.",
+   [
+    "Arkadaşlarınız kadrajın yaklaşık yarısını dolduracak kadar geri çekilin; çevrelerinde plaj ya da sokak görünsün.",
+    "Doku çekimden sonra eklenir ve çekerken ekranda görünmez; bu yüzden beğenip beğenmediğinizi görmek için ilk fotoğrafınızı açıp yakınlaştırın."
+   ]
+  ],
+  "moon-up-close": [
+   "Yakından Ay",
+   "Beyaz bir leke yerine ayın denizleri ve en büyük kraterleri.",
+   [
+    "Yarım ay alacakaranlıkta gökyüzünde zaten yüksektedir ve gölge kenarı boyunca en çok krateri gösterir; dolunay ise düz görünür.",
+    "Telefonu bir duvara, çite ya da araba tavanına dayayın, çünkü bu kadar yakınlaştırınca en küçük sarsıntı bile kraterleri bulanıklaştırır.",
+    "Kilitledikten sonra ay hâlâ beyaz bir diskse, sarı kutunun yanındaki güneş simgesini gri denizleri görünene kadar aşağı sürükleyin."
+   ],
+   "dolunay hilal tutulması"
+  ],
+  "garden-birds": [
+   "Bahçe Kuşları",
+   "Bahçedeki kuşlar yakından, onları ürkütmeden.",
+   [
+    "Kuşların en çok beslendiği sabah saatlerinde bir yemlik ya da kuş banyosundan yaklaşık 3 m uzakta kıpırdamadan oturun; kısa sürede size aldırmaz olurlar.",
+    "Kilidi kuşa değil, kuş konmadan önce boş tüneğe yapın; böylece bir kuş geldiğinde seri çekim zaten net olur.",
+    "Beklerken dirseklerinizi ya da telefonu bir masaya, çite veya dizinize dayayın, çünkü bu kadar yakınlaştırınca küçük bir sarsıntı bile tüneği kadrajın dışına çıkarır."
+   ],
+   "yemlik serçe kumru bülbül kızılgerdan"
+  ],
+  "school-play-from-your-seat": [
+   "Koltuğunuzdan Okul Gösterisi",
+   "Sahnedeki çocuğunuzun sabit ve net videosu.",
+   [
+    "Salonun ön yarısında, başların arasından sahneyi rahatça gören bir koltuk seçin.",
+    "Dirseklerinizi gövdenize yaslayın, telefonu göğüs hizasında tutun ve ekranın parlaklığını azaltın; böylece video sabit kalır ve arkanızdakileri rahatsız etmezsiniz.",
+    "Yeni bir sahne için sahne ışıkları değiştiğinde, parlaklık yeni ışığa uysun diye çocuğunuza yeniden dokunup basılı tutun."
+   ],
+   "müsamere anaokulu yılsonu"
+  ],
+  "tower-details": [
+   "Kule Detayları",
+   "Binaların yükseklerindeki saatler, heykeller ve oymalar.",
+   [
+    "Meydanın karşısına geçip daha geriden çekin; böylece heykelin çenesinin altını değil, yüzünü görürsünüz.",
+    "Sabah ya da akşamüstü yandan gelen alçak güneş taş oymaları belirginleştirir; tam arkanızdan gelen güneş ise onları düzleştirir.",
+    "Gökyüzüne değil, detaya dokunun; böylece arkadaki parlak gökyüzü onu karanlık göstermez."
+   ]
+  ],
+  "storm-clouds-raw": [
+   "Fırtına Bulutları RAW",
+   "Sonradan şekillendirebileceğiniz koyu, ayrıntılı fırtına bulutları.",
+   [
+    "Fırtına yaklaşırken ya da dağılırken, güneş koyu bulutların altındaki araziyi aydınlattığında çekin.",
+    "Daha sonra Fotoğraflar'da Düzenle'ye dokunun ve Vurgular'ı azaltın; RAW dosyası, normal bir fotoğrafın kaybedeceği bulut detaylarını geri getirir.",
+    "İlk gök gürültüsünde içeri girin; yıldırım yağmurdan çok önce düşebilir."
+   ]
+  ],
+  "graduation-cap-toss": [
+   "Kepler Havaya",
+   "Sesiyle birlikte çekin, en güzel saniyeyi sonradan yavaşlatın.",
+   [
+    "1x'te kalın, telefonu yatay tutun ve grup ile üstlerindeki gökyüzü sığana kadar geri çekilin, çünkü 0.5x ile 120 fps kayıt yapılamaz.",
+    "Kamera uygulamasını kapattıysanız geri sayımdan önce hâlâ 120 gösterdiğini kontrol edin, ardından her kep yere inene kadar kayda devam edin.",
+    "Sonra Fotoğraflar'da Düzenle'ye, ardından Oynatma Hızı düğmesine dokunun, daha yavaş bir hız seçin ve yalnızca kep atma anı yavaş oynasın diye klibin altındaki çubukları sürükleyin."
+   ],
+   "mezuniyet diploma tören"
+  ],
+  "crashing-waves-slo-mo": [
+   "Ağır Çekimde Dalgalar",
+   "Kayalarda patlayan deniz serpintisi, net 4K'da yavaşlatılmış.",
+   [
+    "Kenardan epey geride durun ve denize asla sırtınızı dönmeyin.",
+    "Dalgalar gruplar hâlinde gelir; bu yüzden önce kayayı kadraja alın ve büyük bir dalga kabarırken kayda başlayın.",
+    "Alçak güneş dalgaların arkasındayken serpinti sim gibi parlar."
+   ]
+  ],
+  "fairy-light-portrait": [
+   "Peri Işıklı Portre",
+   "Lambayla aydınlanan bir yüz, arkada noktalara dönüşen ışıklar.",
+   [
+    "Konunuzu ışıkların iki üç metre önüne yerleştirin; ışıklar ne kadar geride olursa noktalar o kadar büyük olur.",
+    "Yüzü bir vitrin ya da lamba yandan aydınlatsın; böylece yüz aydınlık ve net kalır.",
+    "Konunuzdan her karede kıpırdamamasını isteyin, çünkü loş ışıkta küçük bir hareket bile yüzü bulanıklaştırır."
+   ]
+  ],
+  "home-life-in-black-white": [
+   "Siyah Beyaz Ev Hâli",
+   "Odanın da göründüğü doğal aile anları.",
+   [
+    "Kişi kadrajın yaklaşık üçte birini dolduracak kadar birkaç adım geri durun; gerisini oda anlatsın.",
+    "Poz istemek yerine tencere karıştırmak ya da sayfa çevirmek gibi gerçek bir anı bekleyin.",
+    "Pencereden yandan gelen ışık siyah beyaza derinlik verir; bu yüzden tavan lambalarını kapatın."
+   ]
+  ],
+  "friend-at-the-landmark": [
+   "Simge Yapı ve Arkadaş",
+   "Ünlü bir yerin önünde bir arkadaş, ikisi de net görünüyor.",
+   [
+    "Dört beş adım geri durun; arkadaşınız baştan ayağa görünsün, simge yapı da arkasında kalsın.",
+    "Simge yapı başından çıkıyormuş gibi değil, başının yanında duracak şekilde yana kayın.",
+    "Güneşi bir yanınıza alın; böylece ikisi de aydınlanır, kimse gözlerini kısmaz ve gölgeniz fotoğrafa girmez."
+   ]
+  ],
+  "selfie-with-a-view": [
+   "Manzaralı Selfie",
+   "Arkanızdaki manzarayla geniş, yatay bir selfie.",
+   [
+    "Güneş yüzünüze ya da yanınıza gelecek şekilde durun; arkanızdan gelirse yüzünüz karanlık çıkar.",
+    "Tek başınızsanız yatay kadraj için ön kamera görüntüsündeki döndürme simgesine, ardından genişletmek için oklar simgesine dokunun.",
+    "Tek başınızsanız yatay kadraj için telefonu yan tutun ve genişletmek için ön kamera görüntüsündeki oklar simgesine dokunun.",
+    "Başınız simge yapıyı kapatmasın diye yana kayın.",
+    "Korkulukların ve uçurum kenarlarının yakınında telefonu sıkıca kavrayın ve çekmek için ekrana dokunmak yerine ses düğmelerinden birine basın."
+   ]
+  ],
+  "gift-opening-reactions": [
+   "Hediye Açma Anı",
+   "Çocuğun sevinci ve sizin gülümsemeniz tek klipte.",
+   [
+    "Çocuğun karşısına, onun göz hizasında, bir iki adım geriye oturun.",
+    "Kendi yüzünüz küçük pencerede kalsın diye telefonu göğüs hizasında tutun.",
+    "Ambalaj kâğıdı açılmadan kayda başlayın; en büyük gülümsemeler ilk saniyelerde gelir.",
+    "Bir pencerenin yanına oturun ya da bir lamba yakın ki yüzler aydınlansın; iyi ışıkta video daha temiz olur."
+   ],
+   "hediyeler paket sürpriz yılbaşı noel"
+  ],
+  "first-bike-ride": [
+   "İlk Bisiklet Turu",
+   "Koşarak çekilen, ilk titrek sürüşün sabit videosu.",
+   [
+    "Pedal çevirmeye başlamalarından birkaç saniye önce kayda başlayın; böylece ilk titrek pedalları kaçırmazsınız.",
+    "Bir adım önünde ve biraz yanında hafif hafif koşun; telefonu gidon hizasında alçakta tutup geriye, yüzüne doğru çevirin.",
+    "Sık ağaçların altında değil, gün ışığında açık bir yol seçin; Daha Fazla Işık Gerekli uyarısı görünürse daha aydınlık bir yere geçin."
+   ],
+   "pedal tekerlek denge"
+  ],
+  "everyone-at-the-table": [
+   "Herkes Sofrada",
+   "Siz de dahil, sofranın çevresindeki bütün aile.",
+   [
+    "Telefonu, masanın bir ucundaki bir rafa ya da kitap yığınına, oturanların göz hizasında dik ve yan olarak yerleştirin. Sonra deklanşöre basıp yerinize oturun.",
+    "Herkesten masanın ortasına doğru eğilmesini isteyin, çünkü geniş bir fotoğrafın kenarlarına yakın yüzler uzamış görünür.",
+    "Masanın üstündeki ışıkları yakın ve yüzleri kapatan uzun şişeleri ya da vazoları kaldırın.",
+    "iPhone Duo kullanıyorsanız telefonu bir yere yaslamak yerine yarıya kadar açıp masanın bir ucuna dik koyun.",
+    "iPhone Duo'da telefonu bir yere koyun ya da tamamen sabit tutun ve Smart Take'e dokunun (düğme görünmüyorsa Kamera Denetimleri'ni açıp oradan dokunun): herkes poz verdiği her seferinde kendi kendine fotoğraf çeker; durdurmak için düğmeye yeniden dokunun."
+   ],
+   "iftar bayram sofrası"
+  ],
+  "snowflake-macro": [
+   "Kar Tanesi Makrosu",
+   "Koyu renkli bir eldivende yakalanan yıldız biçimli kar taneleri.",
+   [
+    "Havanın sıfırın epey altında olduğu bir günde dışarı çıkın ve kar tanelerinin birkaç dakikadır dışarıda duran koyu renkli yün bir eldivene konmasını bekleyin; böylece hemen erimezler.",
+    "Bir kar tanesi yakalamadan önce stili ve pozlamayı ayarlayın, ardından yaklaşıp birkaç saniye içinde çekin ve nefesinizi ondan uzağa verin.",
+    "Bu kadar yakında netlik kâğıt inceliğindedir; bu yüzden ekranda kar tanesine dokunun ve her birinden birkaç kare çekin."
+   ],
+   "kristal buz kırağı kartanesi"
+  ],
+  "tiny-hands-and-toes": [
+   "Minicik Eller, Minicik Ayaklar",
+   "Pencere ışığında, yakından bir bebeğin el ve ayak parmakları.",
+   [
+    "Bebek uyurken, bir pencerenin yanında, flaş ve tavan lambaları kapalıyken çekin.",
+    "Pencereyi bir yanınızda tutun; bu kadar yakında telefonunuz arkanızdan gelen ışığı keser.",
+    "Yaklaşık bir el genişliği uzaktan kadrajı tek bir ayakla ya da ne kadar küçük olduğunu göstermek için bir büyüğün parmağını tutan minik bir elle doldurun."
+   ],
+   "yenidoğan ayacık minnoş"
+  ],
+  "two-generations": [
+   "İki Kuşak",
+   "Dede ya da nine ile torunu, iki yüz de net.",
+   [
+    "Yanakları ya da alınları birbirine değene kadar yaklaşmalarını isteyin; böylece iki yüz de telefondan aynı uzaklıkta olur.",
+    "Onları bir pencereye ya da açık gölgeye doğru çevirin; yumuşak ışık her yaşa yakışır.",
+    "Gerçek bir kahkaha için çocuktan dedesinin ya da ninesinin kulağına bir sır fısıldamasını isteyin.",
+    "iPhone Duo'da telefonu bir yere koyun ya da tamamen sabit tutun ve Smart Take'e dokunun (düğme görünmüyorsa Kamera Denetimleri'ni açıp oradan dokunun): herkes poz verdiği her seferinde kendi kendine fotoğraf çeker; durdurmak için düğmeye yeniden dokunun."
+   ],
+   "anneanne babaanne büyükanne büyükbaba torunlar"
+  ],
+  "napping-pet": [
+   "Uykucu Pati",
+   "Uyuyan bir kedi ya da köpek, bir adım öteden sessizce çekilmiş.",
+   [
+    "Sessiz Mod'u açın ve flaşın kapalı olduğundan emin olun; böylece hiçbir tık sesi ya da flaş onu uyandırmaz (bazı ülkelerde deklanşör sesi her zaman çalar).",
+    "Ayakta durduğunuz yerden aşağıya doğru çekmek yerine yatağının ya da minderinin hizasına çömelin.",
+    "Kıpırdandığında çekmeye devam edin; bir esnemeyi kıl payı kaçırırsanız fotoğrafı Fotoğraflar'da açın, Düzenle'ye, ardından Live'a dokunun ve o kareyi Anahtar Fotoğraf yapın."
+   ]
+  ],
+  "autumn-leaves": [
+   "Sonbahar Yaprakları",
+   "Solmadan ışıldayan kırmızı ve altın tonları.",
+   [
+    "Yaprakları güneş arkalarındayken çekin: arkadan ışık alınca vitray gibi parlarlar.",
+    "Kapalı bir gün de işe yarar: yumuşak ışık kırmızıların ve sarıların derinliğini korur.",
+    "Kadrajı tek bir ağaç ya da dalla doldurun, beyaz gökyüzünü dışarıda bırakın."
+   ],
+   "güz akçaağaç renkler"
+  ],
+  "festive-lights": [
+   "Şenlik Işıkları",
+   "Kendi renkleriyle parlayan ışık zincirleri, mumlar ve fenerler.",
+   [
+    "Bir lambayı açık bırakın; böylece ışıklar parlar ve çevrelerindeki oda siyaha dönmez.",
+    "Ampuller beyaz yerine kendi renklerini gösterene kadar pozlamayı düşürün.",
+    "Loş ışıkta sabit kalsın diye telefonu bir kapı kasasına ya da sandalye arkalığına dayayın."
+   ],
+   "yılbaşı süsler süsleme ramazan mahya kandil noel +yılbaşıağacı"
+  ],
+  "aquarium": [
+   "Akvaryum",
+   "Camın ardında net ve yansımasız balıklar.",
+   [
+    "Lensi cama yaklaştırın ve hafif bir açıyla tutun; böylece oda camda yansımaz.",
+    "Flaşı kapalı tutun: camdan geri yansır ve balıkları ürkütür.",
+    "Balıkları izleyen bir çocuğu fotoğraflarken geri çekilin; çocuk parlayan akvaryumun önünde koyu bir siluet olarak kalsın."
+   ],
+   "denizanası köpekbalığı kaplumbağa hayvanat"
+  ]
+ }
+}

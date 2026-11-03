@@ -1,0 +1,79 @@
+<svg hidden>
+  <symbol id="i-all" viewBox="0 0 24 24"><rect x="4" y="4" width="7" height="7" rx="2"/><rect x="13" y="4" width="7" height="7" rx="2"/><rect x="4" y="13" width="7" height="7" rx="2"/><rect x="13" y="13" width="7" height="7" rx="2"/></symbol>
+  <symbol id="i-star" viewBox="0 0 24 24"><path d="m12 3.5 2.6 5.3 5.9.9-4.3 4.1 1 5.8-5.2-2.7-5.2 2.7 1-5.8-4.3-4.1 5.9-.9z"/></symbol>
+  <symbol id="i-x" viewBox="0 0 24 24"><path d="M7 7l10 10M17 7 7 17"/></symbol>
+  <symbol id="i-set" viewBox="0 0 24 24"><path d="M4 8h9m4 0h3M4 16h3m4 0h9"/><circle cx="15" cy="8" r="2"/><circle cx="9" cy="16" r="2"/></symbol>
+  <symbol id="i-now" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><path d="M12 7.5V12l3 2"/></symbol>
+  <symbol id="i-share" viewBox="0 0 24 24"><path d="M12 14.5V4M8 7.5 12 3.5l4 4"/><path d="M7 11H6a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-6a2 2 0 0 0-2-2h-1"/></symbol>
+  <symbol id="i-down" viewBox="0 0 24 24"><path d="m7 10 5 5 5-5"/></symbol>
+  <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></symbol>
+  <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24"><rect x="6.5" y="2.5" width="11" height="19" rx="3"/><path d="M10.5 5.5h3"/></symbol>
+</svg>
+
+<button type="button" id="skip" class="skip" data-t="skip">Skip to the recipes</button>
+
+<header class="top">
+  <h1>Destello</h1>
+  <p id="lede" class="lede"></p>
+</header>
+
+<main class="wrap">
+  <div class="home">
+    <label class="qw"><svg aria-hidden="true"><use href="#i-search"/></svg><input id="q" class="q" type="search" placeholder="Search: sunset, dog, birthday…" aria-label="Search recipes" data-t-ph="search.ph" data-t-aria="search" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search"></label>
+    <section id="filters" class="filters" aria-label="Filters" data-t-aria="filters"></section>
+    <p id="sun" class="sun" aria-live="polite"></p>
+    <div class="bar"><span id="count" aria-live="polite"></span><button type="button" id="clear" class="link" data-t="clear" hidden>Clear</button></div>
+  </div>
+  <h2 id="list-title" class="page" data-t="tab.saved">Saved</h2>
+  <div id="saved-bar" class="acts"><button type="button" class="btn" data-new><svg aria-hidden="true"><use href="#i-plus"/></svg><span data-t="new">New recipe</span></button></div>
+  <div id="list" class="list"></div>
+  <section id="settings" class="set" aria-labelledby="set-title">
+    <h2 id="set-title" class="page" data-t="tab.settings">Settings</h2>
+    <div class="grp"><h3 id="phone-title" data-t="set.phone">My iPhone</h3>
+      <button type="button" class="pick" data-phone aria-haspopup="dialog" aria-describedby="phone-title phone-why"><span id="phone-name">iPhone 17 Pro</span></button>
+      <p id="phone-why" class="hint" data-t="phone.why">Every recipe adjusts to this iPhone.</p>
+    </div>
+    <div class="grp"><h3 id="text-title" data-t="set.text">Text Size</h3>
+      <div class="text">
+        <p class="sample" data-t="text.about">Destello adjusts to the reading size you choose below.</p>
+        <div class="size"><b aria-hidden="true">A</b><input type="range" id="size" min="0" max="6" step="1" value="4" aria-labelledby="text-title"><b aria-hidden="true">A</b></div>
+        <p id="size-out" aria-hidden="true"></p>
+        <label class="sw"><span data-t="text.larger">Larger Accessibility Sizes</span><input type="checkbox" id="larger" role="switch"></label>
+        <label class="sw"><span data-t="text.bold">Bold Text</span><input type="checkbox" id="bold" role="switch"></label>
+      </div>
+    </div>
+    <div class="grp"><h3 id="lang-title" data-t="set.lang">Language</h3>
+      <div class="dev sel"><span class="val" aria-hidden="true">Automatic</span><select id="lang" aria-labelledby="lang-title"><option value="auto">Automatic</option></select></div>
+    </div>
+    <div class="grp"><h3 id="look-title" data-t="set.look">Appearance</h3>
+      <div class="seg" role="group" aria-labelledby="look-title"><button type="button" data-look="system" data-t="look.system" aria-pressed="true">System</button><button type="button" data-look="light" data-t="look.light" aria-pressed="false">Light</button><button type="button" data-look="dark" data-t="look.dark" aria-pressed="false">Dark</button></div>
+    </div>
+    <div class="grp"><h3 data-t="set.about">About</h3>
+      <p class="fine"><span data-t="fine">Checked against Apple's iOS 27 Camera pages and reviews, October 2026. Values are starting points.</span> <span id="ver"></span></p>
+      <p class="fine links"><a id="help" href="https://ygg2hb2s5m-ai.github.io/destello/support.html" target="_blank" rel="noopener" data-t="about.help">Help and contact</a>
+        <a id="privacy" href="https://ygg2hb2s5m-ai.github.io/destello/privacy.html" target="_blank" rel="noopener" data-t="about.privacy">Privacy Policy</a>
+        <a id="sources" href="https://ygg2hb2s5m-ai.github.io/destello/sources.html" target="_blank" rel="noopener" data-t="about.sources">Where the settings come from</a></p>
+    </div>
+  </section>
+</main>
+
+<nav class="tabs" aria-label="Sections" data-t-aria="nav">
+  <button type="button" data-tab="recipes"><svg aria-hidden="true"><use href="#i-all"/></svg><span data-t="tab.recipes">Recipes</span></button>
+  <button type="button" data-tab="saved"><svg aria-hidden="true"><use href="#i-star"/></svg><span data-t="tab.saved">Saved</span></button>
+  <button type="button" data-tab="settings"><svg aria-hidden="true"><use href="#i-set"/></svg><span data-t="tab.settings">Settings</span></button>
+</nav>
+
+<div class="dock"><div id="toast" class="toast" role="status"></div></div>
+
+<dialog id="sheet" class="sheet" aria-labelledby="sheet-title"><div id="sheet-body" tabindex="-1"></div></dialog>
+<dialog id="phones" class="sheet" aria-labelledby="phones-title"><div class="xbar"><button type="button" class="x" data-close aria-label="Close" data-t-aria="close"><svg aria-hidden="true"><use href="#i-x"/></svg></button></div><div class="sb" tabindex="-1">
+  <div class="sh"><h2 id="phones-title" tabindex="-1" data-t="phone.title">Which iPhone do you have?</h2></div>
+  <div id="phone-list" class="opts"></div>
+  <button type="button" class="link all" data-all data-t="phone.all" hidden>Show all models</button>
+  <p class="hint" data-t="phone.hint">Not sure? Open Settings › General › About and look at Model Name.</p>
+  <p id="phone-other" class="hint" data-t="phone.other">Not in the list? Choose iPhone 16e if yours has one camera on the back, iPhone 15 if it has two, iPhone 15 Pro if it has three.</p>
+</div></dialog>
+<dialog id="edit" class="sheet" aria-labelledby="edit-title"><div class="xbar"><button type="submit" form="form" class="btn pri" data-t="save">Save</button><button type="button" class="x" data-close aria-label="Close" data-t-aria="close"><svg aria-hidden="true"><use href="#i-x"/></svg></button></div><form id="form" class="sb" novalidate tabindex="-1">
+  <div id="form-body" class="sb"></div>
+</form></dialog>

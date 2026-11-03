@@ -1,0 +1,912 @@
+{
+ "version": "0.1",
+ "iteration": 210,
+ "log": [
+  {
+   "n": 1,
+   "change": "Run per-phone and layout checks in parallel (tests 110 s → 29 s); keep zips out of git"
+  },
+  {
+   "n": 2,
+   "change": "Remember filters and tab between visits (not times picked by Now)"
+  },
+  {
+   "n": 3,
+   "change": "Now shows today's golden and blue hour times for your location"
+  },
+  {
+   "n": 4,
+   "change": "Add Fireworks, Northern Lights and Sunset Silhouette recipes; size budget 20 KB gzip"
+  },
+  {
+   "n": 5,
+   "change": "Add Pet Portrait, Architecture Lines, Cinematic Walk and Sodium Night recipes"
+  },
+  {
+   "n": 6,
+   "change": "Recipe links (#recipe-id) and Share in the installed app; status toast; offline cache no longer serves the app for every page"
+  },
+  {
+   "n": 7,
+   "change": "Export and import My recipes as text (clipboard, with a manual-copy fallback)"
+  },
+  {
+   "n": 8,
+   "change": "Accessibility: contrast fixes, screen-reader labels on indicators, heading order, grouped filters; axe scan in tests"
+  },
+  {
+   "n": 9,
+   "change": "Delete my recipe in one tap with Undo"
+  },
+  {
+   "n": 10,
+   "change": "Update prompt and version number; offline cache bypasses stale HTTP cache; version bump before build"
+  },
+  {
+   "n": 11,
+   "change": "Search recipes by name, note, tips, style and tags"
+  },
+  {
+   "n": 12,
+   "change": "Best match first when filters are on"
+  },
+  {
+   "n": 13,
+   "change": "Pull sheets down to close; grab handle; page behind stays still"
+  },
+  {
+   "n": 14,
+   "change": "Dynamic Type for recipe steps and tips; 44 pt touch areas for chips and small buttons"
+  },
+  {
+   "n": 15,
+   "change": "Content Security Policy for the installed app (hash-pinned script)"
+  },
+  {
+   "n": 16,
+   "change": "How-to steps become a checklist with progress"
+  },
+  {
+   "n": 17,
+   "change": "Red light mode for night shooting"
+  },
+  {
+   "n": 18,
+   "change": "Live indicator preview in the recipe editor"
+  },
+  {
+   "n": 19,
+   "change": "Six recipes filling coverage gaps (blue hour outdoors, snow retro, desert, campfire); every chip has 3+ recipes"
+  },
+  {
+   "n": 20,
+   "change": "Size pass: leave claude.ai sync code out of the installed app"
+  },
+  {
+   "n": 21,
+   "change": "Fix: validate stored and imported recipes (blocks markup injection and crashes from bad data)"
+  },
+  {
+   "n": 22,
+   "change": "Fix: valid HTML (cards as articles with a title button, button and input types, static Save button); HTML validation and lint in every iteration"
+  },
+  {
+   "n": 23,
+   "change": "Fix: claude.ai copy wins over stale device data; Save keeps ticked steps; forms close only from the header"
+  },
+  {
+   "n": 24,
+   "change": "Fix: red light mode keeps everything red and readable (AA contrast), theme-drawn checkboxes; tests serve the embedded copy as claude.ai does and scan red mode"
+  },
+  {
+   "n": 25,
+   "change": "Fix accuracy: don't assert 2x Portrait on single-camera iPhone 17e and Air"
+  },
+  {
+   "n": 26,
+   "change": "Fix install details: separate maskable icon, standard web-app tag; GitHub workflow lints and validates before publishing"
+  },
+  {
+   "n": 27,
+   "change": "Docs: UI spec, quality gates, milestones and README match the app; issue sweep logged"
+  },
+  {
+   "n": 28,
+   "change": "Remove red light mode"
+  },
+  {
+   "n": 29,
+   "change": "Appearance: System, Light or Dark (remembered; status bar follows in the installed app)"
+  },
+  {
+   "n": 30,
+   "change": "Release screenshots tool, overview image in README, CHANGELOG"
+  },
+  {
+   "n": 31,
+   "change": "iPhone 17e uses its earlier Photographic Styles (closest match + Photos filter for B&W); Center Stage steps name Auto Zoom and Auto Rotate; size budget 40 KB gzip for v1.4 data"
+  },
+  {
+   "n": 32,
+   "change": "Steps updated for iOS 27: Camera Controls bottom right (iOS 26 location noted), File Format control, 18 Pro Aperture via Camera Controls"
+  },
+  {
+   "n": 33,
+   "change": "Simpler UI: one scrolling row per filter group (sticky label), cards show style values instead of tags, centred SVG close button, sheets take focus on open (no stray focus ring)"
+  },
+  {
+   "n": 34,
+   "change": "Language system: every UI string in a string table (i18n.js), language detected from the phone, packs can be added; language button appears once a second language exists"
+  },
+  {
+   "n": 35,
+   "change": "Complete tags (Subject, Light, Type, Gear; More filters); settings per model expanded: Cinematic, Slo-mo, Time-lapse, Dual Capture, HDR, Enhanced Stabilization, Audio Mix, wind noise, AE/AF lock, burst, faster shooting, Lens Correction, spatial, iPhone 18 Pro shutter/white balance/texture/grain; 20 new recipes (64)"
+  },
+  {
+   "n": 36,
+   "change": "Verified corrections: 48 MP falls back with Night mode/flash/macro (format shows Auto); iOS 27 resolution control wording; Pro white balance labels (AWB, Shadow); Texture options; Portrait 2x on 17e and Air; Night mode portraits absent on 17 models"
+  },
+  {
+   "n": 37,
+   "change": "Filters: one choice per group (tap another chip to switch, the same chip to clear)"
+  },
+  {
+   "n": 38,
+   "change": "Recipe cross-check fixes: burst gesture, Lens Correction only on Ultra Wide/front, 12 MP at 2x/8x, ProRAW 12 MP for Night-mode recipes, macro fallback to 2x, no white balance or aspect ratio in Portrait, Night mode portraits note on all models, clearer tips"
+  },
+  {
+   "n": 39,
+   "change": "Named Destello; Spanish pack (all screens and 64 recipes), language follows the phone with no switch; verified corrections: Cinematic on 17e/Air offered with a note, 17e 240 fps caveat, Slo-mo and Dual Capture steps, Audio Mix needs Spatial Audio, Settings wording"
+  },
+  {
+   "n": 40,
+   "change": "Release v1.4: screenshots regenerated with the Destello name and a Spanish screen; docs, changelog and framework log for 1.4"
+  },
+  {
+   "n": 41,
+   "change": "Steps written for iOS 27 only: Camera Controls, RAW/HEIF Max, Slo-mo and Dual Capture steps lose their iOS 26 asides in both languages"
+  },
+  {
+   "n": 42,
+   "change": "Gear filter group removed (Handheld and Tripod filtered almost nothing); tripod advice stays in tips, Moonlit Snow gains one"
+  },
+  {
+   "n": 43,
+   "change": "Grid & Level step only where a tip relies on the Level line (default off, five recipes keep it); unused strings and the dead Portrait-zoom note removed"
+  },
+  {
+   "n": 44,
+   "change": "Quieter cards: no PHOTO badge on plain photo recipes, no Tone/Color numbers in the footer (the sheet keeps them)"
+  },
+  {
+   "n": 45,
+   "change": "Indicator labels fit their cells in both languages (Spanish Tempor., Prof., Luz; English Light); video cell reads Action On/Off; labels can never overflow a cell"
+  },
+  {
+   "n": 46,
+   "change": "Filter rows keep their scroll and the chosen chip stays in view after a tap, while typing and after reload"
+  },
+  {
+   "n": 47,
+   "change": "Copy pass: American English, Spanish tips that contradicted the English, shorter per-phone notes and tips, timer 3s/10s, 24 MP never shows Auto, chips ordered by recipe count"
+  },
+  {
+   "n": 48,
+   "change": "Lighter list screen: static header with name and phone picker, Appearance as a footer text button, More filters in the count bar, no phone name in the count, one-sentence fine print; other filters keep Now"
+  },
+  {
+   "n": 49,
+   "change": "Sheet and editor: Save star in the header, tag list removed, 44 pt checklist rows and phone picker; editor settings before tags, unavailable settings hidden per phone, full-width sliders, no discard on a tap beside the form; Mine actions after the recipes; indicator names read before values"
+  },
+  {
+   "n": 50,
+   "change": "Release v1.5: smaller code (filter groups hold only keys, theme tokens once via light-dark(), row-label fade uses the sheet colour), sheet headers aligned, screenshots and docs"
+  },
+  {
+   "n": 51,
+   "change": "Count bar: the Now phrase never breaks mid-sentence (buttons wrap to a second line instead); release screenshots start from the top of the page"
+  },
+  {
+   "n": 52,
+   "change": "New app icon (Sun in the D) from tools/icon.svg, rendered by tools/icons.mjs; icons.py retired"
+  },
+  {
+   "n": 53,
+   "change": "Review follow-up: Format shows Auto again for flash and macro (audited rule), Save back in the button row after the tips, fine print credits reviews, space before the version restored"
+  },
+  {
+   "n": 54,
+   "change": "Now says it once: pressed time chip plus one sun-times line, count is just the number, busy state while locating; editor no longer hides Action mode by phone"
+  },
+  {
+   "n": 55,
+   "change": "HDR Video off, Spatial capture and Grain removed (no recipe used them); unused device flags (lidar, cc, prores, spatial) removed"
+  },
+  {
+   "n": 56,
+   "change": "iPhone 17e: style block names the intended style (Closest to Amber) instead of a style note on almost every recipe; notes only where behaviour changes"
+  },
+  {
+   "n": 57,
+   "change": "One name per setting: editor lens labels come from the chosen phone (Air 1.4x (35 mm)), timer cell uses the same string as steps and editor"
+  },
+  {
+   "n": 58,
+   "change": "Spanish consistency pass: seven tips translated from older English versions now match, Apple es-ES labels (Exposición larga, Pano, Contraste intenso), Tiempo, tarta"
+  },
+  {
+   "n": 59,
+   "change": "Code review fixes: saved ids survive the Jewelry rename, 5 s timer restored (Apple lists 3/5/10 s), editor hides only 18 Pro controls by phone, node_modules symlink untracked, stale merge-tags script removed"
+  },
+  {
+   "n": 60,
+   "change": "Liquid Glass design (iOS 27): one floating capsule navigation bar (All, Saved, Mine, Settings) with translucent blurred fill, edge highlight and soft shadow; Settings page with Appearance and About; glass sheets and toast; Reduce Transparency and Increase Contrast fallbacks; sheet indicator labels fit at 375 pt"
+  },
+  {
+   "n": 61,
+   "change": "33 languages with a Language setting (Automatic follows the phone), right-to-left support, nothing cut off at 375 pt in any language"
+  },
+  {
+   "n": 62,
+   "change": "Version fixed at 0.1 during development (no release cadence, no changelog); size is no longer a constraint (100 MB limit); every language stored offline at install; offline cache renewed on each build"
+  },
+  {
+   "n": 63,
+   "change": "Simple for all ages: header line names your iPhone (asked once on first visit); home asks What and When with wrapping buttons (Now says one sentence about the light); cards show name and sentence only; numbered steps say only what changes, one action each, with Why?; Settings switches folded under Before you start; style put back afterwards; Saved holds your own recipes; short editor; own recipes share as a link; text follows iPhone Text Size; search matches word starts, names first"
+  },
+  {
+   "n": 64,
+   "change": "Everyday search words (grandson finds Kids, dinner finds Food, garden finds Landscapes); Garden Flowers recipe; clearer advice when a phone lacks a lens"
+  },
+  {
+   "n": 65,
+   "change": "All 32 other languages translated for the simplified app (steps, Why?, questions, phone question, everyday search words, Garden Flowers); Korean search matches inside words; Now refreshes when the app returns to the screen; screenshots of the new screens"
+  },
+  {
+   "n": 66,
+   "change": "Second review: aperture only on the 18 Pro Main camera, inside Camera Controls; Night mode portraits on Pro models; no steps for switches that are on by default; daylight recipes drop 48 MP; Light Trails uses Live Photo Long Exposure; no Night mode step with flash; one clear note per problem; notes say what to do; phones leave out recipes they cannot make; first visit preselects nothing and asks again if closed; typing searches everything; mode words in search; Exposure Why? for brighter; fine-tuning names only what moves; all 33 languages"
+  },
+  {
+   "n": 67,
+   "change": "23 new recipes made around each iPhone model's hardware (18 Pro shutter, aperture, white balance, Texture, Cinematic 4K60; Pro 4x/8x, ProRAW, 4K120, Slo-mo 4K; Air and Pro 28/35 mm, Center Stage, Dual Capture; 17 Ultra Wide, macro, Action mode; every phone), each checked for camera accuracy and usefulness; phones list only what they can make; Made for my iPhone choice; Settings › Text Size like the iPhone's (Apple's 7 sizes + 5 accessibility sizes, Bold Text, Apple's point size for every text style), starting one size above standard; nothing scrolls sideways at any size; all 33 languages"
+  },
+  {
+   "n": 68,
+   "change": "Layout at every text size (from a visual check of 12 sizes, 5 widths, light/dark, Bold Text, right to left): count and Clear come into view above the navigation bar after a choice; Undo stays whole and tappable; numbers keep their units; menus show their whole value; one disclosure chevron, 44 pt tall; side paddings stop growing; Saved and Settings open on their own title; choices step aside while searching; close button stays in view on long sheets; dark-mode switches and phone buttons visible; card star and tag beside the title; names keep their direction in right-to-left text"
+  },
+  {
+   "n": 69,
+   "change": "Second visual check at every text size: choices are pills again and the My iPhone chevron is small (a regression from 68); the close button rides in a slim bar that turns to glass when a sheet scrolls; the phone list opens at its title; card tags move under long titles; ticked steps show a check mark; the progress line keeps its place; name, note and tips grow; menu chevrons grow with the text; switches stay at the end; the Text Size slider stays under the finger; navigation labels and Appearance stay on one line; a search icon, and a hint that never cuts a letter; after a choice the first result shows; Arabic times read right; Japanese line breaking; large titles fit the screen; tests for each"
+  },
+  {
+   "n": 70,
+   "change": "Third visual check at every text size: card tags stay on the title line (under the title at accessibility sizes); a no-match message shows whole above the navigation bar; the editor's close button sits where the other sheets have it; Text Size switches stay beside their labels (under them at accessibility sizes, as on iPhone); fold-out chevrons line up with their labels; the search hint keeps its ellipsis; the step count shows from the start (0 of 8 done); the Text Size slider applies the new size when the finger lifts; numbers keep their units in recipe names and notes; tests for each"
+  },
+  {
+   "n": 71,
+   "change": "The search box always has a hint: after Text Size changes in Settings it is fitted again on return to Recipes (it came back empty); at the largest sizes it says just “Search” in every language, ending in “…” only where even that does not fit, as on iPhone; the magnifier stops growing at accessibility sizes so the hint has room; the share test waits for the copied link; tests in all 33 languages at the largest size"
+  },
+  {
+   "n": 72,
+   "change": "List numbers and bullets keep room beside the text at every size, and start the line at accessibility sizes so the text keeps the whole width (they touched the sheet edge at the two largest sizes); a row scrolled back into view in a sheet comes to rest below the glass bar, where it can be tapped; tests for both at all 12 sizes"
+  },
+  {
+   "n": 73,
+   "change": "Words break less at large sizes: editor fields, menus and tags keep fixed side padding like iOS (it grew with the text, 40 pt a side at the largest size), menu chevrons stop growing; card titles keep room for their longest word, so a tag moves under the title instead of splitting it, and at accessibility sizes tags always sit under the title"
+  },
+  {
+   "n": 74,
+   "change": "From the accessibility-size check: large titles take Apple's Large Title size at every size (they were capped below the text under them at the two largest sizes) and shrink only to keep a long word whole, as iOS does; after a choice the first result's name shows above the navigation bar at the largest sizes; dragging Text Size down from an accessibility size the iPhone set keeps the twelve-step scale and the switch on (it jumped to 100%); tests for each"
+  },
+  {
+   "n": 75,
+   "change": "Hebrew prefixes written against a name or number (ל-iPhone, ב-2x) no longer end a line apart from it, and a Korean or Japanese particle stays on the phone name's line; the framework notes describe the large-text rules (titles, padding, search hint, switches, tags and lists at accessibility sizes) with the iPhone's 80–310 % readout; README screenshots regenerated"
+  },
+  {
+   "n": 76,
+   "change": "GitHub: every push to main runs the checks (lint, build, HTML validation); publishing to Pages runs only when started by hand once Pages is on, so a private repository without Pages shows no failed runs; README says how"
+  },
+  {
+   "n": 77,
+   "change": "Finished the language check the testers could not: all 33 languages at five text sizes on 375, 402 and 440 pt screens, seven screens each. Greek card titles no longer split a long word beside their tag (a tag now moves under the title whenever the title's longest word would not fit next to it, measured), and the Greek Cinematic tag no longer widens the page at the largest size; Urdu, which iPhone sets in tall Nastaliq letters, gets taller lines so they no longer collide; tests for each in every language"
+  },
+  {
+   "n": 78,
+   "change": "Search in the way people talk: when no recipe has every typed word (“kids playing”, “photo of my grandson”), the ones with any of the words show, name matches first; before, two words usually found nothing"
+  },
+  {
+   "n": 79,
+   "change": "Back from the Camera app (Safari often reloads the tab): the open recipe, its ticked steps and the choices on the home screen are all still there; closing a recipe takes it out of the address and forgets its ticks"
+  },
+  {
+   "n": 80,
+   "change": "VoiceOver and keyboard: a recipe, the editor and the phone list open on their title (VoiceOver read the whole sheet at once), and closing any of them returns to the recipe's card or the My iPhone row instead of the top of the page"
+  },
+  {
+   "n": 81,
+   "change": "Search the way people type, in every language: filler words of one or two letters are skipped, a plural finds its singular and a word its other endings (“fotos de mi nieta”, “my dogs”), and the best matches come first: the most words matched, rare words over common ones, in the name before the note before the rest"
+  },
+  {
+   "n": 82,
+   "change": "From the nine-reviewer usability round, the changes that need no new words: “Made for my iPhone” sits last in its row and only when the phone has three or more such recipes; Now places you by the phone's time zone and never asks for your location; invisible ±10 style nudges are gone from 27 recipes (the pad step with them), Pet Portrait is two steps, Night Street and No-Blur Living Room drop an aperture the camera sets itself, Birthday Candles shows in daytime too; the Slo-mo frame rate is set in the Camera, Live is turned off only where the Camera would keep it on, no Why? under a 28/35 mm step; “set Styles back” is a plain line after the steps, not a step to tick; search also knows the steps' words (ProRAW, Aperture, 4K) and ignores “Modern”; a choice that would show nothing is dimmed for VoiceOver and inert; Undo waits for the next tap instead of a timer; Delete is a red text link under Edit; Save sits in the editor's top bar; at accessibility sizes the close button and tab labels grow"
+  },
+  {
+   "n": 83,
+   "change": "Fourteen tips that only repeated a numbered step in longer words are gone from twelve recipes (Restaurant Plate, Birthday Candles, Sidelines, Playground Burst, Travel Dual Capture, Sunrise Pano, Forest Macro, Fireworks, Neon Close, Cinematic Chase) and two tips promised 48 MP that the recipe never set (Daylight Clean, Flat Lay); the same tips are out of all 32 language packs"
+  },
+  {
+   "n": 84,
+   "change": "Plainer words throughout, from the nine-reviewer round (written into English and all 32 languages): every step says where to tap and what to drag (ƒ at the top right, the square pad under the style, the Palette slider, Exposure's slider, the yellow moon of Night mode, Live, RAW and HEIF Max at the top, the numbers at the top for video, Dual Capture, Portrait Lighting's dial, Texture under Customize); the burst and Center Stage steps lose their asides; the Cinematic focus step teaches the real gesture; “Golden hour” and “Blue hour” become Sunrise & sunset and Dusk & dawn, with the Now sentence naming sunrise, sunset, dawn or dusk; “Before you start: do this once in the Settings app”; “Afterwards, set Styles back to Standard” (and Texture and White Balance where they were set, replacing two tips); the no-match message suggests checking the spelling; the Text Size sentence says what to do; a copied recipe is named “My …” so two cards never read the same; a plainer Dog Run note and two shorter tips; Spanish also says “lo que fotografías” and “el botón de disparar” instead of jargon; framework notes updated"
+  },
+  {
+   "n": 85,
+   "change": "Rename nine recipes to plain everyday names\n\nTele Layers → Faraway Hills, Neon Close → Neon Signs, Overcast Soft → Cloudy Day, Daylight Clean → Plain Daylight, Fog Minimal → In the Fog, Sodium Night → Streetlight Glow, Alpenglow → Pink Peaks at Sunset, Hard Sun Street → Midday Shadows, Flat Lay → Things on a Table. Old links and saved lists still open the right recipe. Names and the Neon Signs note updated in all 32 language packs."
+  },
+  {
+   "n": 86,
+   "change": "App Store package: a native iPhone shell and everything App Store Connect asks for\n\nios/: an Xcode project (iOS 26, iPhone only, no dependencies) whose one screen is a WKWebView showing the built app from the bundle through a destello://app/ scheme handler, so it works with no network and keeps saved recipes on the phone. The shell tells the page the iPhone model (the first question is skipped when the model is known), shows the system share sheet with a recipe as text, gives a light tap per ticked step and keeps the status bar in step with Appearance; Info.plist, privacy manifest, icon set (light, dark, tinted) and ExportOptions for uploads. The web app gains the matching bridge (window.destello, share/look/haptic messages, no service worker inside the shell) and a Privacy Policy link in Settings › About in all 33 languages. Build copies the app into ios/Destello/Web. fastlane/: the English listing and App Store screenshots at the required medium and the large iPhone sizes (tools/store-screens). site/: privacy policy and support pages. .github/workflows/ios.yml builds and uploads from GitHub without a Mac. APPSTORE.md: the step-by-step guide."
+  },
+  {
+   "n": 87,
+   "change": "App Store package completed: 33 listings, verified model identifiers, cloud-signed upload workflow\n\nThe App Store listing (subtitle, keywords, promotional text, description) now exists for all 33 languages in fastlane/metadata, each written from the app's own vocabulary and checked against the App Store limits; every one of them has a locale on the App Store since March 2026. The phone-model table holds the verified hardware identifiers for the seven supported iPhones, including both iPhone 18 Pro Max variants. The GitHub workflow builds an unsigned archive, signs it at export with Apple's cloud-managed distribution certificate and uploads with altool, so nothing secret is stored beyond the API key. The guide adds the EU trader-status declaration, the enrolment timing, the Xcode 27 project-format warning and the reviewer contact files."
+  },
+  {
+   "n": 88,
+   "change": "Your own recipes from Saved: New recipe and Edit on the card\n\nSaved now starts with a New recipe button that opens the editor on a blank photo recipe named My recipe (numbered when one exists), and every card of your own carries Edit, which opens the editor without opening the recipe and, on Save, updates the card in place with focus back on it. The empty Saved message says so. Three strings in all 33 languages, tests, framework notes."
+  },
+  {
+   "n": 89,
+   "change": "The editor explains itself: one line under its title says these are the Camera app's own controls as on your iPhone, that what the mode or phone lacks is hidden, and that Save turns the choices into steps. In all 33 languages, with a test."
+  },
+  {
+   "n": 90,
+   "change": "App Store package review finished: upload workflow, appearance, imports, CSP, version number, 16 listings\n\nThe upload workflow now picks the newest released Xcode whatever its version, so the guide's Xcode 27 fallback (runs-on: xcode-27) works instead of failing at the first step. Appearance is set on the window through UIKit rather than SwiftUI's preferredColorScheme, which can fail to return to System; the status bar, the share sheet and the page follow it. The Swift files import UIKit and Foundation explicitly, as Xcode 26's member-import rule expects, and the web view shows the page's own background colour before it paints. The page's Content Security Policy names the app's own scheme beside 'self'. The guide says to change App Store Connect's first version from 1.0 to 0.1 before attaching the build. Second reading of the 16 listings without a reviewer: the iPhone trademark leaves the Korean keywords, and Romanian, Malay and Ukrainian wording is corrected; the US English listing uses US spelling."
+  },
+  {
+   "n": 91,
+   "change": "Settings says recipes follow the chosen iPhone; the App Store listing and screenshots show your own recipes\n\nUnder Settings › My iPhone one line now reads “Every recipe adjusts to this iPhone.” (read with the phone button by VoiceOver), in all 33 languages. Every App Store listing gains a bullet for making your own recipes from scratch and editing them in Saved, written in each listing's own voice and with each pack's name for the Saved tab. The App Store screenshots add a Saved screen (two starred recipes and one of your own, with New recipe and Edit) before Settings, at both sizes in English and Spanish; the README overview is refreshed. Test for the new line."
+  },
+  {
+   "n": 92,
+   "change": "Fixes from a check of the newest features at the largest text size in every language: the editor's title was hidden, Edit could spill over\n\nThe editor's title (New recipe, Edit recipe, My version) had been hidden behind the wide Save button since Save moved into the top bar; Save and Close now have their own row and the title shows under them. On a card of your own, Edit could shrink below its word at the largest sizes and spill outside the card, over the Mine tag (Tamil) or onto the tab bar so that Settings could not be tapped (Greek); it now moves to the next line and may wrap within its box. Recipe, editor and phone-list titles shrink until their longest word fits, as page titles already did, instead of breaking mid-word. The per-language checks now cover Saved with a recipe of your own, the new-recipe editor, the My iPhone line and title words at the largest size; a data check ties every hardware identifier to a listed iPhone; a test checks the editor title is visible."
+  },
+  {
+   "n": 93,
+   "change": "Everyday recipes first: the list opens with a portrait, the pet, a birthday, grandparents with the grandchildren, a group, food and a sunset, instead of in the order the recipes were written (which began with Plain Daylight, Midday Shadows and In the Fog). Choices and search sort from this order, so it also breaks their ties. Tests for the order."
+  },
+  {
+   "n": 94,
+   "change": "Saved shows the most recently saved recipes first (after your own, which already list newest first), so the recipe just saved is at the top instead of somewhere in the written order; saving one again brings it back to the top. Test, including after a reload."
+  },
+  {
+   "n": 95,
+   "change": "The checklist explains itself and says when you are done: until a step has ever been checked, the line under How to set it reads “Do each step in the Camera app, then check it off here.”; after that it counts (2 of 4 done), and once every step is checked it says “All set: you’re ready to shoot.” VoiceOver announces each change, and the App Store app plays the success tap on the last step instead of the light one. In all 33 languages, with tests."
+  },
+  {
+   "n": 96,
+   "change": "Search finds family words: People now also answers to grandma, grandpa, grandparents, mum, mom, dad and parents (and their everyday forms in each of the 33 languages, such as abuela, Oma, babcia, おばあちゃん or 할머니), so a search like “grandma” no longer comes up empty. The Two Generations note says “Grandma or grandpa with a grandchild”, so it comes first for grandma and grandpa. Tests in English, Spanish and German."
+  },
+  {
+   "n": 97,
+   "change": "When a search finds nothing, only the message shows: the “0 recipes” line above it is gone from the screen (VoiceOver still reads the count), and Clear filters keeps its place at the end of the line. Test."
+  },
+  {
+   "n": 98,
+   "change": "The phone list says what to choose when your iPhone is not in it: the App Store app also installs on older iPhones, so under the list it now reads “Not in the list? Choose iPhone 17e if yours has one camera on the back, iPhone 17 if it has two, iPhone 17 Pro if it has three.” In all 33 languages, with a test."
+  },
+  {
+   "n": 99,
+   "change": "Settings › About links to Help and contact (the support page, which says how to reach the developer) above the Privacy Policy; both open in Safari. The tests now check that all 33 store listings give the same help and privacy addresses as the app. In all 33 languages."
+  },
+  {
+   "n": 100,
+   "change": "The tests check the App Store package, no Mac needed: a listing in each of the 33 languages within Apple's limits; the property lists parse; the privacy manifest covers every required-reason API the Swift code calls; the Xcode project is whole (every object it refers to exists) and set to version 0.1, iPhone only, full screen, iOS 26; the upload workflow names the shared scheme; the bundled web app is this build, file for file; the icon is 1024 px in light, dark and tinted with an opaque store icon; the screenshots have both sizes App Store Connect takes and no transparency. The run ends by naming the placeholders still to fill in."
+  },
+  {
+   "n": 101,
+   "change": "App Store screenshots in any store language: node tools/store-screens.mjs fr-FR ja makes the six screens at both sizes for the languages named (the folder names in fastlane/metadata; a wrong name lists the right ones), and still English and Spanish when none is named. Tried with Japanese and Traditional Chinese. The guide says where these go and that other languages otherwise show the English set."
+  },
+  {
+   "n": 102,
+   "change": "The support page (Settings › About › Help and contact) matches the app: what to choose when your iPhone is not in the list (count the cameras on its back), how to use a recipe (do each step in the Camera app and tick it off), how to make your own (New recipe in Saved, or Make my version on any recipe; Edit to change or delete it). The tests check that the support page and privacy policy are valid HTML and that the support page lists every iPhone the app knows."
+  },
+  {
+   "n": 103,
+   "change": "Search knows more everyday words: about fifty that used to find nothing now find their recipes, such as autumn, summer, river, camping, pizza, wine, picnic, Christmas, Halloween, anniversary, dance, newborn, toys, butterfly, sunflower, rainbow, the Milky Way, team, mirror, market, lantern, bedroom and swimming, in each of the 33 languages in its own words (Herbst, otoño, 紅葉, 桜, तितली, 夜市 …). Winter words now bring the snow recipes first, and ocean or seaside the coast ones. Tests in English, Spanish, German, Japanese and Hindi."
+  },
+  {
+   "n": 104,
+   "change": "Search forgives a slip of the finger: when nothing has any of the typed words, each is read as the nearest word the recipes do have (one letter wrong, missing, extra or swapped; two in long words), so “birtday” finds Birthday Candles, “potrait” the portraits and “chrismas” the Christmas ones, under a line that says “Nothing matches exactly. These come close:”. Short words are left alone (“mouse” is not “house”) and nonsense still finds nothing. Arabic words now match with or without the article (الشاطئ and شاطئ, الشمس and شمس). In all 33 languages, with tests."
+  },
+  {
+   "n": 105,
+   "change": "Hebrew and Arabic search, fixed for how those languages write: a word with “the”, “and”, “in” or “at the” in front (הכלב, בפארק, بالشاطئ, والقمر, للبيع) finds what the bare word finds; and a two-letter word now counts instead of being skipped as filler (ים sea, أم mother, أب father, الجد grandfather), matching only itself, so “أم” no longer finds “أمواج” (waves) and “ים” no longer lists every recipe. Tests in Hebrew and Arabic."
+  },
+  {
+   "n": 106,
+   "change": "The accessibility pass (axe: WCAG A and AA plus best practice, light and dark) now also covers Saved with one of your own recipes (its Edit button and New recipe) and a search that comes close (its line above the results). No violations."
+  },
+  {
+   "n": 107,
+   "change": "English words now work in the languages not written in Latin letters (Arabic, Bengali, Chinese, Greek, Gujarati, Hebrew, Hindi, Japanese, Korean, Marathi, Russian, Tamil, Telugu, Thai, Ukrainian, Urdu): “dog”, “sunset” or “birthday” find their recipes there too, as people often type them; they cannot be mistaken for those languages' own words. Hindi, Urdu and Bengali also take their everyday Latin spelling (kutta, shaadi, chaand; shadi, eid, mehndi; biye, kukur, pujo). Spanish and Portuguese “mar” (sea) no longer finds the shop recipes. Tests in six languages."
+  },
+  {
+   "n": 108,
+   "change": "“Not in the list?” now comes after the list of iPhones, where it reads naturally once the list has been seen, and the list starts higher on the screen, which matters at the largest text sizes (found by checking this round's additions at the largest size in German, Tamil, Arabic, Japanese and Greek). Test."
+  },
+  {
+   "n": 109,
+   "change": "Search reads letters the way people often type them: Vietnamese đ as d (“dong” finds what “đông” finds), Polish ł as l (“tlum”), Turkish ı as i (“kis”), German ß as ss, and œ, æ, ø as oe, ae, o; full-width and half-width letters, which Japanese and Chinese keyboards produce, are read as the usual ones (ｄｏｇ, ｶﾒﾗ). Tests in Vietnamese, Polish, Turkish, English and Japanese."
+  },
+  {
+   "n": 110,
+   "change": "Search ranks a word found whole above longer words it only starts: Turkish “kış” (winter) now brings the snow recipes first instead of “kişi” (person), English “sea” and Spanish “mar” the coast ones before “season” or “marco”. And invisible joining marks no longer split a word: Telugu బర్త్‌డే (birthday) finds Birthday Candles first whether or not the keyboard puts the joiner in. Tests in Turkish, English, German and Telugu."
+  },
+  {
+   "n": 111,
+   "change": "Translations: a review of this round's new phrases in all 32 languages fixed 42 strings in 21 of them. The editor's line about the Camera app's controls no longer puts the phone's name where the grammar needs a case ending it cannot take (Czech, Polish, Romanian, Tamil) and is grammatical in Russian and Marathi; the Save and New recipe buttons are named the way each language names buttons (Arabic, Bengali, Gujarati, Hindi, Marathi, Polish, Romanian, Tamil, Telugu, Thai, Turkish, Urdu, Vietnamese); the line above near matches reads naturally (Czech, German, Greek, Malay, Romanian, Thai, whose wording was wrong, and Japanese with its full-width colon); and Russian “Help and contact”, Dutch “on the back”, the Japanese name of the Camera app, the Indonesian word for app and Tamil instructions now match the rest of each language."
+  },
+  {
+   "n": 112,
+   "change": "The App Store screenshots (English and Spanish, both sizes) and the README overview show the app as it is now: the everyday recipes first, the checklist's line under How to set it, Saved with the most recent first, and “Not in the list?” under the list of iPhones. The one screen that had not changed is left as it was."
+  },
+  {
+   "n": 113,
+   "change": "The keyboard's Search key now closes the keyboard, so the recipes it found are no longer hidden behind it; the words and the results stay. While a Japanese or Chinese keyboard is still composing a word, Enter only confirms it, as before. Test."
+  },
+  {
+   "n": 114,
+   "change": "VoiceOver now hears when the recipes shown only come close to what was typed: after the count it reads “Nothing matches exactly. These come close:”, as the line above the cards says on screen. A search that matched says only the count. In all 33 languages, with a test."
+  },
+  {
+   "n": 115,
+   "change": "Search answers about three times faster while typing: the list is rebuilt only when the recipes it shows change (starting the next word, or a letter that finds the same recipes, leaves it as it is), the cards are all measured before any is changed, so the page is laid out once instead of once per card, and the text search reads is built ahead after the app starts, so the first letter typed answers as quickly as the rest. Measured with the processor slowed four times, as on an older iPhone: about 90 ms per letter before, 32 ms now; the first letter 186 ms before, 18 ms now. Test."
+  },
+  {
+   "n": 116,
+   "change": "Urdu says “tap” one way throughout: the three hints that said ٹیپ کریں (Saved when empty, no recipe for these choices, the editor's note) now say … پر تھپتھپائیں, as the app's 48 other Urdu instructions do. A check keeps it that way."
+  },
+  {
+   "n": 117,
+   "change": "New recipe, Autumn Leaves: reds and golds that glow instead of washing out, at 2x with the Vibrant style and a little less exposure, with tips for leaves lit from behind (“they glow like stained glass”), for gray days, and for keeping white sky out of the frame. It adapts to every iPhone like the others and is in all 33 languages (Herbstlaub, Hojas de otoño, 紅葉, पतझड़ …). Test: its name finds it first, in English and Spanish."
+  },
+  {
+   "n": 118,
+   "change": "New recipe, Festive Lights: strings of lights, candles and lanterns glowing in their own colors, for any festival (Diwali, Christmas, Hanukkah, New Year), with the Cozy style (Warm on the iPhone 17e), less exposure so the bulbs keep their color, Night mode left to the camera and the flash off; tips for leaving one lamp on, lowering exposure until the bulbs show their colors, and steadying the phone in the dim light. In all 33 languages (Festliche Lichter, Luces de fiesta, お祝いの灯り, 节日灯光 …). Test: its name finds it first, in English and German."
+  },
+  {
+   "n": 119,
+   "change": "New recipe, Aquarium: fish behind glass, sharp and without reflections, with the Vibrant style, a little less exposure and the flash and Night mode off (moving fish blur in Night mode); tips for holding the lens close to the glass at a slight angle so the room does not reflect, why the flash stays off, and how to show a child watching the fish as a dark shape against the glowing tank. In all 33 languages (Acuario, Akvaryum, 水族館, ตู้ปลา …). Test: its name finds it first, in English and Japanese."
+  },
+  {
+   "n": 120,
+   "change": "The App Store listings in all 33 languages, the notes for App Review and the README now say 91 recipes instead of 88 (in Russian and Ukrainian with the singular noun that 91 takes: 91 рецепт); a check keeps the listings in step with the number of recipes in the app."
+  },
+  {
+   "n": 121,
+   "change": "In season, the recipes made for the time of year open the list: Autumn Leaves from mid-September to November in the northern hemisphere and mid-March to May in the southern (never in the tropics, where leaves do not turn), Festive Lights from mid-October to early January everywhere (Diwali, Christmas, Hanukkah, New Year); the rest of the year the list opens with the everyday recipes as before. The time zone tells the hemisphere, as it already does for Now. Tests for London, Sydney, Singapore and New York at different dates; the Telugu joiner test now checks that both spellings find the same recipes, since in season a festive recipe can share the top with Birthday Candles."
+  },
+  {
+   "n": 122,
+   "change": "The README says what this round added (search in everyday words with slips forgiven, in every language; recipes for the time of year first), and the App Store screenshots and README overview show the app as it is now: in mid-October the list opens with Autumn Leaves. The screens that had not changed are left as they were."
+  },
+  {
+   "n": 123,
+   "change": "Search reads words run together, as German, Dutch and Swedish write them and as people type fast: a long word no recipe has is read by its longest start the recipes do have, at least five letters (or a whole four-letter word), so “Hundefoto” finds the pet recipes, “Geburtstagsfeier” and “verjaardagsfeest” Birthday Candles, “Sonnenuntergangsbild” the sunsets, “hundbild” the pets and “birthdayparty” Birthday Candles, under the line that says these come close. A long word with nothing in it still finds nothing. Tests in German, Dutch, Swedish and English."
+  },
+  {
+   "n": 124,
+   "change": "The App Store app follows the iPhone's Bold Text: with Bold Text on in Settings › Accessibility › Display & Text Size, Destello starts in bold, and it follows the switch at once when it is changed while the app is open. Destello's own Bold Text switch, once set, still wins. (The web app cannot read that setting, so its own switch stays the way there.) Test with a simulated shell."
+  },
+  {
+   "n": 125,
+   "change": "The App Store app follows the iPhone's Reduce Transparency (Settings › Accessibility › Display & Text Size): the tab bar, the toast and the sheets become solid instead of glass, including the bar at the top of a scrolled sheet, and they change at once when the setting is switched while the app is open. WebKit does not tell the page about this setting, so the shell does, along with Bold Text. Tests with a simulated shell."
+  },
+  {
+   "n": 126,
+   "change": "The App Store app follows two more of the iPhone's accessibility settings that WebKit does not report to the page: Button Shapes underlines the text buttons (Clear, Edit, Why?, the phone's name at the top), and On/Off Labels marks the switches in Settings with a small ring when off and a bar when on, as iOS does; both change at once when switched while the app is open. Tests with a simulated shell."
+  },
+  {
+   "n": 127,
+   "change": "Search knows camera terms, in every language: the lens as the recipe uses it on this iPhone (“telephoto” finds the recipes at 2x and beyond, “ultra wide” those at 0.5x; Teleobjektiv, 超広角 …), video and photo formats as people type them (120fps, 240fps, 48mp), astrophotography (Astrofotografie, 天体写真 …) and aperture (Blende, 絞り …). Tests in English, German and Japanese."
+  },
+  {
+   "n": 128,
+   "change": "The App Store app keeps your place if iOS stops its web content in the background (most likely while you are in the Camera app setting a step): it reloads the page at the address it had, so the open recipe comes back with the steps you ticked, instead of the list from the top. The boot script is renewed first, so Bold Text and the other display settings are the current ones (also after they change while the app is open), and a page that keeps crashing is reloaded at most three times a minute. A check in the tests (found by a review of the app as App Review would see it)."
+  },
+  {
+   "n": 129,
+   "change": "The support page and the privacy policy give one way of contact that works for everyone, your e-mail address, instead of also linking to the issues of a GitHub repository that is private (a visitor would get “not found”); and the support page now says where Delete really is (open your recipe and tap Delete at the bottom; the editor has none). A check keeps both true (found by a review of the app as App Review would see it)."
+  },
+  {
+   "n": 130,
+   "change": "A shared recipe says which iPhone it was written for, with the notes for that phone, the Before you start settings its steps refer to, the steps, the line for afterwards and the tips: everything the recipe shows, so the person it is sent to can follow it (before, it had only the name, the note and the steps, which can say “the setting from Before you start”). A check in the tests."
+  },
+  {
+   "n": 131,
+   "change": "Ticked steps are kept for each recipe for three hours, so closing it by accident, looking at another recipe or a trip to the Camera app loses nothing; after that the recipe starts fresh for the next time out. When the last step is ticked, “All set” also shows as a message at the bottom of what you see, and every message now shows in the recipe (or other sheet) that is open, instead of behind it, where it could not be seen and its button not tapped (Link copied, for one). The line for afterwards (put the style back to Standard) stands out in a box instead of small grey text. Tests for each."
+  },
+  {
+   "n": 132,
+   "change": "Now and the order of the list. A recipe made by day and by night (indoors: a birthday, the aquarium, the living room) works at any light, so Now at sunset or dusk no longer leaves Parties, Kids or Pets with nothing just when an October birthday party starts. Under Now only Now looks pressed (one tap, one choice); the light it found has a ring, and tapping it makes it the choice. Autumn Leaves leads the list from about 31° north or south, so not in Riyadh, Dubai or Cairo, where leaves don't turn (still in Shanghai, for China). And search ties go to the recipe a word is most about, the more of its own choices have the word and the fewer others share their group (شاطئ, beach, now lists Blue Coast first, 夕日 Sunset Silhouette), then the everyday order instead of the season's (Strand no longer starts with Herbstlaub). Tests for each."
+  },
+  {
+   "n": 133,
+   "change": "Search reads what you want to photograph. The words for taking a photo (photo, how, best, shoot; fotografieren, fotografar, تصوير, 写真, 拍, ถ่ายรูป …, a list in each of the 33 languages) are skipped when something else is typed, so “Mond fotografieren” finds the moon instead of a recipe whose tip happens to say Fotografiere, and “photo” alone still searches. A phrase typed without spaces that no recipe has (月の写真, 花火の撮り方, 拍月亮, ถ่ายรูปดวงจันทร์) is read word by word. With three or more words, the recipes missing just one follow the full matches under “These come close:” (“birthday party at home” keeps the birthday recipe). Vietnamese two-letter words count as whole words (bé, cá, mẹ; “Bể cá” finds the aquarium). Tests in ten languages, and a check that every recipe's own name still finds it among the first three, in all 33."
+  },
+  {
+   "n": 134,
+   "change": "Spellings people type both ways now find the same recipes. Arabic is matched without its vowel marks and hamza seats, with one form of alef, yeh and teh marbuta (أضواء and اضواء, شاطئ and شاطي, القَمَر and القمر); Hindi and Marathi without nukta and with anusvara for chandrabindu (चाँद and चांद, फ़ोटो and फोटो); Vietnamese keeps its marks, which tell its words apart (bé, baby, finds the baby recipes and bè, friends, the friends one), while a word typed without them matches the unmarked text (be ca finds bể cá). Urdu words that start like the Arabic article stay whole (الاؤ, campfire). And in the 17 languages that show some English, a recipe's English name finds it (Starry Sky in Japanese). Tests for each, and the own-name check in all 33 languages still passes."
+  },
+  {
+   "n": 135,
+   "change": "The first question lists the iPhones first and the help below them, so at the largest text size the answers are on the first screen instead of below a scroll (and on a small iPhone the help is no longer cut off). Closing it without an answer says so: “Steps are for iPhone 17 Pro until you choose your iPhone”, with Choose to bring the question back, in all 33 languages. And a recipe's notes for this iPhone (no 0.5x lens here, the earlier Photographic Styles, ProRAW only on Pro models) come after its steps, which already do what they say, instead of pushing the steps down. Tests for each."
+  },
+  {
+   "n": 136,
+   "change": "Make my version follows the chosen iPhone, as it says it does: on the iPhone 17e it offers no ProRAW, macro, Action mode or Dual Capture, and its five earlier Photographic Styles by the names its steps use (Standard, Rich Contrast, Vibrant, Warm, Cool), with the recipe's own style chosen (Warm for Amber or Gold) and no Tone, Color or Palette; 4K at 120 fps only where the phone has it. An edited form asks before it goes: the X, Escape or a pull down from its header shows “Discard your changes?” with Discard, in all 33 languages, instead of losing a new name in one tap. And a missing name is said under the field, which gets the focus, until something is typed (before, the browser's bubble showed, in English). Tests for each."
+  },
+  {
+   "n": 137,
+   "change": "VoiceOver, keyboard and touch polish from the accessibility review. Messages are one status line that stays in the page, empty when there is nothing to say instead of hidden, and one moved into an open sheet is written a moment later, so VoiceOver hears each one; after Delete, Undo has the focus, one tap or key away; “Added to Saved” from a shared link shows in the recipe it opens, not behind it. The Now sentence is one live line that stays in the page, so its change is heard, not recreated with the choices. In a recipe, “How to set it” is the heading alone, with the progress line after it. Clear moves the focus to the first choice instead of losing it. The Saved star is darker in light mode (4.2:1 on white, was 2.4:1), and Save in the editor's header and the About links are 44 pt tall. Tests for each."
+  },
+  {
+   "n": 138,
+   "change": "A choice that would show no recipe is drawn as a dashed outline instead of only a lighter label (so it stays clear with Increase Contrast), and tapping it says why: “No recipe matches these choices. Tap Clear to see them all.” Right to left, a number keeps its Latin unit with it and in order (24 MP, 30 fps, 35 mm, 10 s, not MP 24), in the app's text and in the recipes, and the Arabic timer reads 3 ث. And fixes from the review of the translations: Hindi and Arabic step 1 says to choose the mode (फ़ोटो मोड, وضع «صورة») instead of reading as “choose a photo”, and both name Photos › Edit as iOS does; Portuguese menus say Ativado, Desativado and Automático like the Camera app; German “Zurücksetzen” instead of “Löschen” for Clear; German and Portuguese search hints short enough to show their examples; Japanese no-match advice about kanji and kana, not spelling. Tests for each."
+  },
+  {
+   "n": 139,
+   "change": "The iPhone 15 and 16 models join the list: iPhone 15, 15 Plus, 15 Pro, 15 Pro Max, 16e, 16, 16 Plus, 16 Pro and 16 Pro Max, with profiles checked against Apple's spec pages and model lists and verified independently, and recognised by the App Store app. Each gets its own lenses (3x on the 15 Pro at 77 mm, 5x on the Pro Max and 16 Pro), styles (the earlier Photographic Styles on the 15 models and the 16e), ProRAW, macro, LiDAR, Action and Cinematic modes as it has them; a lens that saves 12 MP (the 15 and 16's Ultra Wide, the 15 Pro's telephoto) says so instead of offering 48 MP; the iPhone 15's Ultra Wide that cannot focus close gets its own macro note; no Audio Mix step before the iPhone 16; the 16e's Portrait mode, people only, leaves out the pet portraits. The 15 Pro's 28 and 35 mm are given as a crop, since their Settings name there is not confirmed. The iPhone Air and 17e lose Cinematic mode, which neither has (Apple lists only Cinematic video stabilization): their Cinematic recipes record Video with a note. “Not in the list?” now points at the 16e, 15 and 15 Pro, the closest to an older iPhone, in all 33 languages, and the support page names every model. Tests for each."
+  },
+  {
+   "n": 140,
+   "change": "The App Store listings in all 33 languages name the iPhone 15 and 16 models and say “iPhone 15 and later”, and promise 60+ recipes instead of 91, since each iPhone lists only those it can make (65 to 91), each promotional text still within App Store Connect's 170 characters; the notes for App Review explain it, and the README, the page description and FRAMEWORK.md follow. New App Store screenshots in English and Spanish and a new overview image show this round's changes (the phones from iPhone 15 in the first question, the light Now found with a ring), and the screenshot tool discards its edited form now that Escape asks first. Tests: the listings promise no more recipes than the fewest any model lists, and name every iPhone the app knows."
+  },
+  {
+   "n": 141,
+   "change": "Everyday words find their recipe, in all 33 languages (from a vocabulary pass, reviewed): Indoor gets its own words (home, house, living room; casa, Zuhause, おうち, घर, بيت …), so “birthday party at home” lists the birthday recipe first; beach and sea are Coast words, so “beach”, “playa”, “Strand” and “praia” list a coast recipe first; holidays and family words people type (Silvester, Réveillon, Ano Novo, رمضان, होली, दीपावली, お正月, 七五三, bday, grandkids, cachorrinho, イヌ …); and a recipe's own words, which count like its note: fish, goldfish and zoo for the aquarium (pez, Goldfisch, سمك, मछली, すいぞくかん, さかな), leaf and foliage for autumn leaves (Laub, もみじ), दीया and Weihnachtsmarkt for festive lights, はなび and Silvester for fireworks, كيكة for a birthday, and more for 20 recipes (“dinner” still finds food first). Tests in eight languages; every recipe's own name still finds it among the first three in all 33."
+  },
+  {
+   "n": 142,
+   "change": "Fixes from an independent review of this round. Your own recipes keep the 3x and 5x lenses of the iPhone 15 Pro and 16 Pro models after a reload, a sync or a shared link (the settings check knew only the other lenses). A recipe made by day and by night counts for any light when you choose one, but search reads its own times, so “kids at sunset” no longer lists the indoor birthday. The editor offers no Cinematic mode on the iPhone Air, 17e and 16e (a Cinematic recipe starts as Video) and no Audio Mix before the iPhone 16. Ticked steps come back only to the same steps on the same iPhone. Discard gets the focus, the missing-name message scrolls into view at the largest text sizes, “All set” is said once, a message waiting to show is not replaced, and Undo puts the focus on the recipe it brings back. Without ProRAW, a 12 MP lens or crop says 12 MP; the 16 Pro keeps its 48 MP macro step. Search skips “mode”, “configuración” and a few short words, reads 生日派对 as 生日 + 派对 and うちの犬 as a dog, Vietnamese syllables match only whole ones, and shows one “These come close” line. The App Store app falls back to the start page instead of a blank screen when a page keeps crashing. Tests for each."
+  },
+  {
+   "n": 143,
+   "change": "Follow-up to 141: the search vocabulary takes the vocabulary pass's final lists, which drop general words that let one recipe win ordinary searches in other languages. Meal words list the food recipes first again (cena, Abendessen, dîner, pranzo, jantar, ужин, 夕食, عشاء …, not Everyone at the Table); tree, university, show and concert words no longer put Festive Lights, the graduation or the school play first (árbol, albero, Uni, 大学, teatro, 공연 …); the “new” half of New Year phrases is gone (nuevo, novo, нов…, नया, mới); bonfire finds the campfire, not the fireworks. Every recipe's own name still finds it among the first three in all 33 languages."
+  },
+  {
+   "n": 144,
+   "change": "The README's notes for working on the app are current: an iteration is published with git push (GitHub then checks and deploys it), adding a phone means its line in DEVICES and its hardware identifier in MODELS, a recipe can carry its own search words (WORDS, and a fourth entry in each pack), and where each choice's everyday search words and the words search leaves out (kw.skip) live. The iteration tool's own note says the same."
+  },
+  {
+   "n": 145,
+   "change": "README, contributor guide and issue templates for GitHub",
+   "details": "The README now says what Destello is and who it is for, then lists its highlights, the supported iPhones and languages, how to get it (web app or App Store), and how to build and test it, with a map of the project. It corrects older notes: pushes to main are checked, and publishing to GitHub Pages is started by hand; 19 recipes are built around one model's own hardware.\n\nCONTRIBUTING.md sets out the ground rules (a source for every camera fact, plain words, every language, accessibility, privacy) and the steps to add an iPhone, a recipe, text or search words. Issue forms cover a wrong step, a translation and a recipe idea; a pull request template lists the checks.\n\nThe iteration tool writes a short subject (Iteration N: summary, at most 72 characters) and puts the details in the commit body, wrapped at 72 columns. FRAMEWORK.md's device table and notes match the current data."
+  },
+  {
+   "n": 146,
+   "change": "iPhone 16e: saved pet portraits open as a photo at 2x",
+   "details": "Portrait mode on the iPhone 16e works with people only, so the pet portraits were already left out of its list. Opened from Saved or from a shared link, though, they still said to choose Portrait and set the f-number, with no note. Now a built-in recipe whose subject is not a person switches to Photo at 2x on that phone, and a note says why and to leave space behind what you are photographing for a softer background. Your own recipes made from scratch have no subject and keep Portrait; a person's portrait keeps it too.\n\nThe note is translated in all 32 languages, with the names iOS uses there for Portrait and Photo. Tests open Cat by the Window and Window Portrait on the 16e."
+  },
+  {
+   "n": 147,
+   "change": "Messages inside a sheet no longer move its content",
+   "details": "A message shown inside an open sheet (All set, Discard your changes?, Added to Saved) sat in the sheet's flow, so it added 68 px to the scroll height. Scrolled to the end, the content jumped back down under the finger when the message went 2.5 s later, and a short sheet grew and shrank. The message now sits in a zero-height holder that rides at the bottom of the view, so it floats over the content and nothing moves when it comes or goes. Outside a sheet it is unchanged.\n\nA test scrolls Starry Sky to the end while All set shows and checks that the scroll height and position stay the same after it goes. The 44 pt touch-target checks allow for the rounding of a sheet still sliding into place (44.0000076 one time, 43.9999924 the next)."
+  },
+  {
+   "n": 148,
+   "change": "Search: tighter close matches, Hindi घर, Japanese phrases",
+   "details": "Three changes to search, from the last review.\n\nThese come close: with three or more words, the recipes missing one word are listed only if they have the rarest word typed, the one that says most what to photograph. \"dog at the beach at sunset\" lists the dog recipes that miss the beach or the sunset, 2 instead of 27 beach and sunset recipes. The count is of the recipes with every word; those that come close follow their own line. When no recipe has every word (\"family dinner\"), the list now says so too.\n\nTwo-letter words count in the Indian scripts, as they already did in Hebrew, Arabic and Vietnamese: घर (home) in Hindi and Marathi, ઘર in Gujarati and ঘর in Bengali lists the 34 recipes at home instead of all 86. The words they use for of, and, is, my and the like are left out.\n\nJapanese: a word in hiragana that no recipe has (たのしい, fun; かわいい, cute) is left out whole, instead of being read as pieces other words share, and pieces the word breaker split too far are put back where the recipes have them whole (誕生 + 日 is 誕生日, birthday), so たのしい誕生日 finds Birthday Candles first. さくら, サクラ and 花見 find the flower recipes, as 桜 does.\n\nTests for each, in English, Hindi, Bengali and Japanese."
+  },
+  {
+   "n": 149,
+   "change": "A security policy, a current project tree and a code map",
+   "details": "SECURITY.md says how to report a security problem privately (through the contact on the support page, not an issue), which version is supported, how Destello handles data (on the phone, no account, no server, nothing sent), and where outside input reaches the app: shared recipe links, the App Store app's three-message bridge, and the offline cache. The README and CONTRIBUTING.md point to it.\n\nFRAMEWORK.md's project tree is current: it named the old folder and left out the App Store app, the listings, the site pages, the iteration tool and the other tools. A code map lists the sections of src/app.js and what each does, with the main functions (adapt, plan, open, typed, scores, render)."
+  },
+  {
+   "n": 150,
+   "change": "Turned sideways, the app clears the Dynamic Island",
+   "details": "The page used the safe areas at the top and bottom only, so with the iPhone turned sideways the installed web app ran under the Dynamic Island and the rounded corners at the sides. It now keeps clear of them on the left and right as well. The App Store app, which only stood upright, now turns with the phone as the web app does: recipes open as a centred sheet, the navigation bar and the close button stay on screen. Turning works for people whose iPhone is mounted on a wheelchair or a stand, or who simply hold it that way.\n\nThe web app's install description still said iPhone 17 and later; the build now writes it from the page's own description (iPhone 15 and later), so the two cannot drift apart.\n\nTests open a recipe at 874 x 402 and 956 x 440 and check that the navigation bar, the sheet and its close button fit, that the install description matches the page's, and that the App Store app allows both orientations."
+  },
+  {
+   "n": 151,
+   "change": "Translation fixes for this round's text in 17 languages",
+   "details": "A review of the text added in this round (the phone question's reminder, Discard your changes?, the notes for 12 MP lenses, macro and the 16e's Portrait mode, These come close) in all 32 packs found 32 strings to fix in 17 languages.\n\nDiscard buttons that read as Cancel or Ignore, so someone wanting to keep editing could tap them and lose their changes: Turkish Vazgeç (iOS Cancel), Marathi and Gujarati Cancel, Swedish Ignorera and Dutch Negeren. They now name the changes or say throw away (Değişiklikleri sil, बदल रद्द करा, ફેરફારો રદ કરો, Släng, Gooi weg), with questions to match; Telugu takes its polite form.\n\nGrammar around the phone's name: Czech and Polish say U modelu / W modelu {dev}, as elsewhere in those packs, instead of an uninflected name after a preposition; French starts with Sur {dev} instead of an unelided de iPhone. Russian, Ukrainian and Thai put a word for the lens between the phone and the lens (На iPhone 15 объектив 0.5x), which had read as one name.\n\nWording: the softer background behind a pet is called blurred, as each pack says elsewhere (Bengali, Gujarati, Telugu, Tamil, Romanian, Czech, Polish); Urdu says مراحل for steps; Thai says for, not belongs to; Arabic and Dutch buttons take the pack's own form (اختيار, Kies); straight apostrophes in Dutch and Turkish and no hyphens before Tamil suffixes, as in the rest of those packs; a question mark in Thai."
+  },
+  {
+   "n": 152,
+   "change": "GitHub runs the full test suite on every push",
+   "details": "GitHub checked each push with lint, the build and HTML validation only; the test suite ran only here, before each commit. A test job now runs tools/test.mjs on every push to main, in Chromium through Playwright 1.56.1 (the version the tests were written with), with the same fonts: Inter as the system font, standing in for SF Pro, and the Japanese, Chinese, Thai and other fonts Playwright installs with Chromium, so the layout checks measure the same text. When it fails, the screenshots are kept for a week. The README's badge covers both jobs, and the README and CONTRIBUTING.md say what is checked."
+  },
+  {
+   "n": 153,
+   "change": "Skip to the recipes, for the keyboard",
+   "details": "With a keyboard (Full Keyboard Access on iPhone, or a keyboard on a tablet or computer), reaching the first recipe meant tabbing past the phone's name, the search field and about twenty choices. The first stop on the page is now a Skip to the recipes button, seen only while it has the focus: it moves the focus to the first recipe and brings it to the middle of the screen, clear of the navigation bar, or to the search field when no recipe is listed. It shows on Recipes only. VoiceOver reads it first too, so a swipe and a double tap skip the questions.\n\nTranslated in all 32 languages with each pack's own word for recipes. Tests check that the first Tab on a fresh page lands on it, that it is 44 pt tall and in view while focused and out of sight otherwise, and that Enter moves the focus to the first recipe."
+  },
+  {
+   "n": 154,
+   "change": "Checks run on every push; Deploy app only by hand",
+   "details": "The checks and the Pages deploy shared one workflow named Deploy app, so every push showed up as a deploy and the README's badge read Deploy app. Now Checks (.github/workflows/checks.yml) runs lint, the build, HTML validation and the full test suite on every push to main and on every pull request, and the badge shows it. Deploy app (pages.yml) only publishes, when started by hand, after linting, building and validating. The README and CONTRIBUTING.md say which does what."
+  },
+  {
+   "n": 155,
+   "change": "Recipes received by link open, edit and delete again",
+   "details": "A recipe shared as a link carries no id, and the check that should have given it one read the missing id as the text \"undefined\", which passed. So the received recipe was stored without an id: the address showed #undefined, its card in Saved opened nothing once its sheet was closed, Edit failed, it could not be deleted, and two received recipes collided. Found by an independent review.\n\nEvery recipe of your own now gets an id that is its own: a string of letters, digits and dashes that no built-in recipe and none of your other recipes has. One stored without an id by the earlier version is given one when the app starts, and it is saved at once, here and in the claude.ai copy, so it stays the same after a reload.\n\nThe sharing test now reloads (the received recipe reopens from its address), opens it from Saved, reopens it by its address, edits it, receives a second one, deletes one of the two, and repairs a recipe stored without an id."
+  },
+  {
+   "n": 156,
+   "change": "Now: the light where most people in a wide time zone live",
+   "details": "Now finds the light from the time and the time zone, with no location request, using a point for each zone: its namesake city. In wide zones that city sits at one edge. Kolkata is at India's eastern edge, so at 17:45 in October Now said \"It's night\" and listed the night recipes while the sun was still 5° up in Mumbai; sunset light comes 40 to 65 minutes later in Mumbai, Delhi or Bengaluru, longer than the whole window. The same held for Shanghai in China and for New York and Chicago in their zones. Found by an independent review.\n\nThe time-zone table now uses a point near the middle of where the people live in the zones where it matters: India, China, the US Eastern, Central and Mountain zones, Pakistan, Nigeria, Saudi Arabia and Turkey. The far edges are now 20 to 35 minutes off instead of an hour. Old zone names (Asia/Calcutta, PRC, US/Eastern) follow.\n\nTests: Now at 17:45 in India and 17:50 in China gives sunset light; the New York and London checks still hold."
+  },
+  {
+   "n": 157,
+   "change": "Editor: longer names, kept tips, lenses each mode has",
+   "details": "Four fixes to Make my version and New recipe, from the independent review.\n\nThe name field took 40 characters while a copy is named \"My …\" in each language, up to 52 characters (in French, Italian, Greek, Hungarian, Tamil and others: 132 recipes in 24 languages), so typing in the suggested name did nothing until something was deleted. It now takes 60, as many as are kept.\n\nTips: the editor saved any number of tips of any length, but only 12 of up to 300 characters were kept, so the rest vanished after a reload. Both now keep 20 tips of 300 characters, so what you see after Save is what stays.\n\nThe Lens menu listed every lens of the phone for every mode, so a recipe could ask for 0.5x in Portrait or the 28 and 35 mm crops in Video. It now lists what the chosen mode has: no 0.5x in Portrait, and 1.2x and 1.5x in Photo only (Apple; PetaPixel, September 2023). A recipe of your own made otherwise uses 1x.\n\nOn the iPhone 16e, whose Portrait mode works with people only, a copy of a pet portrait now starts as a photo at 2x, as its steps already did, and Portrait is not offered for it.\n\nTests for each, in German and on the 16e."
+  },
+  {
+   "n": 158,
+   "change": "Search: New Year phrases, hiragana, fewer filler words",
+   "details": "Fixes from the independent review, including a regression from iteration 148.\n\nWords people write apart that the recipes have as one word are now read together, two or three at a time, before the short words go. So \"new year\" and \"new year's eve\" find Fireworks, \"christmas tree\" finds Festive Lights, and so do año nuevo, ano novo, nouvel an, năm mới, नया साल, árbol de navidad, árvore de natal, albero di natale and others in 22 languages; \"sun set\" reads as sunset. Before, \"new\" matched newborn and a tip's \"a new scene\", so New Year searches listed the school play or the kids recipes and never Fireworks.\n\nWords that say nothing about what to photograph are left out: look, vibe and the numbers one to five in English (\"old film look\" lists the film recipes again, \"two dogs\" the dog), and in Hindi, Marathi, Gujarati and Bengali the numbers and time words that two-letter words brought in (दो, आज, कल, सब …), so दो कुत्ते (two dogs) lists the dog recipes first again.\n\nJapanese written in hiragana, as children and many people type: ほし, つき, やま, よる, そら, ゆき, ゆうやけ, けしき, まつり and うんどうかい find what their kanji find (Starry Sky for ほし), and a word the word breaker cuts to nothing is read whole instead of showing every recipe. 新年 finds Fireworks.\n\nTests for each in English, Spanish, Portuguese, French, Italian, Vietnamese, Japanese and Hindi."
+  },
+  {
+   "n": 159,
+   "change": "Notes name the phone; Texture is not set by itself",
+   "details": "Notes under the steps that contradicted the phone, from the independent review.\n\nOn the iPhone 15 Pro and 15 Pro Max, recipes at 4K 120 fps or 4K Slo-mo said \"4K 120 fps is on Pro models only\" to someone holding a Pro. The notes now name the phone: \"iPhone 15 Pro records 4K at up to 60 fps, so this uses 4K 60 fps\" and \"iPhone 15 Pro has no 4K Slo-mo, so this records 1080p at 240 fps\".\n\nStudio Headshot, listed on 14 phones, said \"Texture: only on iPhone 18 Pro. iPhone 16 sets this automatically\", but no iPhone adds Texture by itself. Texture now has its own note (\"Texture is only on iPhone 18 Pro, so photos on iPhone 16 come out without it\"); shutter speed and white balance keep theirs, since a phone does set those itself. \"Portrait mode has no Night mode on these iPhones\" names the phone too. The line after the steps puts back only what the recipe changed: Texture without White Balance for Studio Headshot on the iPhone 18 Pro.\n\nSchool Play from Your Seat needed a 4x lens exactly, so the 15 Pro Max, 16 Pro and 16 Pro Max, which have 5x, did not list it, and \"school play\" there found the waterfall time-lapse first. It now lists on any phone with a telephoto of 4x or longer; the steps use the nearest lens. And Restaurant Plate's card says Appetizing, as the rest of the English does.\n\nAll changed notes are translated in the 32 languages, with each pack's own names for the modes and settings."
+  },
+  {
+   "n": 160,
+   "change": "Tips skip what the phone lacks; docs match the repository",
+   "details": "Tips that named a feature the phone does not have, from the independent review: Ski Action on the iPhone 16e and 17e said \"Action mode needs good light\" right under the note that the phone has no Action mode; Cinematic Portrait on the iPhone 15 models talked about Audio Mix, which came with the iPhone 16, and on the 16e, 17e and Air about Cinematic blur in what is there normal video; Garden Flowers and Café Table pointed to macro on phones without it; Coastline Blue and Room for Rent to the Ultra Wide, and Graduation Cap Toss to 120 fps, on phones without those. Each such tip now carries the same need as the steps (Action mode, Audio Mix, Cinematic, macro, the Ultra Wide, 120 fps) and shows only on phones that have it, in the recipe, in the shared text and in Make my version, in every language.\n\nThe docs and metadata that disagreed with the repository: the README and FRAMEWORK.md said git push publishes an iteration (it runs the checks; publishing is the separate Deploy app workflow); FRAMEWORK.md still said iPhone 17 and later; package.json said version 1.0.0 and the ISC license, while the app is 0.1 and no license has been chosen (now 0.1.0 and UNLICENSED, all rights reserved)."
+  },
+  {
+   "n": 161,
+   "change": "Now and the open recipe survive a reload or a relaunch",
+   "details": "Two things lost on the way back from the Camera app, from the independent review.\n\nNow: Safari reloads the page after a trip to the Camera app, and the reload kept the light Now had found as an ordinary choice, with Now off, so an hour later the list still showed sunset recipes at night and nothing refreshed it. Now is now kept as Now: after a reload it reads the light again (and still does whenever the app comes back to the screen).\n\nThe open recipe: when iOS closes the installed app in the background (the App Store app, or the web app on the Home Screen), the next launch starts at the first page, so the recipe that was open and its ticked steps were gone, though the README promises they are kept while you switch to the Camera app. The open recipe is now remembered on the phone while it is open, and the ticks are kept there too (not only for the tab) for the same three hours; the next launch reopens it with its ticks. A recipe closed on purpose does not come back, and in a Safari tab, which keeps its own address, nothing changes.\n\nTests: Now on at 17:20 in London, reloaded at 20:30, is still on and reads night; on the Home Screen, a new launch reopens Starry Sky with two ticks, and after closing it, it does not come back."
+  },
+  {
+   "n": 162,
+   "change": "Cancelling the editor goes back to where it was opened",
+   "details": "From the independent review: closing the editor without saving moved the keyboard and VoiceOver focus to the card of whichever recipe was opened last, and cancelling Make my version also closed the recipe it was made from, so a person lost their place and had to find the recipe and open it again.\n\nThe editor now goes back to where it was opened from when it closes without saving (with the X, Escape, a pull down, or Discard): Make my version and Edit in a recipe reopen that recipe as it was, ticked steps and all, with the focus on its title; Edit on a card in Saved puts the focus back on that Edit; New recipe puts it back on New recipe. Saving still opens the saved recipe as before.\n\nTests cancel each of the three and check where the person lands; the older editor tests now expect to be back in the recipe. The screenshot tool closes the recipe before Settings, and its dark Settings shot is dark again: a comment had swallowed the step that switched the appearance."
+  },
+  {
+   "n": 163,
+   "change": "Search reads together only phrases marked as one",
+   "details": "A second independent review found that iteration 158's reading-together step did harm. It joined neighbouring typed words whenever the joined form appeared anywhere in any recipe's text (tips, steps, keyword lists), before the short words went, so everyday searches went wrong: Spanish \"foto de mi niño\" read \"minino\" (kitty) and listed the pets, \"a un bebé\" read \"aún\", \"sol o amanecer\" read \"solo\"; English \"a long exposure\" read \"along\"; Dutch \"zee en strand\" read \"zeeën\" and \"met een\" \"meteen\"; Swedish \"av en\" read \"även\", \"för mat\" \"format\" and \"för middag\" \"förmiddag\"; French \"mer le\" read \"merle\"; Greek \"με τα\" read \"μετά\"; Italian \"tu e\" read \"tue\".\n\nWords are now read together only into phrases marked on purpose with a + in a recipe's own search words (+newyear, +christmastree, +añonuevo, +alberodinatale, +nămmới …), so all of those searches find what they did before 158, while New Year and Christmas tree still find Fireworks and Festive Lights. The New Year greetings people type are added: नए साल, yeni yıl, bonne année, buon anno and gott nytt år find Fireworks. And सब in Hindi (সব in Bengali), \"everyone\", counts again, so सब की फोटो finds Everyone at the Table.\n\nTests search each of the reviewer's examples and the greetings."
+  },
+  {
+   "n": 164,
+   "change": "Now at the edges of wide zones; the editor keeps its lens",
+   "details": "Three follow-ups from the second independent review.\n\nNow: iteration 156 gave wide time zones a point where most of their people live, which is right for Mumbai, Delhi, Guangzhou, Atlanta or Dallas but moved the error to the zones' other edges: at their own sunset, Kolkata, Shanghai, Boston and, in winter, Beijing were told \"It's daytime\". Each wide zone now also lists its edge cities (Kolkata and Mumbai; Shanghai, Harbin and Chengdu; Boston and Atlanta; Chicago and Dallas …). When the middle is in day or night but the light is changing at an edge, Now names that light with that place's times: \"It's sunset light until about 17:33\" at Shanghai's sunset. The commit and comment of 156 said the edges were 20 to 35 minutes off; that was wrong (up to an hour and a half in Harbin), and the comment now says so.\n\nEditor: since iteration 157 the Lens menu lists only what the chosen Mode has, but looking at another Mode and coming back reset the lens to 1x (a copy of Coastline Blue lost 0.5x, Faded Film 35 lost 35 mm). It now keeps the lens the recipe has, or the one picked last, and picks it again when the Mode has it.\n\nDocs: FRAMEWORK.md said Now uses the location if allowed and that tz.js holds each zone's main city; it now says what the app does (the time zone and the clock, never the location; a point per zone with its edges in the wide ones).\n\nTests: Now at the eastern edges' own sunset (Kolkata 17:07, Shanghai 17:17, Boston 17:53) gives sunset light; Coastline Blue's 0.5x survives Portrait and back."
+  },
+  {
+   "n": 165,
+   "change": "Tests wait for the focus instead of a fixed pause",
+   "details": "A follow-up beyond the twenty iterations. GitHub's Checks run for iteration 163 failed once while the same tests passed here and on GitHub for 162 and 164, so a check is timing-sensitive on GitHub's slower runners (the run's log could not be read from this session). The checks added in iteration 162 for where the focus goes after cancelling the editor waited a fixed 50 ms for the editor to send it back; they now wait for the focus itself, up to three seconds. The sharing test waits for the recipe to come back after closing the editor before opening the next link, so the two cannot overlap."
+  },
+  {
+   "n": 166,
+   "change": "Workflows use the current actions, which run on Node 24",
+   "details": "A follow-up beyond the twenty iterations. Every Checks run showed GitHub's warning that actions/checkout, actions/setup-node and actions/upload-artifact v4 run on Node 20, which GitHub has deprecated on its runners. The three workflows now use the current major versions, each confirmed on its official release page and in its action.yml (runs.using: node24): checkout v7, setup-node v7 and upload-artifact v7 in Checks and Upload to App Store; upload-pages-artifact v5 (which uploads with upload-artifact v7), configure-pages v6 and deploy-pages v5 in Deploy app. Their release notes change nothing this repository relies on: checkout v7 stops checking out forks only for pull_request_target and workflow_run, setup-node caches by itself only when package.json names a packageManager (it does not), and dist/ has no hidden files for upload-pages-artifact to leave out."
+  },
+  {
+   "n": 167,
+   "change": "Tips leave out what the phone lacks, and keep the rest",
+   "details": "From the last review: a recipe a phone does not list can still be opened from Saved or a shared link, and there some tips contradicted the note above them. On the iPhone 16e, Pet Portrait and Cat by the Window said Portrait mode recognizes pets while the note says this phone's Portrait works with people only (so it uses Photo at 2x); on phones without Center Stage, Group Selfie praised Center Stage; without ProRAW, Storm Clouds RAW spoke of the RAW file; without an 8x lens, Moon Up Close and Garden Birds said 'at 8x'; without Texture, Summer Film Roll said grain is added; without manual shutter, No-Blur Living Room said to slide Shutter Speed; without macro, Jewelry Macro waited for the flower icon. These tips now carry the flag of what they need (a new one, pets, for Portrait mode that recognizes dogs and cats), so they are left out on those phones, in the sheet, the shared text and Make my version; the two 8x tips now say 'zoomed in this far', true at any lens. The other way round, Garden Flowers and Room for Rent lost general advice on phones without macro or 0.5x, because one flagged tip held both: 'Tap the flower to focus.' and 'Open the curtains and turn on every lamp.' are now tips of their own that every phone shows. The 32 translations follow, each checked by a second reader. A data check now fails if any phone is shown a tip naming Center Stage, RAW, 8x, grain, Shutter Speed, pet recognition, macro, Lens Correction, Action mode or Audio Mix that it lacks. FRAMEWORK.md and CONTRIBUTING.md describe flagged tips. The tests' sheet-closing helper now also waits for the close to take the recipe's address out of the URL: setting the next address before that happened was undone by it, which made a later test open nothing."
+  },
+  {
+   "n": 168,
+   "change": "Save says why instead of cutting tips past the limits",
+   "details": "From the last review: a recipe keeps up to 20 tips of up to 300 characters each (so its share link stays short), but Save cut anything past that without a word: a pasted long tip lost its end mid-word and the 21st tip was gone. Save now stops instead, and says under the Tips field, in red as the missing-name message does, 'Up to 20 tips, each up to 300 characters long.'; the field gets the focus and is announced as invalid, and the message goes as soon as the tips are changed. Nothing is cut silently any more. The new message is translated into the 32 languages, each checked by a second reader. The editor test now checks that 22 tips or a 301-character tip are refused with the message, and that 20 tips are kept after Save and a reload."
+  },
+  {
+   "n": 169,
+   "change": "Now moves one way through dusk and dawn in wide zones",
+   "details": "Found in this round's review: since iteration 164 Now looked at a wide zone's edge cities whenever its middle was in day or night, taking the first edge whose light was changing. In China on a winter evening that went sunset light, dusk, sunset light, dusk, sunset light, dusk, night as Harbin, Shanghai, the middle and Chengdu took turns; India, the eastern US and the other wide zones did the same at dusk and dawn, and the daytime sentence gave a sunset start up to 40 minutes after Now itself switched to sunset light. Now reads the zone as a whole instead (zoneLight): in the evening, sunset light begins with the first of its places to reach it and lasts while the middle has it, then dusk lasts until the last place's has gone; at dawn the same in reverse. So the light only moves forward, and every time in the sentence is when it changes for the zone (Sunset light starts at, until, Dawn starts at). Harbin is no longer an edge of China's zone: its winter sunset, an hour before Shanghai's, stretched sunset light to almost three hours for everyone; Shanghai's already covers Beijing. A new test walks Shanghai (winter dusk and dawn), Kolkata, New York and London through four hours in four-minute steps: the light must go day, sunset light, dusk, night (or the reverse) and change within six minutes of the time it said."
+  },
+  {
+   "n": 170,
+   "change": "Search: split compounds, plural phrases, shown tips only",
+   "details": "Found in this round's review. Since iteration 163 only phrases marked + in a recipe's search words are read together, and no recipe marked the compounds people also type as two words: 'sun set' listed 17 recipes matching 'set' in their steps and none of the 32 sunset ones. Sunset, sunrise, skyline, fireworks, snowflake, headshot, bedtime, waterfall, streetlight, daylight, midday, campfire and birthday are now marked on their recipes, so 'sun set', 'sky line', 'fire works' or 'water fall' find them first, while everyday words still never run into others ('a long exposure' is not 'along'). A marked phrase now also takes a plural at its end: 'christmas trees' and 'xmas trees' read as christmastree and find Festive Lights alone, as the singular did (before, it came ninth under These come close), and 'snow flakes' finds Snowflake Macro. Search also reads only the tips a phone is shown (iteration 167 hides those about something it lacks): on an iPhone 15, 'audio mix' no longer offers Cinematic Portrait, whose sheet there has no word of it, and on the 16e 'latte art' no longer offers Café Table. Tests cover the four searches and the iPhone 15 one."
+  },
+  {
+   "n": 171,
+   "change": "RAW looks keep their style; Slo-mo reads HD, as on screen",
+   "details": "From this round's review, checked against Apple's guide and reviews. Faraway Hills and Moonlit Snow asked Pro phones for RAW and a Photographic Style together, but a style is not kept in a RAW file (with RAW on, the Styles control goes away), so the look the recipe is for never appeared; both now save the normal format and keep their style, as every other styled recipe does. Street Food Clip sent everyone to Settings to turn on Enhanced Stabilization, which Apple turns on by default; the app only names what you change, so that line is gone. Slo-mo at 1080p said 'until they read 1080p · 240 fps', but the Camera shows that format as HD (HD · 240); the step now says HD · 240 fps (the same for Cinematic at 1080p). A data check keeps RAW from being combined with a style and the default switch from coming back, and a test reads the Slo-mo step; the iPhone 17 format-note test now opens Storm Clouds RAW from a link, since Faraway Hills no longer asks for RAW."
+  },
+  {
+   "n": 172,
+   "change": "Camera Controls: where it is on iOS 26, and what is in it",
+   "details": "From this round's review, checked by two further readers against Apple's iPhone User Guide for iOS 26 and 27 and reviews. Almost every recipe sends people to the six-dot Camera Controls button 'at the bottom right'; that is where iOS 27 has it, but the app installs on iOS 26 too, where the same button is at the top right, so the step now says both. Every Portrait and Cinematic recipe said 'Tap ƒ at the top right, then drag the slider above the shutter', the layout before iOS 26: the blur is now a control in Camera Controls, called Depth (Aperture on iOS 26), with its slider below the frame, so the step names both and comes right after Camera Controls is opened. Action mode ('In the video controls, turn on Action mode') and Dual Capture ('Tap Dual Capture') are also controls in Camera Controls, so their steps now come after it is opened as well (First Bike Ride and Travel Dual Capture never opened it before), and Action mode's step names the control, Action. The three strings are translated into the 32 languages and checked by a second reader. A test opens a Portrait, a Cinematic, an Action mode and a Dual Capture recipe and checks that each of these steps comes after the one that opens Camera Controls."
+  },
+  {
+   "n": 173,
+   "change": "iPhone 15 Pro models get their 28 and 35 mm lenses",
+   "details": "From this round's review, checked against Apple's 'Customize the Main camera lens' page: it lists the iPhone 15 Pro and 15 Pro Max among the models that can add 28 mm and 35 mm, and gives the Settings item as Main Camera or Fusion Camera depending on the model. Iteration 139 had left those two phones out only because their Settings name was not confirmed, so they were told to crop in Photos for the 35 mm look and did not list Friend at the Landmark. Their lens lists now have 1.2x and 1.5x, recipes at 28 or 35 mm use them, and Before you start says Settings › Camera › Main Camera › Additional Lenses (the later Pro models keep Fusion Camera). The new line is translated into the 32 languages and checked by a second reader. The phone-profile comment and FRAMEWORK.md name the new mcam flag; a test opens Faded Film 35 on the 15 Pro and checks Friend at the Landmark is listed on both models."
+  },
+  {
+   "n": 174,
+   "change": "iPhone 18 Pro: Lens Aperture; Texture back to Standard",
+   "details": "From this round's review, checked against Apple's iPhone User Guide for iOS 27, which the iPhone 18 Pro runs. Its aperture control in Camera Controls is called Lens Aperture, next to Shutter Speed and White Balance, which the app already named as Apple does; the step said 'Tap Aperture'. And Texture has no Off: Apple's choice for no texture is Standard, as for Photographic Styles, so the line after the steps said 'set … Texture to Off' to a person who will not find Off, and the editor's Texture menu offered Off. The step now says 'Tap Lens Aperture and choose f/4.', the after line 'set Styles and Texture back to Standard', and the menu says Standard. The four strings are translated into the 32 languages and checked by a second reader; the tests read the new step and after line."
+  },
+  {
+   "n": 175,
+   "change": "Styles pad: tap Customize first where the Camera shows it",
+   "details": "From this round's review, checked by a second reader against Apple's guide and reviews. The steps for a style's Tone and Color said 'Drag your finger on the square pad under the style', but in iOS 27 Apple's guide has you tap Customize under the style first, and only then shows the pad (the app's own Texture step already says 'In Styles, tap Customize'); on iOS 26 the pad appears straight away. The three pad steps now begin 'Tap Customize if it's there, then drag your finger on the square pad…', true on both. On the iPhone 16 and later models (the latest Photographic Styles) this is every recipe that moves Tone or Color, such as Golden Glow, Night Street and Film Portrait. Translated into the 32 languages and checked by a second reader."
+  },
+  {
+   "n": 176,
+   "change": "Search: everyday word forms in seven languages",
+   "details": "From this round's review (the languages lane), each search reproduced before and after. Russian puts what you photograph in the accusative, and the packs had only the nominative, so луну (the moon), кота (the cat), еду (food) and 'как снимать еду' found nothing at all, and детей (children) only one recipe: those forms are now among the Moon, pet, food and kids words, and сфотографировать (to photograph) is skipped like снимать. Turkish 'nasıl çekilir' (how is it shot) kept the verb, so 'gün batımı nasıl çekilir' listed Graduation Cap Toss and no sunset: çekilir, çekerim and çekebilirim are now skipped words. Korean writes 찍는 법 (how to shoot) with a space, and 찍는 is in School Play's name, so every how-to search put School Play and First Bike Ride first: 찍는, 법, 잘, 찍어 and 찍을 are skipped. French nourriture and bouffe (food) are Food words (nourriture found only the baby recipe, by its spelling). French 'feu d'artifice' and Portuguese 'fogo de artifício' in the singular put Campfire first: both are now phrases of Fireworks, read together like nouvel an. German 'Blumen', Russian 'цветок' and Arabic 'الورد' (flowers) put Garden Flowers fifth behind the macro recipes, since its name is one compound word (Gartenblumen): it now has them as search words. German 'ich', 'man' and 'kann' are skipped, so 'wie fotografiere ich Blumen' finds it exactly. Tests cover a search in each language."
+  },
+  {
+   "n": 177,
+   "change": "Search: Turkish ay (moon); Korean and Chinese whole words",
+   "details": "From this round's review (the languages lane). Search skips words of one or two letters in Latin script as fillers, but 'ay' is the everyday Turkish word for the moon (the pack's own Sky words have it): 'ay' listed all 86 recipes in the everyday order, 'ay fotoğrafı' put Listing Photo first and 'ay nasıl çekilir' Neon Signs. Two-letter words now count in Turkish as they do in Vietnamese, with the Turkish fillers (ve, de, da, bu, ki, mi, ne, en, ya…) skipped, so all three find Moon Up Close first. And a Korean or Chinese word is found inside longer words, which is right, but it never got the extra weight a word standing whole gets: 개 (dog) is inside 안개 (fog), so In the Fog came before every dog recipe, and 小孩 (kids) is inside 毛小孩 (fur kids), so five pet recipes came first. Where the recipes' word lists have the word between spaces, it now counts as whole (Japanese and Thai, written without spaces, are unchanged). Tests cover the Turkish, Korean and Chinese searches."
+  },
+  {
+   "n": 178,
+   "change": "Keyboard, VoiceOver: messages go; focus stays in the list",
+   "details": "From this round's review (the people lane: a VoiceOver and keyboard user). A message with a button — 'Discard your changes? Discard', 'Deleted … Undo' — went away only on a tap elsewhere, so someone moving with the keyboard or VoiceOver who decided to keep editing had it pinned over the bottom of the form for good, covering the controls the focus moved to. It now also goes when the focus moves on from its button to something else; taps work as before, and switching apps does not take it away. And un-saving a recipe opened from Saved takes its card off the list behind the sheet, so closing the sheet found no card to go back to and left the focus on the page itself, back at the start: it now goes to the first card left in the list, or to New recipe when Saved is empty — unless the focus was already put somewhere meanwhile, as on Undo after Delete, which keeps it. Tests cover moving on from Discard and both un-saving cases; the Delete test checks that Undo keeps the focus."
+  },
+  {
+   "n": 179,
+   "change": "Greek and Russian Saved fits at the accessibility sizes",
+   "details": "From this round's review (the people lane). The navigation labels shrink when one would not fit its third of the bar: to 11 px at the standard sizes, but only to 14 px at the Larger Accessibility Sizes. On a 375-point screen (an iPhone with Display Zoom), Greek 'Αποθηκευμένα' and Russian 'Сохраненные' still did not fit at 14 px and showed 'Αποθηκευμ…' and 'Сохраненн…' at every accessibility size, to exactly the people who most need to read the label. A label that still does not fit at 14 px now gets 12 px, so both are whole; every other language keeps the larger size where it fits. A test checks both languages at the smallest and largest accessibility sizes on a 375-point screen."
+  },
+  {
+   "n": 180,
+   "change": "Two tabs no longer erase each other's Saved recipes",
+   "details": "From this round's review (the platform lane). Each tab of the web app read Saved and your own recipes once, when it loaded, and wrote its whole copy back on every Save, Edit or Delete. So with the app open in one Safari tab and a friend's recipe link opened in a second, the recipe the second tab added (or anything it saved) was erased the moment the first tab saved anything, with no message, for good. Each tab now takes the other's Saved and own recipes as they change (the browser's storage event), so it never writes an older list over them. A test saves a recipe and makes one of your own in a second tab, then saves in the first: after a reload all three are there (before, only the first tab's)."
+  },
+  {
+   "n": 181,
+   "change": "Storage blocked: settings work; a broken link is safe",
+   "details": "From this round's review (the platform lane). With storage blocked (Safari's Block All Cookies) or full, every setting wrote its value and read it back from storage, got nothing, and snapped back: the Text Size slider jumped back to 110%, Bold Text and Larger Accessibility Sizes switched themselves off, and choosing Français showed English again, so a person who needs bigger, bolder text or another language could not have it, although FRAMEWORK.md promises the app works fully without storage. What storage refuses is now kept in memory for the visit, so all of them take effect and are only forgotten on the next visit. And a link cut short in the middle of an escaped letter (…#% or …#%E0%A4%A, as messengers sometimes cut them) threw 'URI malformed' at start-up, which stopped the rest of the start: that visit installed no offline copy, and every later such link threw again. Such a link now opens nothing and stops nothing. Tests cover both, with storage made to throw (the phone is then asked for first, as on a first visit)."
+  },
+  {
+   "n": 182,
+   "change": "Plain words for the photographers' terms in nine texts",
+   "details": "From this round's review (the people lane: a first-timer on an iPhone 16e). The app promises anyone can follow a recipe without knowing photography, yet some card notes and tips spoke the language of photographers: 'fools the meter', 'blown out', 'Underexpose', 'rim light', 'lifted shadows', 'stacked by a long lens', 'Long lenses compress distance', 'the old sodium-lamp color'. They now say it plainly: In the Fog 'Fog can come out gray; raise exposure until it looks white.', Concert Lights 'Bright stage lights can turn faces white; lower exposure until you can see their faces clearly.', 70s Sunset 'Keep exposure low so the sun stays a round disc and the sky a deep orange.', Golden Glow 'A warm glowing outline, with the sun behind your subject.', Instant Square 'Square frame, soft shadows, pastel color.', Film Portrait 'A warm, soft portrait with gentle shadows.', Faraway Hills 'Far hills and dunes, zoomed in so they look stacked.' and 'Zooming in makes far ridges look close together, stacked in layers.', Streetlight Glow 'The Warm style with orange streetlights gives the color of old street lamps.' The old terms stay as search words (rim, telephoto, long lens, sodium), so a photographer still finds them. All nine are translated into the 32 languages in plain words, each checked by a second reader."
+  },
+  {
+   "n": 183,
+   "change": "FRAMEWORK.md describes the app as it is",
+   "details": "From this round's review (the platform lane), with two more found while fixing. FRAMEWORK.md calls itself the plan the app is built against, but parts contradicted the code and its own later sections: goal G1 promised a card showing lens, EV, timer, flash and the rest 'at a glance' (the cards have had no settings codes for a long time: a recipe opens as numbered steps), G3 promised filters for place, weather and look, and the taxonomy said Subject, Time and Place show and the rest sit behind 'More filters', which no longer exists (Home asks only What and When; the other tags count in search), with the subjects 'ordered by how many recipes they hold' (they are in everyday order). It also said nothing is remembered between visits but the phone, Saved and your own recipes, which has not been true since the Settings and, in iteration 161, Now and the open recipe were kept. All of these now say what the app does. The same 'More filters' line in src/data.js and the comment on the session storage (which no longer holds the ticked steps) are corrected too."
+  },
+  {
+   "n": 184,
+   "change": "Macro at 48 MP on the iPhone 17, 17 Pro and 18 Pro models",
+   "details": "Found by this round's check of every remaining step and note against Apple's pages, and confirmed by a second reader. The app let only the 16 Pro models take macro photos at 48 MP; on the iPhone 17, 17 Pro, 17 Pro Max, 18 Pro and 18 Pro Max a macro recipe asking for 48 MP (your own, or one received by link) said '48 MP is not available with macro, so the camera saves this shot at a lower resolution' and left out the HEIF Max step and its Settings line. But each of those phones has a 48 MP Fusion Ultra Wide, and Apple's spec pages list '48MP macro photography'; the old rule came from Apple's ProRAW article from before 48 MP Ultra Wide cameras. Their profiles now say so (macro48), so the step and its Settings line come back; the iPhone 16 and 16 Plus, whose Ultra Wide is 12 MP, still say 0.5x saves 12 MP. The profile comment and FRAMEWORK.md name the phones, and a test opens a 48 MP macro recipe on the 17, 17 Pro, 18 Pro, 16 Pro and 16."
+  },
+  {
+   "n": 185,
+   "change": "RAW and 48 MP: tap the format at the top; finish a pano",
+   "details": "Found by this round's check of every remaining step against Apple's guide and reviews, and confirmed by a second reader. The RAW and 48 MP steps said 'Tap RAW at the top of the screen' and 'Tap HEIF Max at the top of the screen', but on iOS 26 and 27 there is no button with either word: the top of the Camera shows the current format, HEIC (or JPEG with Most Compatible), and tapping it shows the choices, RAW and 48 MP among them (Apple: 'tap either JPEG or HEIC at the top of the screen, then tap RAW'). People looking for RAW were sent back to the Settings switch they had already turned on. The steps now say 'At the top of the screen, tap HEIC (or JPEG), then tap RAW' and '… then choose 48 MP (HEIF Max)'. The Pano step now ends with Apple's 'Tap the shutter again to finish', and the Time-lapse step no longer promises a moon icon that Time-lapse may not show ('In low light, Time-lapse uses Night mode by itself'). The four strings are translated into the 32 languages and checked by a second reader; tests read the RAW step and check the flash recipe has no Night mode step."
+  },
+  {
+   "n": 186,
+   "change": "Screenshots show the steps as they now read",
+   "details": "The App Store screenshots (English and Spanish, both iPhone sizes) and the README's overview picture still showed the steps as they read before this round: 'Tap the six dots at the bottom right' with no word about iOS 26, 'Tap ƒ at the top right' for the background blur, and the Tone and Color pad without Customize. They are made again from the current app with tools/store-screens.mjs and tools/screens.mjs, so the store listing and the README show what people will see: Camera Controls at the bottom right (top right on iOS 26), Depth (or Aperture) inside it, and Golden Glow's new plain note in the editor."
+  },
+  {
+   "n": 187,
+   "change": "A failed check shows on GitHub's run page",
+   "details": "A follow-up beyond the twenty iterations. GitHub's Checks run for iteration 185 failed once, while the same tests passed here and on GitHub for 184 and 186; as with 163, which check failed could not be seen without opening the run's log. On GitHub Actions the test tool now also writes each failed check, and an error that stops the run (a timeout), as an annotation, so it is listed on the run's page and in its summary with the check's own message. Locally nothing changes."
+  },
+  {
+   "n": 188,
+   "change": "iPhone Duo: the foldable is a phone the app knows",
+   "details": "Apple's first foldable, the iPhone Duo (on sale from October 23, 2026, with iOS 27.1), joins the app's 16 iPhones. Its profile, from Apple's developer pages for the Duo and Apple's spec pages as quoted by reviews (Apple's own pages could not be opened from here): a 48 MP Fusion Main camera (26 mm, ƒ/1.6) and the 18 Pro's 48 MP Fusion Ultra Wide with 48 MP macro; 2x is a crop of the Main camera, and there is no telephoto, ProRAW, Pro controls, variable aperture or LiDAR; 4K 120 fps video and 4K Slo-mo; Cinematic mode, Action mode, Dual Capture, Audio Mix, Texture, and a 12 MP Center Stage camera on the outer display. Two points reviews give but Apple's pages could not confirm here are left out for now: 28 and 35 mm lenses (it says to crop, as on the iPhone 17) and Cinematic at 4K 60 fps (4K 30). So it lists 80 recipes; Made for my iPhone shows the eight built around what it has (4K 120 fps, 4K Slo-mo, macro, Dual Capture, Center Stage, Action mode), and recipes for 4x, 8x or ProRAW tell it what to do instead. The App Store app recognises it by iPhone19,4, the identifier AppleDB, The Apple Wiki and its Geekbench entries give (a Duo reporting another one is simply asked). The 33 App Store listings, the support page, the README, FRAMEWORK.md and APPSTORE.md name it; tests check its profile, what it lists, a 4x recipe and Texture."
+  },
+  {
+   "n": 189,
+   "change": "iPhone Duo: the navigation at the side, as in its apps",
+   "details": "On the iPhone Duo, Apple moves the Dynamic Island, the status bar and every app's tab bar to a column at the right edge of the outer display, and of the inner display when it is held wide (Apple's design guidance for iPhone Duo; open and tall, bars stay at the top and bottom). Destello's floating navigation now does the same when the phone is the Duo: on the outer display, on the inner display held wide, and in either half when it shares the inner display with another app, it is a column at the right edge, in the side column below the status bar, and the page keeps clear of it; held open and tall it stays at the bottom. The other floating layers also now keep to the safe area on every side, not only the bottom: the navigation and messages are centred between the left and right safe areas, and sheets and the skip link keep out of them, so nothing sits under the Duo's side column, or under the Dynamic Island of any iPhone turned sideways. Each pose gets its own layout as it happens, since the inner display turns with the phone whatever an app asks (Apple), and there is no separate landscape setting in iOS 27 to follow. Tests check the column at the Duo's outer, wide and shared sizes, the bottom bar open and tall, and the centring between simulated safe areas on other phones."
+  },
+  {
+   "n": 190,
+   "change": "iPhone Duo: built to fill it, on the App Store held wide",
+   "details": "Built with the iOS 26 SDK, an app runs on the iPhone Duo's inner display in a smaller window; built with the iOS 27.1 SDK (Xcode 27.1, Apple) it fills it, turning with the phone whatever the app asks. The upload workflow now warns, in the run's summary, when the newest Xcode on its computer is older than 27.1, and APPSTORE.md says what to change (the runner) and asks for Xcode 27.1 on a Mac. The App Store screenshots now include the iPhone Duo: the same six screens on its inner display held wide (2853 x 2007 px, one of the four sizes App Store Connect and fastlane 2.241.1 take for it), showing the two-column list and the navigation at the side, in English and Spanish, with no status bar drawn since the Duo's is in a column at the side. APPSTORE.md lists them where they are pasted and names fastlane 2.241.1, the first release that uploads them. The package check now requires the Duo screenshots and the workflow's warning."
+  },
+  {
+   "n": 191,
+   "change": "iPhone Duo: stand it half-folded; selfies from the back",
+   "details": "What the iPhone Duo's fold changes for its camera, from Apple's guidance and user guide for it. A new need flag, fold, marks the foldable, and six recipes add a tip that only the Duo shows: for Starry Sky, Northern Lights, Moonlit Snow and Waterfall Time-Lapse, to half-fold it and stand it on a wall or a rock in place of a tripod; for Everyone at the Table, to stand it half-folded at the end of the table; for Group Selfie, to open it and turn it around, so the back cameras take the selfie with the frame on the outer display. A new recipe made around the Duo, Back Camera Selfie (0.5x, Natural, a 3-second timer), is listed on the Duo alone, which now lists 81 of the 92 recipes; its tips carry the same flag, so a link that opens it on another iPhone shows none of them. On the Duo the step that opens Camera Controls names no corner, since its Camera controls move with the way it is held. All in 33 languages (each batch checked by a second translator), with the README, the review notes and FRAMEWORK.md updated, and the Duo's App Store screenshots remade. Tests check the six tips on the Duo and on no other iPhone, the recipe on the Duo alone, the corner-free step, and that no other phone is shown a tip naming the Duo or its fold."
+  },
+  {
+   "n": 192,
+   "change": "Destello recognises your iPhone; a choice by hand wins",
+   "details": "Destello now recognises the iPhone it runs on, and the model can still be chosen by hand. The App Store app reads the model's identifier, as before, now on every launch. A web page knows only its screen (points, portrait, fixed by WebKit for the page): the iPhone Air (420x912) and the iPhone Duo (466x678 outer; 669x951 or 626x890 inner) have sizes no other iPhone has and are named with no question; each other size is shared by two to four models (and some by the iPhone 12-14), so the first question lists only those, with Show all models one tap away; an iPhone 14 or earlier in the App Store app is offered the three models the Not in the list? hint names. Display Zoom, Private Browsing's fingerprinting sizes on most iPhones, page zoom, iPads, the desktop site and computers are not recognised and get the full list, as before. A recognised iPhone reads Automatic · iPhone Air in Settings › My iPhone, like Language's Automatic; a model chosen by hand always wins, never replaced, and Settings then says the steps are for it, not this iPhone; Automatic at the top of the list goes back. In the App Store app an Automatic model follows a new iPhone (a backup restored) and an unlisted one is asked again; while recognition lapses nothing changes. The Duo's navigation column follows the iPhone in hand, not a model chosen for someone else. Nothing read leaves the phone. Researched and verified first (WebKit source, Apple's developer pages, device tables), designed by two designers and a judge, reviewed adversarially; 3 new strings in 33 languages (each batch checked by a second translator). Rejected as unreliable: GPU names, AV1 decoding, safe-area insets, the user agent's iOS version, camera labels. Data checks on the screen table; browser tests for every screen, the unknown cases, Show all models, Automatic and manual choice, lapses, the App Store app's cases, blocked storage, German, the longest words at the largest text, and axe. README, FRAMEWORK, APPSTORE, CONTRIBUTING and the privacy and support pages describe it."
+  },
+  {
+   "n": 193,
+   "change": "The App Store upload builds with Xcode 27.1, for the Duo",
+   "details": "GitHub's xcode-27 computers now carry Xcode 27.1 (and the 27.2 release candidate) on macOS 27, as their image notes of October 22 say, while macos-26 stays on Xcode 26.6. Built with the iOS 27.1 SDK the app fills the iPhone Duo's inner display; built with an older one it runs there in a smaller window. The upload workflow therefore offers the computer as a choice when it is started by hand and uses xcode-27 by default, with macos-26 as the fallback (GitHub calls the xcode-27 image a public preview); its Xcode step still picks the newest released Xcode and warns below 27.1. APPSTORE.md says which computer to leave chosen, when to fall back, and that the objectVersion caution now applies only to builds on macos-26; FRAMEWORK.md notes the default. A check keeps the default and the fallback in the workflow."
+  },
+  {
+   "n": 194,
+   "change": "iPhone Duo: 28 and 35 mm and Cinematic 4K60, confirmed",
+   "details": "Five days after the iPhone Duo went on sale, its facts left unconfirmed were checked again against Apple's iPhone User Guide for iOS 27.1 and its spec pages, each claim refuted or confirmed by a second researcher. Confirmed: the Duo offers the 28 and 35 mm options of its Main camera (Apple: on iPhone Air and iPhone Duo the Main lens will be 1x, 1.1x or 1.4x), so the recipes that use them now say Tap 1x until it shows 1.4x, with the Settings line that turns the lenses on, instead of cropping in Photos; Cinematic mode records 4K at 60 fps (Apple names the 18 Pro models and the Duo), so those recipes set 4K 60 fps and the Cinematic Chase recipe is listed; iPhone19,4 is its one identifier for all four model numbers; Audio Mix, Action mode, 48 MP macro, 4K 120 fps and Dual Capture as the profile had them; no LiDAR, so no Night mode in Portrait mode, as the app already says. The Duo lists 83 recipes. On the displays: Apple's spec page gives the inner panel 1878x2670 px, but iOS renders it at 2007x2853, so its logical size is 669x951 points; 626x890 is a size nothing reports and is dropped from the screen table; a real Duo reports the outer display's 466x678 to web pages in every pose, open or closed, so recognition rests on that size, and the outer display's side column is 84 points (the tests simulate it so). The App Store app and FRAMEWORK.md record what was confirmed."
+  },
+  {
+   "n": 195,
+   "change": "Round 7: a deleted recipe's sheet closes, Duo labels fit",
+   "details": "Review round 7 (five reviewers on iteration 192, each finding re-read and re-run here) found seven problems that need no new wording. A recipe deleted in another tab of the app (a friend's link opened beside it) left this tab's sheet or editor open on it: Delete there then removed the last own recipe instead, with no Undo, and Edit did nothing; now the sheet and the editor close when the recipe they show is gone, with no question, and Delete never acts on a recipe that is not there. In the iPhone Duo's navigation column, German, Greek, Russian and Telugu labels were cut with an ellipsis; the labels get the column's full width, then the longest sets a smaller size, as titles do, so none is cut. On the Duo a message inside an open recipe (All set) sat 48 points off centre, pushed by the rule that keeps the page's own message clear of the column; the rule now applies to the page's message only. On a shared screen the first question's Not in the list? hint named three models that were not on the short list; it now shows only where they are listed (the full list, the 390-point screen, an older iPhone in the App Store app). Messages that ask for an answer (Undo, Discard, Choose) were capped at 24 pixels, the smallest text on screen at the accessibility sizes; they now read at the Subheadline size like everything else. The editor's Exposure, Tone, Color and Palette sliders told VoiceOver a percentage; they now say the value shown. Tab from Undo, the last control on the page, left the page with the message still up; it now moves on to the list and the message goes. Tests cover each."
+  },
+  {
+   "n": 196,
+   "change": "Smart Take, Duo Preview and Kid Cue tips; round 7 wording",
+   "details": "The iPhone Duo's own Camera features, as Apple's iPhone User Guide for iOS 27.1 names them and hands-on reviews describe them, reach the recipes they help: Smart Take (set the phone down or hold it still; it shoots by itself once everyone is posed) on Group Selfie, Everyone at the Table and Two Generations; Duo Preview (the person sees the frame on the outer display) on Golden Portrait, Window Portrait and Studio Headshot; Kid Cue (an animation on the outer display, so children and pets look at the camera) on Pet Portrait, Playground Burst and Cat by the Window; each tip is shown on the Duo alone, and the Outer Display Options button is named without a corner, as the sources disagree on it. The wording that review round 7 found wrong is fixed: Summer Film Roll promised grain while its step sets the Film texture, so the note says a film look and the tip says Texture; the Texture note named the iPhone 18 Pro alone, though Apple gives Texture to the iPhone Duo too; Film Portrait and Instant Square told everyone to lower a tone, in photographers' words, even on the phones whose steps set no Tone (the 15 family, 16e and 17e), so the tips now read Tone −30 keeps the dark parts soft and light, like an old print, and show only where the steps set it (a new styles flag); Midday Shadows' Expose for the bright side is now Tap the sunny side of the scene. All in 33 languages: the subagent budget that usually translates and checks was exhausted, so these translations were written here against each pack's own terms and will be reviewed by independent translators when it returns; the Depth Control naming (iOS 27) waits for Apple's localised control names. Data checks keep the Duo and Tone tips off the phones they do not fit."
+  },
+  {
+   "n": 197,
+   "change": "17 Pro and 18 Pro: no Night mode portraits; column labels",
+   "details": "Two corrections. Apple's Night mode page for iOS 26 and 27 lists Night mode in Portrait mode for the 12 Pro to 16 Pro models only: the 17 Pro models lost it (MacRumors and Appleosophy, December 2025, against Apple's list), and the 18 Pro models are not on the list either, so the profile flag that stood for it (lidar: the scanner they all keep) is now np, Night mode portraits, set on the 15 Pro and 16 Pro models alone; on the 17 Pro, 17 Pro Max, 18 Pro and 18 Pro Max a night-time Portrait recipe now says Portrait mode on this iPhone has no Night mode, and to use Photo with Night mode or add a lamp, as it already said on the other models. And GitHub's check of iteration 195 failed where this computer passed: on a computer without a Telugu font, the iPhone Duo's column label for Saved was still cut after one shrinking step, as a fallback font does not scale evenly; the labels are now measured again after each step, up to four times, so no label is cut on any font."
+  },
+  {
+   "n": 198,
+   "change": "iPhone Duo: the App Store app turns every way, shares it",
+   "details": "On the iPhone Duo's inner display an app may sit beside another in Split View, and the display turns with the phone whatever the app asks (Apple's guidance for iPhone Duo); on iPhone, both need an app that accepts all four orientations and does not demand the full screen, as on iPad. The App Store app's project now lists portrait upside down with the three orientations it had, in Debug and Release, and sets no full-screen requirement; the web page already lays itself out from the window's safe areas on every side, so nothing else changes. A check keeps both in the project, and FRAMEWORK.md says why."
+  },
+  {
+   "n": 199,
+   "change": "The README shows Destello on the iPhone Duo",
+   "details": "A second picture in the README, media/duo.jpg, shows the app on the iPhone Duo as the phone lays it out: closed, on the outer display, with the status bar's column at the right edge (the time at the top, the battery at the bottom, the Dynamic Island below the time, where the camera is) and the navigation beside it; and open, held wide, with a recipe's steps. node tools/screens.mjs now makes it with the overview: two more screens, taken as the Duo itself would, recognised from its screen size and given the 84-point column and the home indicator as safe areas, and tools/screens.py frames them with a bezel squared off on the hinge side. The README names the picture, and FRAMEWORK.md the files."
+  },
+  {
+   "n": 200,
+   "change": "Yesterday's wording, reviewed by native speakers",
+   "details": "The texts written into the 32 language packs yesterday without the usual independent review (the Summer Film Roll note and tip, the Film Portrait, Instant Square and Midday Shadows tips, the Smart Take, Duo Preview and Kid Cue tips, and the Texture note naming the iPhone Duo) have now had it: four native-level reviewers read every one against the English and the pack's own terms and corrected 121 of them in 29 languages. Most are wording: a warm holiday that read as hot weather (French, Spanish, Italian, Portuguese, Turkish, Hindi, Urdu, Bengali, Marathi, Tamil), the Duo tips opening as the pack's earlier Duo tips do (Thai, Vietnamese, Greek, Romanian, Telugu, Chinese), feature names in the pack's quotation marks (Russian, Ukrainian, Chinese), plain words for viewfinder (Bengali, Gujarati, Tamil) and for an old print (Hebrew, Czech); some are grammar: Polish needed the plural for two models, Tamil a glide before the suffix on iPhone Duo, Telugu the human form of the verb for children, Arabic and Hebrew a word for posing that does not mean standing, at a table."
+  },
+  {
+   "n": 201,
+   "change": "Audit of every model's settings: six fixes",
+   "details": "Two verified audit rounds checked all 17 profiles and every shown step against Apple's pages. The profiles held; six tips and steps were wrong or incomplete and are put right, in English and the 32 packs (translated, then checked by a second native-level reviewer per language).\n\n- Selfie with a View: the rotate icon belongs to the Center Stage front camera, so that tip now carries the cs flag; the phones without it (iPhone 15 and 16 families, 17e) get a tip of their own, with the new opposite flag nocs; the advice to step aside stays for all.\n- Gift Opening Reactions: the small window and 'both cameras' are Dual Capture; those words are gated or dropped, the eye-level and lamp advice stays for all.\n- Cinematic Chase: the daylight tip reasoned about 60 fps on phones the sheet sets to 30; it now holds at any frame rate.\n- iPhone Duo selfies start with the phone closed: the 12 MP Center Stage camera is on the outer display, and open, the front camera is the small FaceTime camera under the inner display (st.openSelfieDuo).\n- Back Camera Selfie and Group Selfie on the Duo name Outer Display Options as the control that puts the camera view on the outer display; opened on another iPhone, Back Camera Selfie now says the phone has no outer display and what to do instead (n.noFold).\n- Smart Take is tapped in Camera Controls when its button is not showing, not added, and tapped again to stop.\n- The data check fails a tip naming the rotate icon, the small window or 60 fps on a phone without them. Two audit findings were checked and rejected: the Palette tab on iPhone 18 Pro and the name Depth Control; the steps keep 'Tap Customize' and 'Depth (or Aperture)'."
+  },
+  {
+   "n": 202,
+   "change": "App Store package: the right Xcode, safer tools",
+   "details": "Round 8's platform lane, each finding reproduced by an independent checker:\n\n- The upload workflow picked the Xcode 27.2 release candidate on GitHub's xcode-27 computer: the candidate also answers to the version-named links Xcode_27.2.app and Xcode_27.2.0.app, which the grep for 'release_candidate' let through. Each app is now resolved to its real path first, so the build uses Xcode 27.1 as documented; a test holds the step to it. The workflow and APPSTORE.md say the image has been generally available since 15 October 2026, not a public preview.\n- tools/store-screens.py looked for the Inter font at a Linux path only and, on a Mac, deleted the shipped screenshots before failing. It now finds a font on Linux or a Mac, stops before touching anything when none is found, and renders each language into a new folder that replaces the old one only when complete; tools/screens.py checks its font the same way. README and APPSTORE.md name Python 3 with Pillow as a requirement of the screenshot tools.\n- fastlane/Appfile names the app, so 'fastlane deliver' no longer stops to ask for a bundle identifier; the documented command passes --force, which skips its preview question; a test checks the Appfile against the Xcode project.\n- APPSTORE.md follows Apple's screenshot table (a large-display set is required when the other large size is missing), no longer states an iOS 27 SDK requirement for April 2027 that Apple has not announced, and keeps the Duo set optional until then.\n- The Spanish Duo screenshots are regenerated, with the navigation labels as they fit since iteration 197.\n- Two labels from the language lanes: Indonesian 'Show all models' in sentence case like the pack's other buttons, Swedish 'Automatiskt' in the phone list as in the Language list."
+  },
+  {
+   "n": 203,
+   "change": "Recognition: a stale Automatic model is forgotten",
+   "details": "Round 8's recognition lane, each finding reproduced by an independent checker:\n\n- On the web, an Automatic model carried to an iPhone whose screen rules it out (an Air's choice restored on a 402 × 874 phone) was kept, named as this iPhone and never asked about. It is now forgotten, as the App Store app already did for an identifier it does not list, and the question asks with the models that screen allows; a model the screen allows is kept.\n- Two tabs: a phone chosen in one tab was ignored by the other, which kept its stale model and could write it back by tapping Automatic. The storage listener now follows sr.dev and sr.auto: the other tab re-lists its open phone question with the new choice pressed, redraws the recipe on screen for that phone and renders.\n- Settings › My iPhone said 'Every recipe adjusts to this iPhone.' for a model chosen by hand that this screen cannot be (iPhone 15 on a 402 × 874 screen); it now says the steps are for it, not this iPhone, as it did for a recognised phone (the checker's own finding).\n- The App Store shell tests run with an iPhone user agent and screen, as WKWebView gives them, so the 'unlisted model' case now asserts the short list of that screen; new tests cover the stale Automatic model on the web and the second tab."
+  },
+  {
+   "n": 204,
+   "change": "Docs and listings say what the code does",
+   "details": "Round 8's docs lane, each finding reproduced by an independent checker: FRAMEWORK's flags table credits the Duo with Texture, macro and the 28/35 mm options (so no crop); the UI spec names the 16e's people-only Portrait rule among the recipes left out and the three-recipe threshold of 'Made for my iPhone'; §2 says the service worker stores every language pack at install while the page loads only the one in use; the size is about 2.6 MB and the browser checks run on 17 phones. CONTRIBUTING's example flags are ones that exist (no 'lidar') and point at the comment above DEVICES. APPSTORE.md no longer credits the shell with Text Size, which the page reads by itself. ESLint is a dev dependency (9.25.1, the version of its config package), so 'npm install' brings what README says it does; README names Python 3 with Pillow for the screenshot tools. The listing sentence about 'the Pro cameras' waits for the next translation round."
+  },
+  {
+   "n": 205,
+   "change": "Messages and labels fit; the Duo selfie is a step",
+   "details": "Round 8's usability and accessibility lane, each finding reproduced by an independent checker:\n\n- At the largest Text Size a message with a button (Choose, Undo) squeezed its words to one letter per line, grew taller than the screen and put the button off it. The toast now wraps its button under the text, lets a long message take the whole width, and reads at 28 px at most at the accessibility sizes; a test keeps the button on screen in German, Hungarian and Tamil, on the Duo too.\n- The Duo's column cut labels with an ellipsis (Einstellung…, Kaydedil…) because they were measured in whole pixels; they are measured as text now, bold like the current one so the size holds from tab to tab, never under 10 px, with the letters drawn closer as the last resort (Greek); a test tries eleven languages at two sizes with each tab current.\n- Back Camera Selfie on the Duo had its defining action as a tip after the checklist; turning the phone around and moving the camera view to the outer display (Outer Display Options) is its second step now (st.flip), and the tip says what the outer display shows. Opened on another iPhone, its note tells the person what to do with the list: choose 10 s instead of 3 s in the Timer step, or use the front camera.\n- The Duo's selfie step is one action again; the camera is explained under Why? (why.selfieDuo).\n- A message without a button stays 4 to 7 s by its length instead of 2.5 s; tapping a dimmed 'Made for my iPhone' says that none of those recipes fits the choice, and any other dimmed choice names itself (empty.special, empty.choiceOne).\n- Settings › My iPhone says it opens a dialog, like the header button.\n- All new and changed texts translated into the 32 languages and checked by a second native-level reviewer; the App Store listings' bullet says 'one model's cameras' instead of 'the Pro cameras' in all 33 languages, since Dual Capture and 4K 120 fps are not only on the Pro models. ESLint is pinned to 9.25.1 like its config package; FRAMEWORK describes the messages, the column labels and the step rule, and names the language set without reference to any assistant."
+  },
+  {
+   "n": 206,
+   "change": "Every setting has a source: docs/SOURCES.md",
+   "details": "Reading 'not AI setting' as settings that are traceable, not invented: four researchers traced every capability flag of the 17 iPhone profiles, and every notable feature a model lacks, to Apple's tech specs, User Guide or newsroom (a named review where Apple's page is silent), 305 entries, 12 of them re-verified by an independent checker along with every disputed one; the gaps left were sourced by hand. tools/sources.json holds them, node tools/sources.mjs writes docs/SOURCES.md (a table per model: the setting, its value in the app, the source, its words), and the test suite fails on a flag without a source, an entry that is unverified or contradicted, or a stale document. The seven disputed entries all concerned mp12: the 2x and 8x crops are 12 MP on every model and app.js treats them so without a flag, which the field comment now says. README, FRAMEWORK and CONTRIBUTING point at the document; ten entries are marked inferred, with Apple's indirect statement and the reasoning."
+  },
+  {
+   "n": 207,
+   "change": "The support site shows where the settings come from",
+   "details": "The sources of every capability flag are now a page beside the support page too: tools/sources.mjs writes site/sources.html from tools/sources.json along with docs/SOURCES.md (the repository is private, so the GitHub document alone would not reach the app's users; the support site is public). The support page answers 'Where do the settings come from?' with a link to it; APPSTORE.md counts three site files; the test suite validates the page's HTML, keeps it current and checks the link."
+  },
+  {
+   "n": 208,
+   "change": "Tap Aspect; About says where the settings come from",
+   "details": "The wording round of November 2026 checked all 122 step, setup, note and Why? texts against Apple's Camera wording for iOS 27 (two finders, each finding re-verified by an independent checker): one change, the aspect-ratio step names the button as the Camera does, 'Tap Aspect and choose 1:1.' (Apple's iPhone User Guide: 'Tap Aspect, then tap a ratio'); a proposed 'RAW Max (or RAW 12)' step was checked and rejected, since Apple's guide says 'tap RAW' and the resolution is set before you start. Settings › About gains a third link, 'Where the settings come from', to the support site's sources page. Both strings translated into the 32 languages and checked by a second native-level reviewer; where Apple's localized Camera label was uncertain, the pack keeps its descriptive wording."
+  },
+  {
+   "n": 209,
+   "change": "A browser address, and the help pages travel with it",
+   "details": "The app, the App Store listings and the issue template pointed at a public site (ygg2hb2s5m-ai.github.io/destello-site) that was never created, so every help, privacy and sources link on the web was dead. They now point at the app's own address, https://ygg2hb2s5m-ai.github.io/destello/, where the Deploy app workflow publishes the three site pages beside the app (the build copies site/*.html into dist/). README opens with that address ('Try it in your browser'), its Get it section gives the owner's three steps (make the repository public, Settings › Pages › Source: GitHub Actions, Actions › Deploy app), its screenshots are regenerated from the current build and described screen by screen, and APPSTORE.md no longer asks for a second repository. Tests: the pages are built beside the app, and the app, listings and issue template share the one address. The repository's visibility and Pages settings cannot be changed from this environment and stay with the owner."
+  },
+  {
+   "n": 210,
+   "change": "Tone goes up for soft looks, down for deep blacks",
+   "details": "The photographic review of November 2026 (three photographers over the 92 recipes, each finding re-verified by an independent checker) found the Tone axis of Photographic Styles used backwards in several recipes: on Apple's pad, Tone up lifts the shadows and softens contrast, Tone down deepens them and adds contrast. Instant Square and Film Portrait (soft, pastel, gentle shadows) now set Tone +30, and their tip reads 'Tone +30 keeps the dark parts soft and light' in all 33 languages (the number's sign, the same in every pack); Faded Film 35 and Ski Trip '84 (faded looks) go to Tone +30; Midday Shadows (deep shadows) and Noir Rain (high-contrast black and white) go to Tone −30. Three 0.5x recipes (Coastline Blue, Starry Sky, Northern Lights) carried an iPhone 18 Pro aperture the Ultra Wide cannot set, which never became a step and only showed as a contradiction when copied; it is dropped. Campfire turns Night mode off, since its seconds-long capture smears flames and faces; Playground Burst no longer locks focus on children who run toward the camera, as Sidelines already advised. The field comment states Tone's direction; the tip gate recognises a positive Tone. APPSTORE.md keeps the note on hosting the pages elsewhere."
+  }
+ ]
+}

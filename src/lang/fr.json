@@ -1,0 +1,1167 @@
+{
+ "name": "Français",
+ "plural": "one other",
+ "ui": {
+  "lede": "Réglages photo étape par étape pour votre {phone}",
+  "search": "Rechercher des recettes",
+  "search.short": "Rechercher",
+  "search.ph": "Rechercher : coucher de soleil, chien, anniversaire…",
+  "q.what": "Que photographiez-vous ?",
+  "c.special": "Conçu pour mon iPhone",
+  "q.when": "Quand ?",
+  "now": "Maintenant",
+  "clear": "Effacer",
+  "tab.recipes": "Recettes",
+  "tab.saved": "Enregistrées",
+  "tab.settings": "Réglages",
+  "nav": "Sections",
+  "skip": "Aller aux recettes",
+  "filters": "Filtres",
+  "count": "{n} recette|{n} recettes",
+  "fine": "Vérifié d’après les pages d’Apple sur l’app Appareil photo d’iOS 27 et des tests publiés, octobre 2026. Les valeurs sont des points de départ.",
+  "version": "Version {v}.",
+  "about.privacy": "Politique de confidentialité",
+  "about.help": "Aide et contact",
+  "about.sources": "D’où viennent les réglages",
+  "set.phone": "Mon iPhone",
+  "set.text": "Taille du texte",
+  "text.about": "Faites glisser le curseur jusqu’à ce que ce texte soit facile à lire.",
+  "text.larger": "Tailles de police plus grandes",
+  "text.bold": "Texte en gras",
+  "set.look": "Apparence",
+  "set.about": "À propos",
+  "set.lang": "Langue",
+  "lang.auto": "Automatique",
+  "look.system": "Système",
+  "look.light": "Clair",
+  "look.dark": "Sombre",
+  "phone.title": "Quel iPhone avez-vous ?",
+  "phone.hint": "Vous ne savez pas ? Ouvrez Réglages › Général › Informations et regardez Nom du modèle.",
+  "phone.why": "Chaque recette s’adapte à cet iPhone.",
+  "phone.other": "Pas dans la liste ? Choisissez iPhone 16e si le vôtre a un appareil photo au dos, iPhone 15 s’il en a deux et iPhone 15 Pro s’il en a trois.",
+  "phone.assumed": "Les étapes sont prévues pour {dev} jusqu’à ce que vous choisissiez votre iPhone.",
+  "phone.pick": "Choisir",
+  "phone.auto": "Automatique · {phone}",
+  "phone.all": "Afficher tous les modèles",
+  "phone.not": "Les étapes sont prévues pour {dev}, pas pour cet iPhone.",
+  "c.people": "Personnes",
+  "c.kids": "Enfants",
+  "c.pets": "Animaux",
+  "c.landscape": "Paysages",
+  "c.street": "Rue",
+  "c.architecture": "Bâtiments",
+  "c.food": "Cuisine",
+  "c.product": "Produit",
+  "c.detail": "Gros plans",
+  "c.sky": "Ciel et couchants",
+  "c.action": "Sport et action",
+  "c.events": "Fêtes et événements",
+  "c.interiors": "Intérieurs",
+  "c.day": "En journée",
+  "c.golden": "Soleil levant/couchant",
+  "c.blue": "Crépuscule",
+  "c.night": "Nuit",
+  "c.backlight": "Contre-jour",
+  "c.hardsun": "Plein soleil",
+  "c.soft": "Douce",
+  "c.lowlight": "Faible lumière",
+  "c.artificial": "Artificielle",
+  "c.neon": "Néon",
+  "c.photo": "Photo",
+  "c.video": "Vidéo",
+  "c.city": "Ville",
+  "c.coast": "Côte",
+  "c.mountain": "Montagne",
+  "c.forest": "Forêt",
+  "c.desert": "Désert",
+  "c.snowfield": "Champ de neige",
+  "c.indoor": "En intérieur",
+  "c.clear": "Dégagé",
+  "c.cloudy": "Nuageux",
+  "c.rain": "Pluie",
+  "c.fog": "Brouillard",
+  "c.snow": "Neige",
+  "c.modern": "Moderne",
+  "c.retro": "Rétro",
+  "kw.people": "personne personnes gens portrait portraits visage famille amis amies couple selfie groupe mamie papi grand-mère grand-père grands-parents maman papa mère père parents profil équipe foule miroir",
+  "kw.kids": "enfant enfants bébé bébés petit-enfant petits-enfants petit-fils petite-fille fils fille anniversaire famille nouveau-né naissance jouets jouet gamin bambin",
+  "kw.pets": "animal animaux chien chiens chiot chat chats chaton compagnie toutou cheval chevaux lapin minou chienne matou",
+  "kw.food": "repas dîner déjeuner petit-déjeuner restaurant plat assiette gâteau dessert café boisson cuisine pizza vin cocktail fruits fruit légumes pique-nique piquenique nourriture bouffe",
+  "kw.landscape": "nature vue paysage paysages jardin parc voyage vacances randonnée lac mer plage montagne campagne automne été rivière fleuve camping",
+  "kw.sky": "coucher soleil lever étoiles lune feux artifice aurore boréale nuages ciel crépuscule arc-en-ciel éclipse lactée galaxie astrophotographie",
+  "kw.events": "fête fêtes mariage anniversaire concert festival célébration soirée baptême noël halloween danse théâtre réveillon sylvestre pâques carnaval communion fiançailles diplômes ramadan aïd hanoukka kermesse crémaillère",
+  "kw.action": "sport sports match jeu football foot basket tennis course courir rapide mouvement natation nager piscine",
+  "kw.detail": "gros plan macro fleur fleurs insecte insectes bijou bijoux bague petit minuscule détail papillon plante plantes tournesol tulipe tulipes",
+  "kw.street": "rue rues ville village balade promenade quartier passants marché courses shopping",
+  "kw.architecture": "bâtiment bâtiments maison immeuble église cathédrale pont tour monument architecture",
+  "kw.interiors": "pièce pièces maison logement appartement cuisine salon chambre intérieur",
+  "kw.product": "vendre vente boutique annonce objet objets article produit produits choses occasion",
+  "kw.day": "matin après-midi midi journée jour lumière ensoleillé soleil",
+  "kw.golden": "coucher soleil lever soir matin chaud chaude dorée doré",
+  "kw.blue": "crépuscule tombée nuit aube aurore soir soirée bleue",
+  "kw.night": "nuit nocturne sombre obscurité lumières soir lampadaires ville lanterne lampion",
+  "kw.retro": "vintage rétro argentique ancien ancienne vieux pellicule nostalgique nostalgie esthétique",
+  "kw.video": "vidéo vidéos film clip filmer enregistrer enregistrement tournage",
+  "kw.snow": "hiver glace gel givre gelé ski",
+  "kw.coast": "océan côte littoral bord vagues surf port plage mer rivage balnéaire falaise",
+  "kw.indoor": "maison domicile chez dedans pièce salon séjour chambre cuisine appartement appart logement foyer",
+  "kw.tele": "téléobjectif télé",
+  "kw.wide": "ultra grand-angle grand-angle",
+  "kw.skip": "photo photos photographie photographier photographe image images prendre faire comment meilleur meilleure meilleurs belle belles beau idée idées conseil conseils réglage réglages appareil caméra iphone les une des avec pour mon mes notre nos mode",
+  "kw.m.Portrait": "portrait portraits flou fond flouté arrière-plan bokeh ouverture",
+  "kw.m.Video": "vidéo vidéos video film clip filmer enregistrer",
+  "kw.m.Cinematic": "cinématique cinéma film flou mise au point vidéo",
+  "kw.m.Slo-mo": "ralenti ralentis slow motion slowmo slo-mo",
+  "kw.m.Time-lapse": "accéléré timelapse time-lapse time lapse vidéo accélérée",
+  "kw.m.Pano": "pano panorama panoramique vue large paysage",
+  "kw.m.Selfie": "selfie selfies autoportrait caméra avant frontale",
+  "empty.saved": "Rien n’est encore enregistré. Ouvrez une recette et touchez Enregistrer, ou touchez Nouvelle recette pour créer la vôtre.",
+  "search.near": "Rien ne correspond exactement. Celles-ci s’en approchent :",
+  "search.close": "Celles-ci s’en approchent :",
+  "empty.all": "Aucune recette ne correspond. Vérifiez l’orthographe ou essayez un mot plus simple, comme famille, jardin ou anniversaire.",
+  "empty.choice": "Aucune recette ne correspond à ces choix. Touchez Effacer pour toutes les voir.",
+  "empty.special": "Aucune des recettes conçues pour votre iPhone ne correspond à ce choix.",
+  "empty.choiceOne": "Aucune recette ne correspond à {what} avec ce que vous avez choisi.",
+  "now.day": "Il fait jour. La lumière du coucher du soleil commence à {t}.",
+  "now.night": "Il fait nuit. L’aube commence à {t}.",
+  "now.sunrise": "C’est la lumière du lever du soleil jusqu’à {t}.",
+  "now.sunset": "C’est la lumière du coucher du soleil jusqu’à {t}.",
+  "now.dawn": "C’est l’aube jusqu’à {t}.",
+  "now.dusk": "C’est le crépuscule jusqu’à {t}.",
+  "now.about": "{t} environ",
+  "m.Photo": "Photo",
+  "m.Portrait": "Portrait",
+  "m.Video": "Vidéo",
+  "m.Cinematic": "Cinématique",
+  "m.Slo-mo": "Ralenti",
+  "m.Time-lapse": "Accéléré",
+  "m.Pano": "Pano",
+  "m.Selfie": "Selfie",
+  "mine.tag": "Perso",
+  "v.off": "Non",
+  "v.on": "Oui",
+  "v.auto": "Auto",
+  "v.max": "Max",
+  "saved.aria": "Enregistrée",
+  "mix.standard": "Standard",
+  "mix.inframe": "Dans le cadre",
+  "mix.studio": "Studio",
+  "mix.cinematic": "Cinématique",
+  "wb.auto": "AWB (auto)",
+  "wb.tungsten": "Tungstène",
+  "wb.fluorescent": "Fluorescent",
+  "wb.daylight": "Lumière du jour",
+  "wb.cloudy": "Nuageux",
+  "wb.shade": "Ombre",
+  "tex.none": "Standard",
+  "tex.soft": "Peau douce",
+  "tex.glow": "Éclat",
+  "tex.film": "Argentique",
+  "s.Standard": "Standard",
+  "s.Amber": "Ambre",
+  "s.Gold": "Or",
+  "s.Rose Gold": "Or rose",
+  "s.Neutral": "Neutre",
+  "s.Cool Rose": "Rose froid",
+  "s.Bright": "Éclatant",
+  "s.Vibrant": "Vif",
+  "s.Natural": "Naturel",
+  "s.Luminous": "Lumineux",
+  "s.Dramatic": "Dramatique",
+  "s.Quiet": "Calme",
+  "s.Cozy": "Douillet",
+  "s.Ethereal": "Éthéré",
+  "s.Muted B&W": "N&B atténué",
+  "s.Stark B&W": "N&B contrasté",
+  "s.Rich Contrast": "Contraste intense",
+  "s.Warm": "Chaud",
+  "s.Cool": "Froid",
+  "pl.Natural": "Éclairage naturel",
+  "pl.Studio": "Éclairage de studio",
+  "pl.Contour": "Éclairage des contours",
+  "pl.Stage": "Éclairage de scène",
+  "pl.Stage Mono": "Éclairage de scène mono",
+  "pl.High-Key Mono": "Éclairage en hautes valeurs mono",
+  "n.noCenterStage": "{dev} n’a pas de caméra avant avec Cadre centré. Éloignez davantage l’iPhone, ou posez-le sur une surface et utilisez la caméra arrière avec le retardateur de 10 s.",
+  "n.noLens": "{dev} n’a pas d’objectif {want}. Utilisez {lens} et {how}.",
+  "n.closer": "approchez-vous ou recadrez ensuite",
+  "n.back": "reculez pour en faire entrer plus, si vous le pouvez",
+  "n.noRaw": "ProRAW n’est disponible que sur les modèles Pro : cette recette utilise donc HEIF Max (48 MP).",
+  "n.noMacro": "Le mode macro nécessite une caméra ultra grand-angle, absente sur {dev}. Photographiez à 2x d’un peu plus loin, puis recadrez.",
+  "n.noMacroAF": "Sur {dev}, la caméra ultra grand-angle ne peut pas faire la mise au point de près : il n’y a donc pas de mode macro. Photographiez à 2x d’un peu plus loin, puis recadrez.",
+  "n.lens12": "Sur {dev}, {lens} enregistre des photos en 12 MP : le 48 MP n’y est donc pas proposé.",
+  "n.noAction": "{dev} n’a pas de mode Action. Filmez en 4K 60 fps et tenez l’iPhone à deux mains.",
+  "n.no120": "{dev} filme en 4K jusqu’à 60 fps : cette recette utilise donc la 4K 60 fps.",
+  "n.crop12": "2x et 8x sont des recadrages enregistrés en 12 MP : le 48 MP n’y est donc pas proposé.",
+  "n.noRaw12": "ProRAW n’est disponible que sur les modèles Pro : cette recette enregistre donc une photo normale de 24 MP.",
+  "n.noRawAt12": "ProRAW n’est disponible que sur les modèles Pro : cette recette enregistre donc une photo normale de 12 MP.",
+  "n.crop35": "Pour obtenir le rendu {mm} mm, recadrez légèrement la photo dans Photos.",
+  "n.cineIf": "Si votre app Appareil photo n’a pas de mode Cinématique, filmez plutôt en mode Vidéo, en 4K · 30 fps.",
+  "n.slo120": "Si {dev} ne propose que 120 fps pour le ralenti, choisissez cette option.",
+  "n.noPro1": "{what} : uniquement sur iPhone 18 Pro. {dev} s’en charge automatiquement.",
+  "n.noTex": "La Texture n’existe que sur iPhone 18 Pro et iPhone Duo : sur {dev}, les photos sont prises sans elle.",
+  "n.oldStyle": "{dev} a l’ancienne génération de styles photographiques, qui ne permet pas d’obtenir exactement ce rendu. Les étapes s’en rapprochent le plus possible.",
+  "n.bw": "Pour du noir et blanc, photographiez en couleur, puis dans Photos, touchez Modifier › Filtres et choisissez Mono ou Noir.",
+  "n.12mp": "Le 48 MP n’est pas disponible avec {why} : l’appareil enregistre donc cette photo dans une résolution inférieure.",
+  "n.nightMode": "le mode Nuit",
+  "n.flash": "le flash",
+  "n.macro": "le mode macro",
+  "n.and": " et ",
+  "n.live24": "Les Live Photos sont enregistrées en 24 MP au maximum. Désactivez Live pour profiter des 48 MP.",
+  "n.nightPortrait": "Sur {dev}, le mode Portrait n’a pas de mode Nuit. En faible lumière, utilisez Photo avec le mode Nuit ou ajoutez une lampe.",
+  "n.ppl": "Sur {dev}, le mode Portrait ne fonctionne qu’avec des personnes : cette recette utilise donc Photo en 2x. Laissez de l’espace derrière ce que vous photographiez pour un arrière-plan plus doux.",
+  "n.noCine": "{dev} n’a pas de mode Cinématique : cette recette filme donc une vidéo normale en {v}. Pour flouter l’arrière-plan, utilisez plutôt le mode Portrait pour des photos.",
+  "n.cineMax": "Sur {dev}, le mode Cinématique filme au maximum en {v} : cette recette utilise donc {v}.",
+  "n.noSlo4k": "{dev} n’a pas de ralenti en 4K : cette recette filme donc en 1080p à 240 fps.",
+  "n.noDual": "{dev} n’a pas la Double capture : cette recette filme donc uniquement avec la caméra arrière.",
+  "n.noFold": "{dev} n’a pas d’écran externe : il ne peut donc pas vous montrer le cadrage pendant que les caméras arrière sont tournées vers vous. Suivez les étapes, posez l’iPhone sur quelque chose, choisissez 10 s au lieu de 3 s à l’étape Retardateur et entrez dans le cadre, ou utilisez simplement la caméra avant.",
+  "setup": "Avant de commencer : faites ceci une fois dans l’app Réglages",
+  "su.raw48": "Réglages › Appareil photo › Formats : activez ProRAW et commande de résolution, puis réglez Pro par défaut sur ProRAW Max.",
+  "su.raw12": "Réglages › Appareil photo › Formats : activez ProRAW et commande de résolution, puis réglez Pro par défaut sur ProRAW 12 MP.",
+  "su.heifPro": "Réglages › Appareil photo › Formats : activez ProRAW et commande de résolution, puis réglez Pro par défaut sur HEIF Max.",
+  "su.heif": "Réglages › Appareil photo › Formats : activez Commande de résolution.",
+  "st.lenses": "Réglages › Appareil photo › Caméra Fusion › Objectifs supplémentaires : activez 28 mm et 35 mm (avec Mode Photo sur 24 MP).",
+  "st.lensesMain": "Réglages › Appareil photo › Caméra principale › Objectifs supplémentaires : activez 28 mm et 35 mm (avec Mode Photo sur 24 MP).",
+  "st.grid": "Réglages › Appareil photo : activez Grille et Niveau.",
+  "st.stab": "Réglages › Appareil photo › Enregistrement vidéo : activez Stabilisation améliorée (l’image est légèrement recadrée).",
+  "st.openSelfie": "Ouvrez Appareil photo en mode Photo et passez à la caméra avant.",
+  "st.openSelfieDuo": "Fermez votre iPhone Duo et, sur l’écran externe, ouvrez Appareil photo, choisissez Photo et passez à la caméra avant.",
+  "st.flip": "Ouvrez votre iPhone Duo et retournez-le pour que les caméras arrière soient tournées vers vous, puis touchez Outer Display Options et déplacez la vue de la caméra sur l’écran externe.",
+  "st.open": "Ouvrez Appareil photo et choisissez {mode}.",
+  "st.centerStage": "Dans la vue de la caméra avant, touchez le bouton Cadre centré et activez Zoom automatique et Rotation automatique.",
+  "st.tap2": "Touchez {lens}.",
+  "st.tapCycle2": "Touchez 1x jusqu’à ce que {lens} s’affiche.",
+  "st.macro": "Approchez-vous à quelques centimètres. Si l’icône de fleur apparaît, laissez-la activée.",
+  "st.rawOn": "En haut de l’écran, touchez HEIC (ou JPEG), puis touchez RAW. Si vous ne le trouvez pas, faites d’abord le réglage indiqué dans « Avant de commencer ».",
+  "st.heifOn": "En haut de l’écran, touchez HEIC (ou JPEG), puis choisissez 48 MP (HEIF Max). Si vous ne le trouvez pas, faites d’abord le réglage indiqué dans « Avant de commencer ».",
+  "st.depth": "Touchez Profondeur (ou Ouverture) et faites glisser le curseur sous l’image jusqu’à {f}.",
+  "st.light": "Faites glisser la molette Éclairage de portrait, au-dessus du déclencheur, jusqu’à {light}.",
+  "st.tl": "Posez l’iPhone sur un support stable. En faible lumière, l’accéléré utilise automatiquement le mode Nuit.",
+  "st.action": "Touchez Action pour activer le mode Action. Il filme jusqu’en 2.8K à 60 fps.",
+  "st.video": "En haut de l’écran, touchez les chiffres jusqu’à ce qu’ils indiquent {v}.",
+  "st.ctlOpen": "Touchez les six points en bas à droite (en haut à droite sous iOS 26) pour ouvrir Commandes de l’appareil photo.",
+  "st.ctlOpenDuo": "Touchez les six points pour ouvrir Commandes de l’appareil photo.",
+  "st.styleIn": "Touchez Styles et choisissez {style}.",
+  "st.pad": "Touchez Personnaliser si l’option s’affiche, puis faites glisser votre doigt sur le carré jusqu’à ce qu’il indique Ton {t} et Couleur {c}.",
+  "st.padTone": "Touchez Personnaliser si l’option s’affiche, puis faites glisser votre doigt sur le carré jusqu’à ce qu’il indique Ton {t}.",
+  "st.padColor": "Touchez Personnaliser si l’option s’affiche, puis faites glisser votre doigt sur le carré jusqu’à ce qu’il indique Couleur {c}.",
+  "st.palette": "Faites glisser le curseur Palette, sous le carré, jusqu’à {p}.",
+  "st.apIn": "Touchez Ouverture de l’objectif et choisissez {f}.",
+  "st.shIn": "Touchez Vitesse d’obturation et réglez-la sur {v}.",
+  "st.wbIn": "Touchez Balance des blancs et choisissez {v}.",
+  "st.evSet": "Touchez Exposition et faites glisser le curseur jusqu’à {v}.",
+  "st.timerSet": "Touchez Retardateur et choisissez {v}.",
+  "st.flashOn": "Touchez Flash et activez-le.",
+  "st.flashOff": "Touchez Flash et désactivez-le.",
+  "st.liveOn": "Touchez Live et choisissez Activé.",
+  "st.liveOff": "Touchez Live et choisissez Désactivé.",
+  "st.ratio": "Touchez le format d’image et choisissez {v}.",
+  "st.nightMax": "Quand la lune jaune (mode Nuit) apparaît en haut, touchez-la et faites glisser le curseur jusqu’à Max. Gardez l’iPhone immobile.",
+  "st.nightOff": "Si une lune jaune (mode Nuit) apparaît en haut, touchez-la et faites glisser le curseur sur Désactivé.",
+  "st.tex": "Dans Styles, touchez Personnaliser et réglez Texture sur {v}.",
+  "st.dual": "Touchez Double capture pour l’activer ; votre propre visage apparaît dans une petite fenêtre sur l’image.",
+  "st.lock": "Touchez de manière prolongée la personne ou la chose que vous photographiez jusqu’à ce que VERROUILLAGE AE/AF apparaisse, afin que la mise au point et la luminosité restent fixes.",
+  "st.burst": "Faites glisser le déclencheur vers la gauche et maintenez-le pour prendre une rafale.",
+  "st.cineFocus": "Pendant l’enregistrement, touchez un visage pour y faire la mise au point, puis touchez-le à nouveau pour la verrouiller afin qu’elle le suive. Vous pourrez modifier la mise au point plus tard dans Photos › Modifier.",
+  "st.pano": "Appuyez sur le déclencheur et pivotez lentement en gardant la flèche sur la ligne. Touchez à nouveau le déclencheur pour terminer.",
+  "st.sloTrim": "Dans Photos, touchez Modifier et faites glisser les barres verticales sous la vidéo pour choisir où la partie ralentie commence et se termine.",
+  "st.mix": "Après l’enregistrement, ouvrez la vidéo dans Photos, touchez Modifier › Mixage audio et choisissez {v} (nécessite le format d’enregistrement Audio spatial, celui par défaut dans Réglages › Appareil photo › Enregistrement du son).",
+  "st.after": "Ensuite, remettez Styles sur Standard, pour que vos prochaines photos soient normales.",
+  "st.afterPro": "Ensuite, remettez Styles et Texture sur Standard et Balance des blancs sur Auto, pour que vos prochaines photos soient normales.",
+  "st.afterTex": "Ensuite, remettez Styles et Texture sur Standard, pour que vos prochaines photos soient normales.",
+  "st.afterWb": "Ensuite, remettez Styles sur Standard et Balance des blancs sur Auto, pour que vos prochaines photos soient normales.",
+  "why": "Pourquoi ?",
+  "why.wide": "L’objectif plus large fait entrer plus de choses : grands paysages, pièces et groupes.",
+  "why.selfieDuo": "Quand l’iPhone est fermé, la caméra avant est la caméra Cadre centré de 12 MP sur l’écran externe. Quand il est ouvert, la caméra avant est la petite caméra sous l’écran interne, prévue pour les appels FaceTime.",
+  "why.tele": "Zoomer rapproche votre sujet et rend l’arrière-plan plus grand et plus doux.",
+  "why.ev": "L’exposition rend toute la photo plus claire (+) ou plus sombre (−). Un peu plus sombre, elle évite que les ciels lumineux et les lampes deviennent blancs.",
+  "why.evUp": "L’exposition rend toute la photo plus claire (+) ou plus sombre (−). Un peu plus claire, elle garde la neige, le brouillard et les scènes pâles bien blancs au lieu de gris.",
+  "why.timer": "Le retardateur attend quelques secondes après votre toucher : l’iPhone ne bouge plus quand la photo est prise.",
+  "why.flashOn": "Le flash éclaire les visages devant vous et donne un rendu d’instantané, lumineux et net.",
+  "why.flashOff": "Sinon, le flash risque de se déclencher tout seul et d’aplatir la lumière et l’ambiance.",
+  "why.live": "Une Live Photo enregistre un moment avant et après. Dans Photos, vous pouvez la transformer en pose longue toute douce.",
+  "why.liveOff": "Les Live Photos sont enregistrées en 24 MP au maximum ; sans Live, vous avez les 48 MP complets.",
+  "why.night": "Le mode Nuit capte la lumière plus longtemps. Max utilise la durée la plus longue : posez donc l’iPhone sur un support stable.",
+  "why.style": "Un style photographique règle les couleurs et l’ambiance de vos photos au moment de la prise de vue.",
+  "why.raw": "Le RAW garde un maximum de détails et de couleurs pour les retouches. Les fichiers sont bien plus lourds.",
+  "why.max": "HEIF Max enregistre 48 mégapixels : plus de détails pour les grands tirages et pour recadrer ensuite.",
+  "why.macro": "Le mode macro permet de faire la mise au point à quelques centimètres seulement.",
+  "why.depth": "Un chiffre plus bas floute davantage l’arrière-plan ; un chiffre plus haut garde plus de choses nettes.",
+  "why.act": "Le mode Action rend fluide une vidéo très secouée, comme si l’iPhone était sur un stabilisateur.",
+  "why.lock": "Le verrouillage empêche la mise au point et la luminosité de changer pendant que vous attendez le bon moment.",
+  "why.burst": "Une rafale prend de nombreuses photos par seconde : vous gardez ensuite la plus nette.",
+  "sheet.on": "Sur {dev}",
+  "sheet.how": "Comment régler",
+  "sheet.done": "· {n} sur {total} terminées",
+  "sheet.start": "Faites chaque étape dans l’app Appareil photo, puis cochez-la ici.",
+  "sheet.ready": "Tout est prêt : à vous de jouer.",
+  "sheet.tips": "Conseils",
+  "close": "Fermer",
+  "save": "Enregistrer",
+  "saved": "Enregistrée",
+  "edit": "Modifier",
+  "delete": "Supprimer",
+  "copy": "Créer ma version",
+  "share": "Partager",
+  "new": "Nouvelle recette",
+  "ed.newName": "Ma recette",
+  "share.copied": "Lien copié",
+  "deleted": "« {name} » supprimée",
+  "undo": "Annuler",
+  "added": "« {name} » ajoutée aux Enregistrées.",
+  "ed.copy": "Ma version",
+  "ed.myName": "{name} (ma version)",
+  "ed.edit": "Modifier la recette",
+  "ed.name": "Nom",
+  "ed.note": "Note",
+  "ed.tips": "Conseils, un par ligne",
+  "ed.needName": "Donnez un nom à la recette.",
+  "ed.tipsLong": "Jusqu’à 20 conseils, de 300 caractères maximum chacun.",
+  "ed.discard": "Ignorer les modifications ?",
+  "ed.discardBtn": "Ignorer",
+  "ed.more": "Plus de réglages",
+  "ed.about": "Les réglages de l’app Appareil photo, comme sur votre {phone}. Ce que ce mode ou votre téléphone n’a pas reste masqué. Enregistrer transforme vos choix en étapes.",
+  "f.mode": "Mode",
+  "f.zoom": "Objectif",
+  "f.st": "Style photographique",
+  "f.tone": "Ton",
+  "f.color": "Couleur",
+  "f.palette": "Palette",
+  "f.ev": "Exposition",
+  "f.timer": "Retardateur",
+  "f.flash": "Flash",
+  "f.night": "Mode Nuit",
+  "f.fmt": "Format",
+  "f.ratio": "Format d’image",
+  "f.depth": "Profondeur du portrait",
+  "f.light": "Éclairage de portrait",
+  "f.video": "Format vidéo",
+  "f.ap": "Ouverture",
+  "f.live": "Live Photo",
+  "f.grid": "Grille et niveau",
+  "f.macro": "Macro",
+  "f.act": "Mode Action",
+  "f.cine": "Format Cinématique",
+  "f.slo": "Format ralenti",
+  "f.stab": "Stabilisation améliorée",
+  "f.dual": "Double capture",
+  "f.mix": "Mixage audio",
+  "f.lock": "Verrouillage AE/AF",
+  "f.burst": "Rafale",
+  "f.sh": "Vitesse d’obturation",
+  "f.wb": "Balance des blancs",
+  "f.tex": "Texture",
+  "o.heif24": "HEIF 24 MP",
+  "o.heif48": "HEIF Max 48 MP",
+  "o.raw12": "ProRAW 12 MP",
+  "o.raw48": "ProRAW Max 48 MP",
+  "o.s": "{n} s",
+  "update": "Nouvelle version prête",
+  "reload": "Recharger"
+ },
+ "recipes": {
+  "plain-daylight": [
+   "Lumière du jour simple",
+   "Couleurs fidèles et hautes lumières maîtrisées.",
+   [
+    "Touchez votre sujet, puis faites glisser l’icône du soleil vers le bas si le ciel devient blanc."
+   ]
+  ],
+  "midday-shadows": [
+   "Ombres de midi",
+   "Ombres profondes et formes graphiques à midi.",
+   [
+    "Touchez le côté ensoleillé de la scène pour qu’il soit bien rendu et que les ombres deviennent noires.",
+    "Attendez qu’une personne entre dans une zone de lumière."
+   ]
+  ],
+  "cloudy-day": [
+   "Jour nuageux",
+   "Lumière uniforme, contraste doux, carnations nettes.",
+   [
+    "Les nuages agissent comme une immense boîte à lumière, idéale pour les personnes et la verdure.",
+    "Gardez le ciel blanc et uniforme hors du cadre."
+   ]
+  ],
+  "rain-reflections": [
+   "Reflets de pluie",
+   "Flaques et rues mouillées qui doublent les couleurs.",
+   [
+    "Tenez l’iPhone juste au-dessus d’une flaque et inclinez-le pour capter le reflet.",
+    "Essuyez les gouttes sur l’objectif avant chaque photo.",
+    "Les parapluies apportent une couleur forte qui ancre le cadre."
+   ]
+  ],
+  "in-the-fog": [
+   "Dans le brouillard",
+   "Plans aériens et un seul sujet sombre.",
+   [
+    "Le brouillard peut apparaître gris sur la photo ; augmentez l’exposition jusqu’à ce qu’il paraisse blanc.",
+    "Un arbre, une personne ou un réverbère suffit comme sujet."
+   ]
+  ],
+  "bright-snow": [
+   "Neige éclatante",
+   "Une neige blanche qui reste blanche, avec sa texture.",
+   [
+    "Par défaut, la neige paraît grise ; augmentez l’exposition jusqu’à ce qu’elle soit blanche mais encore texturée.",
+    "Le froid vide vite la batterie : gardez l’iPhone dans une poche intérieure."
+   ]
+  ],
+  "ski-action": [
+   "Ski en action",
+   "Vidéo fluide à main levée, en mouvement.",
+   [
+    "Le mode Action a besoin de bonne lumière ; il donne le meilleur par temps lumineux.",
+    "Tenez l’iPhone à deux mains, près de la poitrine."
+   ]
+  ],
+  "coastline-blue": [
+   "Bleu littoral",
+   "Mer et ciel à perte de vue, horizon bien droit.",
+   [
+    "Activez Niveau et placez l’horizon sur une ligne de la grille, pas au milieu.",
+    "Placez des rochers ou du sable au premier plan pour donner de la profondeur au grand-angle."
+   ]
+  ],
+  "golden-glow": [
+   "Lueur dorée",
+   "Un contour chaud et lumineux, avec le soleil derrière votre sujet.",
+   [
+    "Photographiez face au soleil, puis touchez un visage pour qu’il ne soit pas en silhouette.",
+    "Repérez les traînées de reflets parasites et essuyez l’objectif."
+   ]
+  ],
+  "70s-sunset": [
+   "Couchant années 70",
+   "Ciels orange saturés, comme une diapositive passée.",
+   [
+    "Gardez l’exposition basse pour que le soleil reste un disque rond et le ciel d’un orange profond.",
+    "Mettez en silhouette des personnes, des palmiers ou des bateaux contre le ciel."
+   ]
+  ],
+  "golden-portrait": [
+   "Portrait doré",
+   "Arrière-plan doucement flou dans la lumière chaude du soir.",
+   [
+    "Placez le soleil derrière votre sujet pour un contour lumineux.",
+    "Vous pourrez modifier le flou et le point de mise au point plus tard dans Photos.",
+    "Sur iPhone Duo ouvert, touchez Outer Display Options, puis Duo Preview : la personne voit le cadrage sur l’écran externe et peut ajuster sa pose avant que vous ne déclenchiez."
+   ]
+  ],
+  "window-portrait": [
+   "Portrait à la fenêtre",
+   "Lumière latérale classique d’une seule fenêtre.",
+   [
+    "Tournez le visage d’environ 45° vers la fenêtre.",
+    "Éteignez les plafonniers pour que les couleurs ne se mélangent pas.",
+    "Sur iPhone Duo ouvert, touchez Outer Display Options, puis Duo Preview : la personne voit le cadrage sur l’écran externe et peut ajuster sa pose avant que vous ne déclenchiez."
+   ]
+  ],
+  "instant-square": [
+   "Carré instantané",
+   "Cadre carré, ombres douces, couleurs pastel.",
+   [
+    "Centrez le sujet ; le format carré aime la symétrie.",
+    "Un Ton à +30 garde les parties sombres douces et claires, comme sur une photo instantanée."
+   ]
+  ],
+  "faded-film-35": [
+   "Film passé 35",
+   "Couleurs sourdes et le regard de rue classique du 35 mm.",
+   [
+    "Le 35 mm est la focale classique de la photo de rue argentique.",
+    "Photographiez à hauteur de taille pour saisir des moments spontanés."
+   ]
+  ],
+  "disposable-flash": [
+   "Flash jetable",
+   "Flash direct, dominante chaude, soirée des années 90.",
+   [
+    "Restez à 2–3 m ; la lumière du flash chute vite.",
+    "Les ombres dures font partie du style : placez les gens près d’un mur."
+   ]
+  ],
+  "noir-rain": [
+   "Pluie noire",
+   "Noir et blanc très contrasté sous les réverbères.",
+   [
+    "Trouvez un réverbère derrière la pluie pour faire briller les gouttes.",
+    "Les silhouettes et les parapluies ressortent bien en monochrome."
+   ]
+  ],
+  "blue-hour-skyline": [
+   "Skyline à l’heure bleue",
+   "Lumières de la ville équilibrées avec un ciel bleu profond.",
+   [
+    "Photographiez 10–25 minutes après le coucher du soleil, quand le ciel s’accorde aux lumières.",
+    "Posez l’iPhone sur une rambarde ou un trépied ; le retardateur de 3 s supprime le bougé."
+   ]
+  ],
+  "night-street": [
+   "Rue de nuit",
+   "Photos de nuit à main levée, aux noirs riches et propres.",
+   [
+    "Calez les coudes contre le corps et restez immobile jusqu’à la fin du mode Nuit.",
+    "Baissez l’exposition pour que les enseignes au néon ne soient pas brûlées."
+   ]
+  ],
+  "neon-signs": [
+   "Enseignes néon",
+   "Des enseignes néon, zoomées.",
+   [
+    "Empilez plusieurs enseignes dans un même cadre en reculant et en zoomant."
+   ]
+  ],
+  "starry-sky": [
+   "Ciel étoilé",
+   "Longue exposition en mode Nuit pour les étoiles.",
+   [
+    "Utilisez un trépied ; les durées les plus longues du mode Nuit (jusqu’à 30 s) n’apparaissent que si l’iPhone est parfaitement immobile.",
+    "Éloignez-vous des lumières de la ville et évitez les nuits où la lune brille fort.",
+    "Ajoutez un premier plan, comme un arbre ou un rocher, pour donner l’échelle.",
+    "Pas de trépied ? Ouvrez à moitié votre iPhone Duo et posez-le debout sur un muret ou un rocher : il reste immobile tout seul."
+   ],
+   "lactée constellations filantes astronomie"
+  ],
+  "moonlit-snow": [
+   "Neige au clair de lune",
+   "Scènes nocturnes bleues et calmes sur la neige fraîche.",
+   [
+    "La neige reflète la lumière de la lune : le mode Nuit a besoin de moins de temps que d’habitude.",
+    "La neige qui tombe près de l’objectif apparaît floue ; protégez-le avec la main.",
+    "Posez l’iPhone sur un support solide ; les durées les plus longues du mode Nuit n’apparaissent que s’il est immobile.",
+    "À moitié ouvert, votre iPhone Duo tient debout tout seul sur un muret ou le toit d’une voiture."
+   ]
+  ],
+  "cozy-cabin": [
+   "Chalet douillet",
+   "Lampes chaudes, bougies et guirlandes lumineuses en intérieur.",
+   [
+    "Laissez le flash désactivé pour préserver la lumière chaude.",
+    "Placez une lampe ou une bougie dans le cadre comme source de lumière."
+   ]
+  ],
+  "cafe-table": [
+   "Table de café",
+   "Plats et boissons lumineux et appétissants.",
+   [
+    "Asseyez-vous près d’une fenêtre et photographiez avec la lumière venant de côté.",
+    "Le 2x vu d’en haut évite les bords déformés du grand-angle.",
+    "Approchez-vous pour le latte art ; le mode Macro s’active sur les iPhone compatibles."
+   ]
+  ],
+  "concert-lights": [
+   "Lumières de concert",
+   "Artistes nets sous des éclairages de scène colorés.",
+   [
+    "Les lumières vives de la scène peuvent rendre les visages tout blancs ; baissez l’exposition jusqu’à bien voir les visages.",
+    "Touchez l’artiste de manière prolongée pour verrouiller la mise au point et l’exposition.",
+    "Faites glisser le déclencheur vers la gauche et maintenez-le pour prendre une rafale."
+   ]
+  ],
+  "forest-macro": [
+   "Macro en forêt",
+   "Mousse, rosée et détails de feuilles en gros plan.",
+   [
+    "Photographiez juste après la pluie pour avoir des gouttes sur les feuilles."
+   ]
+  ],
+  "garden-flowers": [
+   "Fleurs du jardin",
+   "Pétales aux couleurs riches sur un fond doux.",
+   [
+    "Photographiez le matin ou par temps nuageux : la lumière douce garde aux pétales leurs couleurs riches.",
+    "Mettez-vous à hauteur de la fleur et gardez l’arrière-plan loin derrière elle.",
+    "Touchez la fleur pour faire la mise au point.",
+    "Pour une seule fleur de très près, utilisez plutôt Macro en forêt."
+   ]
+  ],
+  "silky-water": [
+   "Eau soyeuse",
+   "Une eau fluide et lisse à partir d’une Live Photo.",
+   [
+    "Gardez l’iPhone immobile pendant toute la Live Photo.",
+    "Dans Photos, ouvrez la photo, touchez LIVE et choisissez Pose longue."
+   ]
+  ],
+  "faraway-hills": [
+   "Collines lointaines",
+   "Collines et dunes lointaines, zoomées pour sembler empilées.",
+   [
+    "Quand vous zoomez, les crêtes lointaines semblent proches les unes des autres, empilées en couches.",
+    "Une lumière rasante de côté fait ressortir les ondulations du sable et de la neige."
+   ]
+  ],
+  "postcard-1975": [
+   "Carte postale 1975",
+   "Couleurs de vacances, ensoleillées et saturées.",
+   [
+    "Gardez le soleil dans votre dos pour avoir un ciel bleu.",
+    "Placez un monument en plein centre, façon carte postale."
+   ]
+  ],
+  "sunrise-pano": [
+   "Pano à l’aube",
+   "Un large panorama de montagnes ou de mer aux premières lueurs.",
+   [
+    "Touchez la flèche pour balayer dans l’autre sens."
+   ]
+  ],
+  "group-selfie": [
+   "Selfie de groupe",
+   "Tout le monde dans le cadre avec la caméra avant.",
+   [
+    "Cadre centré élargit le champ et peut passer en paysage pendant que vous tenez l’iPhone à la verticale.",
+    "Faites face à la lumière plutôt que d’avoir la fenêtre derrière vous.",
+    "Avec un iPhone Duo, ouvrez-le et retournez-le, puis touchez Outer Display Options et déplacez la vue de la caméra sur l’écran externe : les caméras arrière prennent le selfie, et c’est là que vous le cadrez.",
+    "Sur iPhone Duo, posez-le ou tenez-le parfaitement immobile et touchez Smart Take (si le bouton n’apparaît pas, ouvrez Commandes de l’appareil photo et touchez-le là) : il prend des photos tout seul chaque fois que tout le monde pose ; touchez de nouveau le bouton pour arrêter."
+   ]
+  ],
+  "back-camera-selfie": [
+   "Selfie à la caméra arrière",
+   "Un selfie plus net avec les caméras arrière, cadré sur l’écran externe.",
+   [
+    "L’écran externe vous montre le cadrage et le déclencheur.",
+    "Tenez-le à bout de bras, à hauteur des yeux ou un peu au-dessus ; en 0.5x, vous entrez dans le cadre avec le lieu derrière vous.",
+    "Les caméras arrière captent plus de détails que la caméra avant : c’est le selfie à garder."
+   ],
+   "selfie arrière pliable pliant duo écran externe"
+  ],
+  "rainy-window": [
+   "Fenêtre sous la pluie",
+   "Lumières douces de la ville à travers les gouttes sur la vitre.",
+   [
+    "Touchez une goutte sur la vitre pour y faire la mise au point ; les lumières derrière deviennent des cercles doux.",
+    "Éteignez les lumières de la pièce pour éviter les reflets."
+   ]
+  ],
+  "fireworks": [
+   "Feux d’artifice",
+   "Explosions nettes, ou traînées lumineuses à partir d’une Live Photo.",
+   [
+    "Touchez de manière prolongée l’endroit où les fusées éclatent pour verrouiller la mise au point et l’exposition.",
+    "Pour les traînées, ouvrez la photo dans Photos, touchez LIVE et choisissez Pose longue."
+   ],
+   "pétards fusées juillet réveillon pyrotechnie +nouvelan +bonneannée +feudartifice"
+  ],
+  "northern-lights": [
+   "Aurores boréales",
+   "Aurore au-dessus d’un paysage sombre, sur trépied.",
+   [
+    "Utilisez un trépied ou posez l’iPhone sur un support solide ; les durées les plus longues du mode Nuit n’apparaissent que s’il est immobile.",
+    "Si l’aurore bouge vite, choisissez une durée de mode Nuit plus courte pour garder ses formes.",
+    "Placez un arbre, un chalet ou une crête dans le cadre pour donner l’échelle.",
+    "Pas de trépied ? Ouvrez à moitié votre iPhone Duo et posez-le debout sur un muret ou un rocher : il reste immobile tout seul."
+   ],
+   "polaires laponie islande norvège"
+  ],
+  "sunset-silhouette": [
+   "Silhouette au couchant",
+   "Formes sombres sur un ciel embrasé.",
+   [
+    "Touchez la partie la plus lumineuse du ciel, puis baissez l’exposition jusqu’à ce que sa couleur soit riche.",
+    "Laissez un espace entre les bras et le corps pour que la silhouette se lise clairement."
+   ]
+  ],
+  "pet-portrait": [
+   "Portrait d’animal",
+   "Arrière-plan doux pour chiens et chats, à hauteur des yeux.",
+   [
+    "Mettez-vous à hauteur des yeux de votre animal.",
+    "Tenez une friandise juste au-dessus de l’objectif pour capter son regard.",
+    "Le mode Portrait reconnaît les chiens et les chats aussi bien que les personnes.",
+    "Sur iPhone Duo ouvert, touchez Outer Display Options, puis Kid Cue : une animation s’affiche sur l’écran externe pour que les enfants et les animaux regardent l’appareil."
+   ]
+  ],
+  "architecture-lines": [
+   "Lignes d’architecture",
+   "Verticales droites et formes répétées.",
+   [
+    "Surveillez le Niveau et gardez l’iPhone bien droit pour que les bâtiments ne penchent pas.",
+    "Photographiez de face et remplissez le cadre d’un seul motif répété."
+   ]
+  ],
+  "cinematic-walk": [
+   "Balade cinéma",
+   "Vidéo fluide à 24 fps, au rendu de film.",
+   [
+    "Marchez lentement, les coudes serrés, pour des images plus fluides.",
+    "Touchez le sujet de manière prolongée pour verrouiller la mise au point et l’exposition, afin que la luminosité ne saute pas."
+   ]
+  ],
+  "streetlight-glow": [
+   "Lueur des réverbères",
+   "Lueur chaude des réverbères, au rendu d’époque argentique.",
+   [
+    "Photographiez le long d’une rue bordée de lampadaires pour la profondeur.",
+    "Le style Chaud et des réverbères orange donnent la couleur des vieux lampadaires."
+   ]
+  ],
+  "pink-peaks-at-sunset": [
+   "Sommets roses au couchant",
+   "Lumière rose sur les sommets juste après le coucher du soleil.",
+   [
+    "Observez les sommets dans les minutes qui suivent le coucher du soleil, quand la lueur vire au rose.",
+    "Baissez l’exposition pour que la lueur garde sa couleur ; posez l’iPhone sur un support stable."
+   ]
+  ],
+  "ski-trip-84": [
+   "Vacances au ski ’84",
+   "Photos de neige chaudes et passées, comme un vieil album.",
+   [
+    "Augmentez l’exposition pour que la neige reste blanche malgré le rendu passé.",
+    "Les tenues de ski vives ressortent sur les couleurs sourdes."
+   ]
+  ],
+  "desert-midday": [
+   "Désert à midi",
+   "Ombres dures et formes simples en plein soleil.",
+   [
+    "Cherchez une forme et son ombre ; la lumière de midi les rend toutes deux graphiques.",
+    "Entre deux prises, gardez l’iPhone à l’abri du soleil direct pour éviter la surchauffe."
+   ]
+  ],
+  "campfire": [
+   "Feu de camp",
+   "Visages et flammes éclairés par le seul feu.",
+   [
+    "Baissez l’exposition pour que les flammes gardent leur forme.",
+    "Les visages éclairés de côté par le feu rendent le mieux ; demandez aux gens de ne pas bouger."
+   ],
+   "braises chamallows marshmallows camping bivouac brasero"
+  ],
+  "snowfall-blue": [
+   "Neige bleue",
+   "Neige qui tombe et brille sous les réverbères.",
+   [
+    "Placez-vous de façon qu’un réverbère soit derrière la neige qui tombe ; les flocons scintilleront.",
+    "Laissez le flash désactivé, sauf si vous voulez des flocons éclairés en points blancs."
+   ]
+  ],
+  "film-portrait": [
+   "Portrait argentique",
+   "Un portrait chaud et doux, aux ombres légères.",
+   [
+    "Placez le soleil bas derrière votre sujet pour un contour chaud.",
+    "Un Ton à +30 garde les parties sombres douces et claires, comme sur un ancien tirage."
+   ]
+  ],
+  "playground-burst": [
+   "Rafale au parc",
+   "Images nettes d’enfants en plein saut.",
+   [
+    "Maintenir simplement le déclencheur filme une vidéo ; faites-le glisser vers la gauche pour une rafale, puis choisissez la meilleure image dans Photos.",
+    "Sur iPhone Duo ouvert, touchez Outer Display Options, puis Kid Cue : une animation s’affiche sur l’écran externe pour que les enfants et les animaux regardent l’appareil."
+   ]
+  ],
+  "bedtime-story": [
+   "Histoire du soir",
+   "Lumière douce d’une lampe sur un enfant qui lit, sans flash.",
+   [
+    "Laissez le flash désactivé, et désactivez le mode Nuit si la lune devient jaune : une longue pose de nuit rend flou un enfant qui bouge et désactive Live Photo.",
+    "Live Photo capte l’instant d’avant et d’après, ce qui aide avec les petits lecteurs qui gigotent."
+   ]
+  ],
+  "birthday-candles": [
+   "Bougies d’anniversaire",
+   "Visages éclairés par le gâteau, bougies encore allumées.",
+   [
+    "Prenez une rafale dans la seconde qui précède le souffle."
+   ],
+   "fête souffler vœu goûter"
+  ],
+  "things-on-a-table": [
+   "Objets sur une table",
+   "Objets vus d’en haut à la lumière d’une fenêtre.",
+   [
+    "Placez-vous au-dessus de la table ; quand l’iPhone est à plat, les deux réticules se superposent.",
+    "Disposez les objets sur une surface unie et laissez de l’espace entre eux."
+   ]
+  ],
+  "listing-photo": [
+   "Photo d’annonce",
+   "Photos de produit nettes et honnêtes pour vendre en ligne.",
+   [
+    "Utilisez 2x en reculant d’un pas pour éviter l’étirement du grand-angle.",
+    "La lumière du jour d’une fenêtre vaut mieux que les plafonniers pour des couleurs fidèles.",
+    "Photographiez chaque face et chaque défaut ; cela inspire confiance aux acheteurs."
+   ]
+  ],
+  "jewelry-macro": [
+   "Bijoux en macro",
+   "Détails minuscules, arrière-plan fondu.",
+   [
+    "Posez l’iPhone sur un livre pour qu’il reste immobile ; le retardateur de 3 s évite le bougé du toucher.",
+    "Restez à 1x ; les iPhone dotés du macro passent d’eux-mêmes à l’ultra grand-angle. Déplacez le bijou, pas l’iPhone, jusqu’à ce que l’icône de fleur apparaisse."
+   ]
+  ],
+  "dog-run": [
+   "Chien lancé",
+   "Un chien qui court, net et sans flou.",
+   [
+    "Accroupissez-vous et laissez le chien courir vers vous.",
+    "La lumière vive du jour donne la vitesse d’obturation rapide qui fige le mouvement ; la rafale vous offre de nombreuses images pour choisir la plus nette."
+   ],
+   "parc frisbee toutou"
+  ],
+  "cat-by-the-window": [
+   "Chat à la fenêtre",
+   "Lumière latérale douce et moustaches nettes.",
+   [
+    "Le mode Portrait reconnaît les chats aussi bien que les personnes.",
+    "Touchez l’œil de votre chat pour y faire la mise au point.",
+    "La lumière latérale d’une fenêtre révèle la texture du pelage.",
+    "Sur iPhone Duo ouvert, touchez Outer Display Options, puis Kid Cue : une animation s’affiche sur l’écran externe pour que les enfants et les animaux regardent l’appareil."
+   ]
+  ],
+  "restaurant-plate": [
+   "Assiette au restaurant",
+   "Plats appétissants sous les lampes chaudes du restaurant.",
+   [
+    "Photographiez à 45° pour les bols et d’en haut pour les assiettes plates."
+   ]
+  ],
+  "street-food-clip": [
+   "Cuisine de rue",
+   "Clips courts et stables de plats en préparation.",
+   [
+    "Tenez l’iPhone à deux mains et bougez lentement ; Stabilisation améliorée lisse le reste.",
+    "Verrouillez la mise au point et l’exposition sur les plats pour que la luminosité ne saute pas quand les mains bougent."
+   ]
+  ],
+  "sidelines": [
+   "Bord de terrain",
+   "Joueurs et action depuis le bord du terrain.",
+   [
+    "Touchez une fois le joueur pour que l’appareil expose pour lui, puis maintenez la rafale ; ne verrouillez pas la mise au point, car les joueurs bougent."
+   ]
+  ],
+  "skate-slow-mo": [
+   "Skate au ralenti",
+   "Une figure étirée à 240 images par seconde.",
+   [
+    "Le ralenti a besoin de beaucoup de lumière ; filmez en plein jour ou sous des lampes puissantes.",
+    "Lancez l’enregistrement avant la figure et calez la partie ralentie sur la réception."
+   ]
+  ],
+  "room-for-rent": [
+   "Chambre à louer",
+   "Pièces lumineuses et droites pour les annonces.",
+   [
+    "Photographiez depuis un coin, à hauteur de poitrine, l’iPhone à la verticale ; alignez les encadrements de porte sur la grille jusqu’à ce que la ligne du Niveau devienne jaune.",
+    "Ouvrez les rideaux et allumez toutes les lampes.",
+    "Correction de l’objectif redresse les bords du grand-angle."
+   ]
+  ],
+  "museum-hall": [
+   "Salle de musée",
+   "Intérieurs grandioses en lumière faible et mixte.",
+   [
+    "Restez immobile et laissez le mode Nuit aller jusqu’au bout ; les musées autorisent rarement trépieds ou flash.",
+    "Centrez une salle symétrique et laissez le plafond remplir le haut du cadre."
+   ]
+  ],
+  "texture-macro": [
+   "Textures en macro",
+   "Écorce, tissu, rouille et pierre en gros plan.",
+   [
+    "Une lumière de côté fait ressortir la texture ; tournez autour du sujet jusqu’à voir apparaître des ombres.",
+    "Gardez l’iPhone parallèle à la surface pour que toute la zone reste nette."
+   ]
+  ],
+  "travel-dual-capture": [
+   "Voyage en Double capture",
+   "Vous et la vue dans un seul clip.",
+   [
+    "Réduction du bruit du vent est surtout utile sur les côtes et les crêtes."
+   ]
+  ],
+  "waterfall-time-lapse": [
+   "Cascade en accéléré",
+   "Nuages et eau accélérés sur quelques minutes.",
+   [
+    "Posez l’iPhone sur un rocher ou un trépied et filmez trois à cinq minutes.",
+    "Cadrez un premier plan fixe (rochers, arbre) pour que l’eau et les nuages en mouvement se détachent sur quelque chose d’immobile.",
+    "Ouvrez à moitié votre iPhone Duo et posez-le debout sur un rocher ou un muret, pour que l’accéléré reste stable sans trépied."
+   ]
+  ],
+  "cinematic-portrait": [
+   "Portrait cinéma",
+   "Vidéo façon film avec arrière-plan flou.",
+   [
+    "24 fps est la cadence du cinéma ; gardez des mouvements lents, en accord.",
+    "Laissez quelques mètres entre votre sujet et l’arrière-plan ; le flou du mode Cinématique paraît plus naturel avec une vraie distance derrière la personne.",
+    "Le Mixage audio Cinématique met les voix en avant et atténue l’arrière-plan."
+   ]
+  ],
+  "light-trails": [
+   "Traînées lumineuses",
+   "Phares de voitures dessinés sur une rue de nuit.",
+   [
+    "Gardez l’iPhone immobile pendant toute la Live Photo.",
+    "Pour les traînées, ouvrez la photo dans Photos, touchez LIVE et choisissez Pose longue.",
+    "Placez-vous sur un pont ou à un coin de rue où la circulation vient vers vous."
+   ]
+  ],
+  "studio-headshot": [
+   "Portrait studio",
+   "Portrait net et uniforme sous une seule lampe.",
+   [
+    "Placez la lampe à 45° du visage, un peu au-dessus des yeux.",
+    "Une ampoule lumière du jour, ou la lampe renvoyée sur un mur blanc, évite que la peau vire à l’orange.",
+    "Sur iPhone Duo ouvert, touchez Outer Display Options, puis Duo Preview : la personne voit le cadrage sur l’écran externe et peut ajuster sa pose avant que vous ne déclenchiez."
+   ]
+  ],
+  "panning-blur": [
+   "Effet filé",
+   "Un cycliste net sur un arrière-plan strié de traînées.",
+   [
+    "Placez-vous de profil par rapport au chemin et pivotez tout le haut du corps avec le cycliste, avant, pendant et après la rafale.",
+    "Un arrière-plan chargé et coloré, comme des vitrines ou une haie, donne les plus belles traînées : laissez donc le ciel lumineux hors du cadre.",
+    "Photographiez à l’ombre ou une fois le soleil passé derrière les bâtiments, car le soleil direct rend les photos trop claires, et arrêtez au crépuscule, quand elles deviennent granuleuses."
+   ]
+  ],
+  "no-blur-living-room": [
+   "Salon sans flou",
+   "Enfants et animaux en mouvement à la maison, sans flou.",
+   [
+    "Allumez toutes les lampes et ouvrez les rideaux, car avec une vitesse d’obturation rapide, une pièce sombre donne des photos granuleuses.",
+    "Saisissez-les quand ils viennent vers vous plutôt que lorsqu’ils traversent la pièce en courant ; il y a moins de mouvement à figer.",
+    "Si des bandes apparaissent sur la photo sous des lampes LED, réglez Vitesse d’obturation sur une valeur un peu plus lente jusqu’à ce qu’elles disparaissent."
+   ]
+  ],
+  "tungsten-blue-night": [
+   "Nuit bleue tungstène",
+   "Des bleus froids de pellicule cinéma et des lumières qui brillent doucement.",
+   [
+    "Sortez dans la demi-heure qui suit le coucher du soleil, quand le ciel est du bleu le plus profond, et trouvez une rue où se mêlent vitrines, enseignes et réverbères.",
+    "Les visages deviennent bleus sous cette lumière : gardez les personnes petites dans le cadre ou en silhouettes sombres."
+   ]
+  ],
+  "cinematic-chase": [
+   "Course-poursuite cinéma",
+   "Vidéo fluide à 60 fps d’enfants qui jouent, arrière-plan flou.",
+   [
+    "Accroupissez-vous à hauteur des enfants, laissez-les passer en courant devant vous ou venir vers vous, pas s’éloigner, et pivotez avec eux au lieu de courir à côté.",
+    "Filmez dehors, en plein jour ; le mode Cinématique a besoin de beaucoup de lumière, et à une cadence d’images plus élevée chaque image en reçoit moins, donc en intérieur la vidéo peut être granuleuse."
+   ]
+  ],
+  "summer-film-roll": [
+   "Pellicule d’été",
+   "Des photos de vacances aux tons chauds et au rendu argentique.",
+   [
+    "Reculez pour que vos amis occupent environ la moitié du cadre, avec la plage ou la rue autour d’eux.",
+    "La Texture est ajoutée après la prise de vue et n’apparaît pas à l’écran : ouvrez votre première photo et zoomez pour vérifier qu’elle vous plaît."
+   ]
+  ],
+  "moon-up-close": [
+   "La lune de près",
+   "Les mers et les plus grands cratères de la lune, pas une tache blanche.",
+   [
+    "Une demi-lune est déjà haute dans le ciel au crépuscule et montre le plus de cratères le long de sa limite d’ombre ; une pleine lune paraît plate.",
+    "Posez l’iPhone sur un muret, une clôture ou le toit d’une voiture, car à ce niveau de zoom, le moindre tremblement rend les cratères flous.",
+    "Si la lune reste un disque blanc après le verrouillage, faites glisser vers le bas l’icône du soleil à côté du cadre jaune jusqu’à voir ses mers grises."
+   ],
+   "superlune croissant lunaire"
+  ],
+  "garden-birds": [
+   "Oiseaux du jardin",
+   "Les oiseaux du jardin de près, sans les effrayer.",
+   [
+    "Asseyez-vous sans bouger à environ 3 m d’une mangeoire ou d’un abreuvoir le matin, quand les oiseaux mangent le plus ; ils s’habituent vite à vous.",
+    "Verrouillez la mise au point sur le perchoir vide avant qu’un oiseau s’y pose, pas sur un oiseau, pour que la rafale soit déjà nette quand il arrive.",
+    "Appuyez les coudes ou l’iPhone sur une table, une clôture ou votre genou pendant l’attente, car à ce niveau de zoom, un petit tremblement fait sortir le perchoir du cadre."
+   ],
+   "mangeoire mésange moineau merle passereaux"
+  ],
+  "school-play-from-your-seat": [
+   "Spectacle de l’école, vu de votre place",
+   "Une vidéo stable et nette de votre enfant sur scène.",
+   [
+    "Choisissez une place dans la moitié avant de la salle, avec une vue dégagée entre les têtes.",
+    "Gardez les coudes serrés, tenez l’iPhone à hauteur de poitrine et baissez la luminosité de l’écran, pour que la vidéo reste stable et que vous ne gêniez pas les personnes derrière vous.",
+    "Quand l’éclairage de la scène change pour un nouveau tableau, touchez à nouveau votre enfant de manière prolongée pour que la luminosité s’adapte à la nouvelle lumière."
+   ],
+   "kermesse gala chorale crèche maternelle"
+  ],
+  "tower-details": [
+   "Détails en hauteur",
+   "Horloges, statues et sculptures en haut des bâtiments.",
+   [
+    "Traversez la place et photographiez de plus loin, pour voir le visage d’une statue plutôt que le dessous de son menton.",
+    "Un soleil bas du matin ou de fin de journée, venant de côté, fait ressortir la pierre sculptée ; un soleil juste derrière vous l’aplatit.",
+    "Touchez le détail, pas le ciel, pour qu’un ciel lumineux derrière ne l’assombrisse pas."
+   ]
+  ],
+  "storm-clouds-raw": [
+   "Nuages d’orage en RAW",
+   "Des nuages d’orage sombres et détaillés, à retravailler ensuite.",
+   [
+    "Photographiez quand l’orage arrive ou se dissipe, quand le soleil éclaire le paysage sous les nuages sombres.",
+    "Ensuite, dans Photos, touchez Modifier et baissez Hautes lumières ; le fichier RAW récupère des détails dans les nuages qu’une photo normale perdrait.",
+    "Mettez-vous à l’abri au premier coup de tonnerre ; la foudre peut tomber bien avant la pluie."
+   ]
+  ],
+  "graduation-cap-toss": [
+   "Lancer de chapeaux de diplômés",
+   "Filmez avec le son, puis ralentissez la meilleure seconde ensuite.",
+   [
+    "Restez sur 1x, tenez l’iPhone à l’horizontale et reculez jusqu’à ce que le groupe et le ciel au-dessus tiennent dans le cadre, car 0.5x ne filme pas à 120 fps.",
+    "Si vous avez fermé l’app Appareil photo, vérifiez qu’elle affiche toujours 120 avant le compte à rebours, puis filmez jusqu’à ce que tous les chapeaux soient retombés.",
+    "Ensuite, dans Photos, touchez Modifier, puis le bouton de vitesse de lecture, choisissez une vitesse plus lente et faites glisser les barres sous la vidéo pour que seul le lancer soit ralenti."
+   ],
+   "remise cérémonie promo graduation mortier"
+  ],
+  "crashing-waves-slo-mo": [
+   "Vagues déferlantes au ralenti",
+   "Des embruns qui explosent sur les rochers, ralentis en 4K bien net.",
+   [
+    "Restez bien en retrait du bord et ne tournez jamais le dos à la mer.",
+    "Les vagues arrivent par séries : cadrez d’abord le rocher et lancez l’enregistrement quand une grosse vague se forme.",
+    "Avec un soleil bas derrière les vagues, les embruns scintillent comme des paillettes."
+   ]
+  ],
+  "fairy-light-portrait": [
+   "Portrait aux guirlandes",
+   "Un visage éclairé par une lampe, avec les lumières transformées en petits points flous.",
+   [
+    "Placez votre sujet à deux ou trois mètres devant les lumières ; plus elles sont loin derrière, plus les points sont grands.",
+    "Laissez une vitrine ou une lampe éclairer le visage de côté, pour qu’il reste lumineux et net.",
+    "Demandez à votre sujet de ne pas bouger à chaque photo, car en faible lumière le moindre mouvement rend le visage flou."
+   ]
+  ],
+  "home-life-in-black-white": [
+   "La vie à la maison en noir et blanc",
+   "Des moments de famille pris sur le vif, avec la pièce autour.",
+   [
+    "Reculez de quelques pas pour que la personne occupe environ un tiers du cadre et que la pièce raconte le reste.",
+    "Attendez un vrai moment, comme remuer une casserole ou tourner une page, au lieu de demander de poser.",
+    "La lumière latérale d’une fenêtre donne de la profondeur au noir et blanc : éteignez donc le plafonnier."
+   ]
+  ],
+  "friend-at-the-landmark": [
+   "Un ami devant le monument",
+   "Un ami devant un lieu célèbre, tous deux bien visibles.",
+   [
+    "Reculez de quatre ou cinq pas, pour que votre ami apparaisse en pied avec le monument derrière lui.",
+    "Décalez-vous sur le côté jusqu’à ce que le monument soit à côté de sa tête, au lieu de sembler en sortir.",
+    "Gardez le soleil d’un côté, pour que les deux soient éclairés, que personne ne plisse les yeux et que votre ombre reste hors de la photo."
+   ]
+  ],
+  "selfie-with-a-view": [
+   "Selfie avec vue",
+   "Un selfie large, en paysage, avec le décor derrière vous.",
+   [
+    "Placez-vous avec le soleil sur le visage ou sur le côté ; s’il est derrière vous, votre visage devient sombre.",
+    "Si vous êtes seul, touchez l’icône de rotation dans la vue avant pour un cadre en paysage, puis l’icône des flèches pour l’élargir.",
+    "Si vous êtes seul, tenez l’iPhone à l’horizontale pour un cadre en paysage et touchez l’icône des flèches dans la vue avant pour l’élargir.",
+    "Décalez-vous pour que votre tête ne cache pas le monument.",
+    "Près des garde-corps et des bords, tenez fermement l’iPhone et appuyez sur un bouton de volume pour déclencher au lieu de toucher l’écran."
+   ]
+  ],
+  "gift-opening-reactions": [
+   "Réactions aux cadeaux",
+   "La joie de l’enfant et votre sourire dans une seule vidéo.",
+   [
+    "Asseyez-vous face à l’enfant, à hauteur de ses yeux, un ou deux pas en arrière.",
+    "Tenez l’iPhone à hauteur de poitrine pour que votre visage reste dans la petite fenêtre.",
+    "Lancez l’enregistrement avant que l’enfant déchire le papier ; les plus grands sourires arrivent dans les premières secondes.",
+    "Installez-vous près d’une fenêtre ou allumez une lampe pour que les visages soient éclairés ; la vidéo est plus propre avec une bonne lumière."
+   ],
+   "déballage ouverture noël sapin surprise"
+  ],
+  "first-bike-ride": [
+   "Premier tour de vélo",
+   "Une vidéo stable d’un premier tour hésitant, filmée en courant.",
+   [
+    "Lancez l’enregistrement quelques secondes avant le départ, pour ne pas manquer les premiers coups de pédale hésitants.",
+    "Trottinez un pas devant et sur le côté, en tenant l’iPhone bas, à hauteur du guidon, tourné vers le visage de l’enfant.",
+    "Choisissez un chemin dégagé en plein jour, pas sous des arbres touffus ; si un message demande plus de lumière, allez dans un endroit plus lumineux."
+   ],
+   "bicyclette draisienne roulettes pédaler"
+  ],
+  "everyone-at-the-table": [
+   "Tous à table",
+   "Toute la famille autour de la table, vous compris.",
+   [
+    "Posez l’iPhone debout et de côté sur une étagère ou une pile de livres, à un bout de la table, à hauteur des yeux des personnes assises. Puis appuyez sur le déclencheur et asseyez-vous.",
+    "Demandez à tout le monde de se pencher vers le centre de la table, car les visages près des bords d’une photo grand-angle paraissent étirés.",
+    "Allumez les lumières au-dessus de la table et déplacez les grandes bouteilles ou les vases qui cachent des visages.",
+    "Avec un iPhone Duo, ouvrez-le à moitié et posez-le debout à un bout de la table, au lieu de le caler.",
+    "Sur iPhone Duo, posez-le ou tenez-le parfaitement immobile et touchez Smart Take (si le bouton n’apparaît pas, ouvrez Commandes de l’appareil photo et touchez-le là) : il prend des photos tout seul chaque fois que tout le monde pose ; touchez de nouveau le bouton pour arrêter."
+   ],
+   "réveillon réunion festin tablée"
+  ],
+  "snowflake-macro": [
+   "Flocons en macro",
+   "Des flocons en forme d’étoile posés sur un gant sombre.",
+   [
+    "Sortez par une journée de bon gel et laissez les flocons tomber sur un gant en laine sombre resté dehors quelques minutes, pour qu’ils ne fondent pas tout de suite.",
+    "Réglez le style et l’exposition avant d’attraper un flocon, puis approchez-vous et photographiez en quelques secondes, en détournant votre souffle.",
+    "Si près, la zone nette est fine comme une feuille de papier : touchez le flocon à l’écran et prenez plusieurs photos de chacun."
+   ],
+   "cristaux givre glace neige"
+  ],
+  "tiny-hands-and-toes": [
+   "Petites mains, petits pieds",
+   "Les doigts et les orteils d’un bébé, en gros plan à la lumière d’une fenêtre.",
+   [
+    "Photographiez pendant que le bébé dort, près d’une fenêtre, flash et plafonnier éteints.",
+    "Gardez la fenêtre sur le côté ; si près, l’iPhone bloque toute lumière venant de derrière vous.",
+    "À environ une largeur de main, remplissez le cadre avec un pied, ou avec une petite main qui tient le doigt d’un adulte pour montrer combien elle est petite."
+   ],
+   "nourrisson naissance menottes petons"
+  ],
+  "two-generations": [
+   "Deux générations",
+   "Grand-parent et petit-enfant, les deux visages nets.",
+   [
+    "Demandez-leur de se rapprocher jusqu’à ce que leurs joues ou leurs fronts se touchent, pour que les deux visages soient à la même distance de l’iPhone.",
+    "Tournez-les vers une fenêtre ou placez-les à l’ombre en plein air ; une lumière douce flatte tous les âges.",
+    "Demandez à l’enfant de chuchoter un secret à l’oreille de son grand-parent pour obtenir un vrai éclat de rire.",
+    "Sur iPhone Duo, posez-le ou tenez-le parfaitement immobile et touchez Smart Take (si le bouton n’apparaît pas, ouvrez Commandes de l’appareil photo et touchez-le là) : il prend des photos tout seul chaque fois que tout le monde pose ; touchez de nouveau le bouton pour arrêter."
+   ],
+   "mamie papi mémé pépé grandmère grandpère"
+  ],
+  "napping-pet": [
+   "La sieste de votre animal",
+   "Un chat ou un chien endormi, photographié en silence à un pas.",
+   [
+    "Activez le mode silencieux et vérifiez que le flash est désactivé, pour qu’aucun clic ni éclair ne le réveille (dans certains pays, le son du déclencheur est toujours émis).",
+    "Accroupissez-vous à la hauteur de son panier ou de son coussin au lieu de photographier vers le bas, debout.",
+    "Continuez à photographier quand il bouge ; si vous ratez un bâillement de peu, ouvrez la photo dans Photos, touchez Modifier, puis Live, et faites de cette image la photo clé."
+   ]
+  ],
+  "autumn-leaves": [
+   "Feuilles d’automne",
+   "Des rouges et des ors qui brillent au lieu de pâlir.",
+   [
+    "Photographiez les feuilles avec le soleil derrière elles : à contre-jour, elles s’illuminent comme des vitraux.",
+    "Un jour gris convient aussi : la lumière douce garde aux rouges et aux jaunes toute leur intensité.",
+    "Remplissez le cadre d’un seul arbre ou d’une seule branche, sans y laisser entrer de ciel blanc."
+   ],
+   "feuillage érable automnal couleurs"
+  ],
+  "festive-lights": [
+   "Lumières de fête",
+   "Guirlandes lumineuses, bougies et lanternes, qui brillent de leurs propres couleurs.",
+   [
+    "Laissez une lampe allumée, pour que les lumières brillent et que la pièce autour d’elles ne devienne pas noire.",
+    "Baissez l’exposition jusqu’à ce que les ampoules montrent leurs couleurs au lieu d’être blanches.",
+    "Calez l’iPhone contre un encadrement de porte ou un dossier de chaise pour qu’il reste immobile en faible lumière."
+   ],
+   "noël sapin décorations illuminations diwali hanoukka menorah réveillon"
+  ],
+  "aquarium": [
+   "Aquarium",
+   "Des poissons derrière la vitre, nets et sans reflets.",
+   [
+    "Placez l’objectif tout près de la vitre, légèrement en biais, pour que la pièce ne s’y reflète pas.",
+    "Laissez le flash désactivé : il se réfléchit sur la vitre et effraie les poissons.",
+    "Si un enfant regarde les poissons, reculez et laissez sa silhouette sombre se détacher sur l’aquarium lumineux."
+   ],
+   "méduses requins tortues coraux zoo bocal"
+  ]
+ }
+}

@@ -1,0 +1,1167 @@
+{
+ "name": "Bahasa Indonesia",
+ "plural": "other",
+ "ui": {
+  "lede": "Pengaturan kamera langkah demi langkah untuk {phone} Anda",
+  "search": "Cari resep",
+  "search.short": "Cari",
+  "search.ph": "Cari: senja, anjing, ulang tahun…",
+  "q.what": "Apa yang Anda potret?",
+  "c.special": "Khusus iPhone saya",
+  "q.when": "Kapan?",
+  "now": "Sekarang",
+  "clear": "Bersihkan",
+  "tab.recipes": "Resep",
+  "tab.saved": "Tersimpan",
+  "tab.settings": "Pengaturan",
+  "nav": "Bagian",
+  "skip": "Langsung ke resep",
+  "filters": "Filter",
+  "count": "{n} resep",
+  "fine": "Diperiksa berdasarkan halaman Kamera iOS 27 dari Apple dan berbagai ulasan, Oktober 2026. Nilai-nilai ini adalah titik awal.",
+  "version": "Versi {v}.",
+  "about.privacy": "Kebijakan Privasi",
+  "about.help": "Bantuan dan kontak",
+  "about.sources": "Dari mana pengaturan ini berasal",
+  "set.phone": "iPhone Saya",
+  "set.text": "Ukuran Teks",
+  "text.about": "Seret penggeser hingga teks ini mudah dibaca.",
+  "text.larger": "Ukuran Aksesibilitas Lebih Besar",
+  "text.bold": "Teks Tebal",
+  "set.look": "Tampilan",
+  "set.about": "Tentang",
+  "set.lang": "Bahasa",
+  "lang.auto": "Otomatis",
+  "look.system": "Sistem",
+  "look.light": "Terang",
+  "look.dark": "Gelap",
+  "phone.title": "iPhone apa yang Anda gunakan?",
+  "phone.hint": "Tidak yakin? Buka Pengaturan › Umum › Mengenai, lalu lihat Nama Model.",
+  "phone.why": "Setiap resep menyesuaikan diri dengan iPhone ini.",
+  "phone.other": "Tidak ada di daftar? Pilih iPhone 16e jika punya satu kamera belakang, iPhone 15 jika dua, dan iPhone 15 Pro jika tiga.",
+  "phone.assumed": "Langkah-langkah ini untuk {dev} sampai Anda memilih iPhone Anda.",
+  "phone.pick": "Pilih",
+  "phone.auto": "Otomatis · {phone}",
+  "phone.all": "Tampilkan semua model",
+  "phone.not": "Langkah-langkah ini untuk {dev}, bukan iPhone ini.",
+  "c.people": "Orang",
+  "c.kids": "Anak-anak",
+  "c.pets": "Hewan piaraan",
+  "c.landscape": "Pemandangan",
+  "c.street": "Jalanan",
+  "c.architecture": "Bangunan",
+  "c.food": "Makanan",
+  "c.product": "Produk",
+  "c.detail": "Jarak dekat",
+  "c.sky": "Langit & senja",
+  "c.action": "Olahraga & aksi",
+  "c.events": "Pesta & acara",
+  "c.interiors": "Interior",
+  "c.day": "Siang hari",
+  "c.golden": "Terbit & terbenam",
+  "c.blue": "Senja & fajar",
+  "c.night": "Malam",
+  "c.backlight": "Cahaya latar",
+  "c.hardsun": "Matahari terik",
+  "c.soft": "Lembut",
+  "c.lowlight": "Cahaya redup",
+  "c.artificial": "Buatan",
+  "c.neon": "Neon",
+  "c.photo": "Foto",
+  "c.video": "Video",
+  "c.city": "Kota",
+  "c.coast": "Pantai",
+  "c.mountain": "Gunung",
+  "c.forest": "Hutan",
+  "c.desert": "Gurun",
+  "c.snowfield": "Padang salju",
+  "c.indoor": "Dalam ruangan",
+  "c.clear": "Cerah",
+  "c.cloudy": "Berawan",
+  "c.rain": "Hujan",
+  "c.fog": "Kabut",
+  "c.snow": "Salju",
+  "c.modern": "Modern",
+  "c.retro": "Retro",
+  "kw.people": "orang manusia potret wajah muka keluarga teman sahabat pasangan pacar swafoto selfie grup rombongan nenek kakek ibu ayah bapak mama papa orang tua profil tim kerumunan cermin",
+  "kw.kids": "anak bayi balita batita cucu putra putri keponakan ulang tahun ultah keluarga lahir mainan bocil dedek",
+  "kw.pets": "hewan peliharaan piaraan binatang anjing kucing kitten puppy anabul burung kelinci kuda meong",
+  "kw.food": "makanan masakan kuliner sarapan restoran kafe warung hidangan piring kue dessert kopi minuman pizza anggur koktail buah sayur sayuran piknik",
+  "kw.landscape": "alam pemandangan taman kebun perjalanan liburan wisata traveling mendaki pendakian danau laut pantai gunung gugur sungai kemah berkemah",
+  "kw.sky": "matahari terbenam terbit senja sunset sunrise bintang bulan kembang api aurora awan pelangi gerhana bimasakti sakti galaksi astrofotografi",
+  "kw.events": "pesta acara pernikahan nikahan kondangan ulang tahun ultah konser festival perayaan syukuran wisuda natal halloween anniversary tari tarian menari teater lebaran idul fitri ramadan ramadhan bukber imlek waisak lamaran tunangan aqiqah sunatan agustusan paskah",
+  "kw.action": "olahraga pertandingan permainan sepak bola futsal basket badminton tenis lari balapan cepat bergerak renang berenang kolam",
+  "kw.detail": "dekat closeup makro bunga kembang serangga perhiasan cincin kalung kecil mungil kupu tanaman tulip mekar",
+  "kw.street": "kota perkotaan jalan jalanan trotoar pasar gang kampung berjalan belanja",
+  "kw.architecture": "gedung bangunan rumah masjid gereja jembatan menara tugu candi monumen",
+  "kw.interiors": "ruangan ruang kamar rumah apartemen kos dapur tamu tidur",
+  "kw.product": "jual jualan menjual barang produk benda dagangan toko online marketplace",
+  "kw.day": "pagi siang sore tengah hari cahaya matahari cerah terang",
+  "kw.golden": "matahari terbenam terbit senja sore pagi hangat sunset",
+  "kw.blue": "senja magrib maghrib petang subuh fajar remang sore",
+  "kw.night": "gelap kegelapan malam petang lampu lampion cahaya gemerlap lentera",
+  "kw.retro": "vintage jadul klasik lawas kuno film analog nostalgia estetik",
+  "kw.video": "film klip rekam merekam rekaman vlog sinema syuting",
+  "kw.snow": "dingin beku ski",
+  "kw.coast": "samudra pesisir pantai laut ombak selancar pelabuhan tepi dermaga pasir",
+  "kw.indoor": "rumah dirumah kamar ruang tamu tidur dapur apartemen kos kontrakan indoor",
+  "kw.tele": "telefoto tele",
+  "kw.wide": "ultra lebar",
+  "kw.skip": "foto fotonya gambar memotret cara bagaimana terbaik bagus cantik ide tips pengaturan kamera iphone yang dan untuk dengan saya mode",
+  "kw.m.Portrait": "potret latar belakang buram blur bokeh aperture bukaan",
+  "kw.m.Video": "video film klip rekam rekaman vlog",
+  "kw.m.Cinematic": "sinematik sinema film fokus buram estetik",
+  "kw.m.Slo-mo": "slo-mo slowmo slow motion gerak lambat",
+  "kw.m.Time-lapse": "time-lapse timelapse selang waktu dipercepat cepat",
+  "kw.m.Pano": "pano panorama panoramik lebar luas pemandangan",
+  "kw.m.Selfie": "swafoto selfie selfi kamera depan",
+  "empty.saved": "Belum ada yang disimpan. Buka resep, lalu ketuk Simpan, atau ketuk Resep baru untuk membuat resep sendiri.",
+  "search.near": "Tidak ada yang cocok persis. Ini yang mendekati:",
+  "search.close": "Ini yang mendekati:",
+  "empty.all": "Tidak ada resep yang cocok. Periksa ejaannya, atau coba kata yang lebih sederhana, misalnya keluarga, taman, atau ulang tahun.",
+  "empty.choice": "Tidak ada resep yang cocok dengan pilihan ini. Ketuk Bersihkan untuk melihat semuanya.",
+  "empty.special": "Tidak ada resep yang dibuat khusus untuk iPhone Anda yang cocok dengan pilihan ini.",
+  "empty.choiceOne": "Tidak ada resep yang cocok dengan {what} bersama apa yang sudah Anda pilih.",
+  "now.day": "Sekarang siang hari. Cahaya matahari terbenam mulai {t}.",
+  "now.night": "Sekarang malam. Fajar mulai {t}.",
+  "now.sunrise": "Cahaya matahari terbit sampai {t}.",
+  "now.sunset": "Cahaya matahari terbenam sampai {t}.",
+  "now.dawn": "Fajar sampai {t}.",
+  "now.dusk": "Senja sampai {t}.",
+  "now.about": "sekitar {t}",
+  "m.Photo": "Foto",
+  "m.Portrait": "Potret",
+  "m.Video": "Video",
+  "m.Cinematic": "Sinematik",
+  "m.Slo-mo": "Slo-mo",
+  "m.Time-lapse": "Time-lapse",
+  "m.Pano": "Pano",
+  "m.Selfie": "Swafoto",
+  "mine.tag": "Milik saya",
+  "v.off": "Mati",
+  "v.on": "Nyala",
+  "v.auto": "Auto",
+  "v.max": "Maks",
+  "saved.aria": "Tersimpan",
+  "mix.standard": "Standar",
+  "mix.inframe": "Dalam Bingkai",
+  "mix.studio": "Studio",
+  "mix.cinematic": "Sinematik",
+  "wb.auto": "AWB (otomatis)",
+  "wb.tungsten": "Tungsten",
+  "wb.fluorescent": "Fluoresen",
+  "wb.daylight": "Siang Hari",
+  "wb.cloudy": "Berawan",
+  "wb.shade": "Bayangan",
+  "tex.none": "Standar",
+  "tex.soft": "Kulit Halus",
+  "tex.glow": "Pendar",
+  "tex.film": "Film",
+  "s.Standard": "Standar",
+  "s.Amber": "Amber",
+  "s.Gold": "Emas",
+  "s.Rose Gold": "Emas Mawar",
+  "s.Neutral": "Netral",
+  "s.Cool Rose": "Mawar Sejuk",
+  "s.Bright": "Terang",
+  "s.Vibrant": "Cerah",
+  "s.Natural": "Alami",
+  "s.Luminous": "Bercahaya",
+  "s.Dramatic": "Dramatis",
+  "s.Quiet": "Tenang",
+  "s.Cozy": "Nyaman",
+  "s.Ethereal": "Eteris",
+  "s.Muted B&W": "H&P Redup",
+  "s.Stark B&W": "H&P Tegas",
+  "s.Rich Contrast": "Kontras Kaya",
+  "s.Warm": "Hangat",
+  "s.Cool": "Sejuk",
+  "pl.Natural": "Cahaya Alami",
+  "pl.Studio": "Cahaya Studio",
+  "pl.Contour": "Cahaya Kontur",
+  "pl.Stage": "Cahaya Panggung",
+  "pl.Stage Mono": "Cahaya Panggung Mono",
+  "pl.High-Key Mono": "Cahaya High-Key Mono",
+  "n.noCenterStage": "{dev} tidak memiliki kamera depan dengan Center Stage. Pegang ponsel lebih jauh, atau letakkan di permukaan dan gunakan kamera belakang dengan pewaktu 10 s.",
+  "n.noLens": "{dev} tidak memiliki lensa {want}. Gunakan {lens}, lalu {how}.",
+  "n.closer": "mendekat sedikit atau pangkas nanti",
+  "n.back": "mundur agar lebih banyak yang masuk ke foto, jika bisa",
+  "n.noRaw": "ProRAW hanya ada di model Pro, jadi resep ini menggunakan HEIF Max (48 MP).",
+  "n.noMacro": "Makro memerlukan kamera Ultra Wide, yang tidak dimiliki {dev}. Potret di 2x dari jarak sedikit lebih jauh, lalu pangkas.",
+  "n.noMacroAF": "Kamera Ultra Wide di {dev} tidak bisa memfokus dari dekat, jadi tidak ada makro. Potret di 2x dari jarak sedikit lebih jauh, lalu pangkas.",
+  "n.lens12": "Di {dev}, {lens} menyimpan foto 12 MP, jadi 48 MP tidak tersedia di sana.",
+  "n.noAction": "{dev} tidak memiliki mode Aksi. Rekam 4K 60 fps dan pegang ponsel dengan kedua tangan.",
+  "n.no120": "{dev} merekam 4K hingga 60 fps, jadi resep ini menggunakan 4K 60 fps.",
+  "n.crop12": "2x dan 8x adalah hasil pangkasan yang disimpan pada 12 MP, jadi 48 MP tidak tersedia di sana.",
+  "n.noRaw12": "ProRAW hanya ada di model Pro, jadi resep ini menyimpan foto biasa 24 MP.",
+  "n.noRawAt12": "ProRAW hanya ada di model Pro, jadi resep ini menyimpan foto biasa 12 MP.",
+  "n.crop35": "Untuk tampilan {mm} mm, pangkas sedikit fotonya di app Foto.",
+  "n.cineIf": "Jika app Kamera Anda tidak memiliki mode Sinematik, rekam Video pada 4K · 30 fps sebagai gantinya.",
+  "n.slo120": "Jika {dev} hanya menawarkan 120 fps untuk Slo-mo, gunakan itu.",
+  "n.noPro1": "{what}: hanya di iPhone 18 Pro. {dev} mengatur ini secara otomatis.",
+  "n.noTex": "Tekstur hanya ada di iPhone 18 Pro dan iPhone Duo, jadi foto di {dev} diambil tanpa Tekstur.",
+  "n.oldStyle": "{dev} memiliki Gaya Fotografi generasi sebelumnya, yang tidak bisa membuat tampilan persis seperti ini. Langkah-langkahnya dibuat semirip mungkin.",
+  "n.bw": "Untuk hitam putih, potret dalam warna, lalu di Foto ketuk Edit › Filter dan pilih Mono atau Noir.",
+  "n.12mp": "48 MP tidak tersedia dengan {why}, jadi kamera menyimpan foto ini pada resolusi lebih rendah.",
+  "n.nightMode": "mode Malam",
+  "n.flash": "lampu kilat",
+  "n.macro": "makro",
+  "n.and": " dan ",
+  "n.live24": "Live Photo disimpan hingga 24 MP. Matikan Live untuk 48 MP penuh.",
+  "n.nightPortrait": "Mode Potret di {dev} tidak memiliki mode Malam. Saat cahaya redup, gunakan Foto dengan mode Malam atau tambahkan lampu.",
+  "n.ppl": "Di {dev}, mode Potret hanya berfungsi untuk orang, jadi resep ini memakai Foto pada 2x. Beri jarak di belakang objek yang Anda foto agar latar belakang tampak lebih lembut.",
+  "n.noCine": "{dev} tidak memiliki mode Sinematik, jadi resep ini merekam video biasa pada {v}. Untuk latar belakang buram, gunakan mode Potret untuk foto.",
+  "n.cineMax": "Mode Sinematik di {dev} merekam hingga {v}, jadi resep ini menggunakan {v}.",
+  "n.noSlo4k": "{dev} tidak memiliki Slo-mo 4K, jadi resep ini merekam 1080p pada 240 fps.",
+  "n.noDual": "{dev} tidak memiliki Tangkapan Ganda, jadi resep ini hanya merekam kamera belakang.",
+  "n.noFold": "{dev} tidak memiliki layar luar, jadi tidak bisa menunjukkan bingkai kepada Anda saat kamera belakang menghadap Anda. Ikuti langkah-langkahnya, sandarkan ponsel pada sesuatu, di langkah Pewaktu pilih 10 s dan bukan 3 s, lalu masuk ke bingkai, atau cukup gunakan kamera depan.",
+  "setup": "Sebelum mulai: lakukan ini sekali di app Pengaturan",
+  "su.raw48": "Pengaturan › Kamera › Format: nyalakan ProRAW & Kontrol Resolusi dan atur Default Pro ke ProRAW Max.",
+  "su.raw12": "Pengaturan › Kamera › Format: nyalakan ProRAW & Kontrol Resolusi dan atur Default Pro ke ProRAW 12 MP.",
+  "su.heifPro": "Pengaturan › Kamera › Format: nyalakan ProRAW & Kontrol Resolusi dan atur Default Pro ke HEIF Max.",
+  "su.heif": "Pengaturan › Kamera › Format: nyalakan Kontrol Resolusi.",
+  "st.lenses": "Pengaturan › Kamera › Kamera Fusion › Lensa Tambahan: nyalakan 28 mm dan 35 mm (dengan Mode Foto 24 MP).",
+  "st.lensesMain": "Pengaturan › Kamera › Kamera Utama › Lensa Tambahan: nyalakan 28 mm dan 35 mm (dengan Mode Foto 24 MP).",
+  "st.grid": "Pengaturan › Kamera: nyalakan Kisi dan Level.",
+  "st.stab": "Pengaturan › Kamera › Rekam Video: nyalakan Stabilisasi yang Ditingkatkan (gambar sedikit dipangkas).",
+  "st.openSelfie": "Buka Kamera di Foto dan beralih ke kamera depan.",
+  "st.openSelfieDuo": "Tutup iPhone Duo Anda, lalu di layar luar buka Kamera, pilih Foto, dan beralih ke kamera depan.",
+  "st.flip": "Buka iPhone Duo Anda lalu balikkan agar kamera belakang menghadap Anda, kemudian ketuk Outer Display Options dan pindahkan tampilan kamera ke layar luar.",
+  "st.open": "Buka Kamera dan pilih {mode}.",
+  "st.centerStage": "Di tampilan kamera depan, ketuk tombol Center Stage dan nyalakan Zoom Otomatis dan Putar Otomatis.",
+  "st.tap2": "Ketuk {lens}.",
+  "st.tapCycle2": "Ketuk 1x hingga muncul {lens}.",
+  "st.macro": "Dekatkan hingga beberapa sentimeter. Jika ikon bunga muncul, biarkan menyala.",
+  "st.rawOn": "Di bagian atas layar, ketuk HEIC (atau JPEG), lalu ketuk RAW. Jika tidak menemukannya, lakukan dulu pengaturan di “Sebelum mulai”.",
+  "st.heifOn": "Di bagian atas layar, ketuk HEIC (atau JPEG), lalu pilih 48 MP (HEIF Max). Jika tidak menemukannya, lakukan dulu pengaturan di “Sebelum mulai”.",
+  "st.depth": "Ketuk Kedalaman (atau Apertur), lalu seret penggeser di bawah bingkai ke {f}.",
+  "st.light": "Seret roda Pencahayaan Potret di atas tombol rana ke {light}.",
+  "st.tl": "Letakkan ponsel di tempat yang stabil. Saat cahaya redup, Time-lapse menggunakan mode Malam dengan sendirinya.",
+  "st.action": "Ketuk Aksi untuk menyalakan mode Aksi. Mode ini merekam hingga 2.8K pada 60 fps.",
+  "st.video": "Di bagian atas layar, ketuk angkanya hingga menunjukkan {v}.",
+  "st.ctlOpen": "Ketuk enam titik di kanan bawah (kanan atas di iOS 26) untuk membuka Kontrol Kamera.",
+  "st.ctlOpenDuo": "Ketuk enam titik untuk membuka Kontrol Kamera.",
+  "st.styleIn": "Ketuk Gaya dan pilih {style}.",
+  "st.pad": "Ketuk Sesuaikan jika ada, lalu seret jari di kotak persegi hingga menunjukkan Nada {t} dan Warna {c}.",
+  "st.padTone": "Ketuk Sesuaikan jika ada, lalu seret jari di kotak persegi hingga menunjukkan Nada {t}.",
+  "st.padColor": "Ketuk Sesuaikan jika ada, lalu seret jari di kotak persegi hingga menunjukkan Warna {c}.",
+  "st.palette": "Seret penggeser Palet di bawah kotak ke {p}.",
+  "st.apIn": "Ketuk Apertur lensa dan pilih {f}.",
+  "st.shIn": "Ketuk Kecepatan rana dan atur ke {v}.",
+  "st.wbIn": "Ketuk Keseimbangan putih dan pilih {v}.",
+  "st.evSet": "Ketuk Eksposur dan seret penggeser ke {v}.",
+  "st.timerSet": "Ketuk Pewaktu dan pilih {v}.",
+  "st.flashOn": "Ketuk Lampu Kilat dan pilih Nyala.",
+  "st.flashOff": "Ketuk Lampu Kilat dan pilih Mati.",
+  "st.liveOn": "Ketuk Live dan pilih Nyala.",
+  "st.liveOff": "Ketuk Live dan pilih Mati.",
+  "st.ratio": "Ketuk Rasio Aspek dan pilih {v}.",
+  "st.nightMax": "Saat bulan kuning (mode Malam) muncul di atas, ketuk dan seret penggesernya ke Maks. Jaga ponsel tetap diam.",
+  "st.nightOff": "Jika bulan kuning (mode Malam) muncul di atas, ketuk dan seret penggesernya ke Mati.",
+  "st.tex": "Di Gaya, ketuk Sesuaikan dan atur Tekstur ke {v}.",
+  "st.dual": "Ketuk Tangkapan Ganda untuk menyalakannya; wajah Anda sendiri muncul di jendela kecil di atas gambar.",
+  "st.lock": "Sentuh dan tahan orang atau benda yang Anda foto hingga KUNCI AE/AF muncul, agar fokus dan kecerahan tidak berubah.",
+  "st.burst": "Seret tombol rana ke kiri dan tahan untuk memotret burst.",
+  "st.cineFocus": "Saat merekam, ketuk wajah untuk memindahkan fokus ke sana, lalu ketuk lagi untuk mengunci fokus agar mengikutinya. Anda dapat mengubah fokus nanti di Foto › Edit.",
+  "st.pano": "Tekan tombol rana dan putar badan perlahan, jaga panah tetap di garis. Ketuk tombol rana lagi untuk selesai.",
+  "st.sloTrim": "Di Foto, ketuk Edit dan seret bilah vertikal di bawah video untuk memilih di mana bagian lambat dimulai dan berakhir.",
+  "st.mix": "Setelah merekam, buka video di Foto, ketuk Edit › Campuran Audio dan pilih {v} (memerlukan format rekaman Audio Spasial, default di Pengaturan › Kamera › Rekam Suara).",
+  "st.after": "Setelah itu, kembalikan Gaya ke Standar agar foto berikutnya terlihat normal.",
+  "st.afterPro": "Setelah itu, kembalikan Gaya dan Tekstur ke Standar, serta Keseimbangan putih ke Otomatis agar foto berikutnya terlihat normal.",
+  "st.afterTex": "Setelah itu, kembalikan Gaya dan Tekstur ke Standar agar foto berikutnya terlihat normal.",
+  "st.afterWb": "Setelah itu, kembalikan Gaya ke Standar dan Keseimbangan Putih ke Otomatis agar foto berikutnya terlihat normal.",
+  "why": "Mengapa?",
+  "why.wide": "Lensa yang lebih lebar memuat lebih banyak: pemandangan luas, ruangan, dan rombongan.",
+  "why.selfieDuo": "Saat tertutup, kamera depannya adalah kamera Center Stage 12 MP di layar luar. Saat terbuka, kamera depannya adalah kamera kecil di bawah layar dalam, yang dibuat untuk panggilan FaceTime.",
+  "why.tele": "Zoom membuat subjek tampak lebih dekat, dan latar belakang tampak lebih besar dan lembut.",
+  "why.ev": "Eksposur membuat seluruh foto lebih terang (+) atau lebih gelap (−). Sedikit lebih gelap menjaga langit dan lampu yang terang agar tidak menjadi putih.",
+  "why.evUp": "Eksposur membuat seluruh foto lebih terang (+) atau lebih gelap (−). Sedikit lebih terang menjaga salju, kabut, dan pemandangan pucat tetap putih, bukan abu-abu.",
+  "why.timer": "Pewaktu menunggu beberapa detik setelah Anda mengetuk, jadi ponsel sudah tidak goyang saat foto diambil.",
+  "why.flashOn": "Lampu kilat menerangi wajah di depan Anda dan memberi kesan foto spontan yang cerah dan tajam.",
+  "why.flashOff": "Jika tidak, lampu kilat bisa menyala sendiri dan membuat cahaya serta suasana jadi datar.",
+  "why.live": "Live Photo merekam momen sebelum dan sesudah foto diambil. Di Foto, Anda bisa mengubahnya menjadi eksposur panjang yang halus.",
+  "why.liveOff": "Live Photo disimpan hingga 24 MP; dengan Live mati, Anda mendapat 48 MP penuh.",
+  "why.night": "Mode Malam mengumpulkan cahaya lebih lama. Maks memakai waktu terlama, jadi letakkan ponsel di tempat yang stabil.",
+  "why.style": "Gaya Fotografi mengatur warna dan suasana foto Anda saat Anda memotret.",
+  "why.raw": "RAW menyimpan detail dan warna paling banyak untuk diedit nanti. Ukuran filenya jauh lebih besar.",
+  "why.max": "HEIF Max menyimpan 48 megapiksel: detail ekstra untuk cetakan besar dan untuk dipangkas nanti.",
+  "why.macro": "Makro membuat kamera bisa fokus dari jarak hanya beberapa sentimeter.",
+  "why.depth": "Angka yang lebih kecil membuat latar belakang lebih buram; angka yang lebih besar membuat lebih banyak bagian latar tetap tajam.",
+  "why.act": "Mode Aksi membuat video yang sangat goyang tetap mulus, seolah ponsel dipasang di alat penstabil.",
+  "why.lock": "Kunci ini menjaga fokus dan kecerahan agar tidak berubah selagi Anda menunggu momen yang tepat.",
+  "why.burst": "Burst mengambil banyak foto per detik, jadi Anda bisa menyimpan yang paling tajam.",
+  "sheet.on": "Di {dev}",
+  "sheet.how": "Cara mengaturnya",
+  "sheet.done": "· {n} dari {total} selesai",
+  "sheet.start": "Lakukan setiap langkah di app Kamera, lalu centang di sini.",
+  "sheet.ready": "Semua siap: silakan mulai.",
+  "sheet.tips": "Tips",
+  "close": "Tutup",
+  "save": "Simpan",
+  "saved": "Tersimpan",
+  "edit": "Edit",
+  "delete": "Hapus",
+  "copy": "Buat versi saya",
+  "share": "Bagikan",
+  "new": "Resep baru",
+  "ed.newName": "Resep saya",
+  "share.copied": "Tautan disalin",
+  "deleted": "“{name}” dihapus",
+  "undo": "Urungkan",
+  "added": "“{name}” ditambahkan ke Tersimpan.",
+  "ed.copy": "Versi saya",
+  "ed.myName": "{name} (versi saya)",
+  "ed.edit": "Edit resep",
+  "ed.name": "Nama",
+  "ed.note": "Catatan",
+  "ed.tips": "Tips, satu per baris",
+  "ed.needName": "Beri nama resep ini.",
+  "ed.tipsLong": "Maksimal 20 tips, masing-masing hingga 300 karakter.",
+  "ed.discard": "Buang perubahan?",
+  "ed.discardBtn": "Buang",
+  "ed.more": "Pengaturan lainnya",
+  "ed.about": "Kontrol app Kamera itu sendiri, seperti di {phone} Anda. Yang tidak ada di mode ini atau di ponsel Anda disembunyikan. Simpan mengubah pilihan Anda menjadi langkah-langkah.",
+  "f.mode": "Mode",
+  "f.zoom": "Lensa",
+  "f.st": "Gaya Fotografi",
+  "f.tone": "Nada",
+  "f.color": "Warna",
+  "f.palette": "Palet",
+  "f.ev": "Eksposur",
+  "f.timer": "Pewaktu",
+  "f.flash": "Lampu Kilat",
+  "f.night": "Mode Malam",
+  "f.fmt": "Format",
+  "f.ratio": "Rasio aspek",
+  "f.depth": "Kedalaman potret",
+  "f.light": "Pencahayaan Potret",
+  "f.video": "Format video",
+  "f.ap": "Apertur",
+  "f.live": "Live Photo",
+  "f.grid": "Kisi & Level",
+  "f.macro": "Makro",
+  "f.act": "Mode Aksi",
+  "f.cine": "Format Sinematik",
+  "f.slo": "Format Slo-mo",
+  "f.stab": "Stabilisasi yang Ditingkatkan",
+  "f.dual": "Tangkapan Ganda",
+  "f.mix": "Campuran Audio",
+  "f.lock": "Kunci AE/AF",
+  "f.burst": "Burst",
+  "f.sh": "Kecepatan rana",
+  "f.wb": "Keseimbangan putih",
+  "f.tex": "Tekstur",
+  "o.heif24": "HEIF 24 MP",
+  "o.heif48": "HEIF Max 48 MP",
+  "o.raw12": "ProRAW 12 MP",
+  "o.raw48": "ProRAW Max 48 MP",
+  "o.s": "{n}s",
+  "update": "Versi baru siap",
+  "reload": "Muat ulang"
+ },
+ "recipes": {
+  "plain-daylight": [
+   "Cahaya Siang Biasa",
+   "Warna sesuai aslinya dengan highlight tetap terkendali.",
+   [
+    "Ketuk subjek Anda, lalu seret ikon matahari ke bawah jika langit menjadi putih."
+   ]
+  ],
+  "midday-shadows": [
+   "Bayangan Tengah Hari",
+   "Bayangan pekat dan bentuk grafis di tengah hari.",
+   [
+    "Ketuk sisi pemandangan yang terkena matahari agar terlihat pas dan bayangan menjadi hitam.",
+    "Tunggu seseorang berjalan masuk ke area yang terkena cahaya."
+   ]
+  ],
+  "cloudy-day": [
+   "Hari Berawan",
+   "Cahaya merata, kontras lembut, warna kulit yang bersih.",
+   [
+    "Awan bekerja seperti softbox raksasa, ideal untuk orang dan tanaman hijau.",
+    "Jangan masukkan langit putih polos ke dalam bingkai."
+   ]
+  ],
+  "rain-reflections": [
+   "Pantulan Hujan",
+   "Genangan dan jalan basah yang menggandakan warna.",
+   [
+    "Pegang iPhone tepat di atas genangan dan miringkan untuk menangkap pantulannya.",
+    "Seka tetesan hujan dari lensa sebelum setiap jepretan.",
+    "Payung memberi satu warna kuat yang menjadi jangkar bingkai."
+   ]
+  ],
+  "in-the-fog": [
+   "Dalam Kabut",
+   "Lapisan yang lembut dan satu subjek gelap.",
+   [
+    "Kabut bisa tampak abu-abu di foto; naikkan eksposur hingga tampak putih.",
+    "Satu pohon, orang, atau tiang lampu sudah cukup sebagai subjek."
+   ]
+  ],
+  "bright-snow": [
+   "Salju yang Cerah",
+   "Salju putih yang tetap putih, lengkap dengan teksturnya.",
+   [
+    "Salju tampak abu-abu secara default; naikkan eksposur hingga putih tetapi masih bertekstur.",
+    "Dingin cepat menguras baterai, jadi simpan iPhone di saku bagian dalam."
+   ]
+  ],
+  "ski-action": [
+   "Aksi Ski",
+   "Video genggam yang mulus sambil bergerak.",
+   [
+    "Mode Aksi memerlukan cahaya yang baik; hasil terbaiknya didapat saat hari cerah.",
+    "Pegang iPhone dengan kedua tangan, dekat ke dada."
+   ]
+  ],
+  "coastline-blue": [
+   "Pesisir Biru",
+   "Laut dan langit yang luas dengan cakrawala yang lurus.",
+   [
+    "Nyalakan Level dan letakkan cakrawala di garis kisi, bukan di tengah.",
+    "Tempatkan batu atau pasir di latar depan agar lensa lebar memberi kedalaman."
+   ]
+  ],
+  "golden-glow": [
+   "Pendar Keemasan",
+   "Garis tepi hangat yang berpendar, dengan matahari di belakang subjek.",
+   [
+    "Potret ke arah matahari, lalu ketuk wajah agar tidak menjadi siluet.",
+    "Periksa garis-garis lens flare dan seka lensa."
+   ]
+  ],
+  "70s-sunset": [
+   "Senja Era 70-an",
+   "Langit oranye pekat, seperti film slide yang memudar.",
+   [
+    "Jaga eksposur tetap rendah agar matahari tampak seperti piringan bulat dan langit berwarna oranye pekat.",
+    "Jadikan orang, pohon palem, atau perahu sebagai siluet berlatar langit."
+   ]
+  ],
+  "golden-portrait": [
+   "Potret Keemasan",
+   "Latar belakang buram yang lembut dalam cahaya sore yang hangat.",
+   [
+    "Tempatkan matahari di belakang subjek untuk garis tepi yang bercahaya.",
+    "Anda dapat mengubah keburaman dan titik fokus nanti di Foto.",
+    "Dengan iPhone Duo terbuka, ketuk Outer Display Options, lalu Duo Preview: orang yang difoto melihat bingkai di layar luar dan bisa membetulkan posenya sebelum Anda memotret."
+   ]
+  ],
+  "window-portrait": [
+   "Potret di Jendela",
+   "Cahaya samping klasik dari satu jendela.",
+   [
+    "Putar wajah sekitar 45° ke arah jendela.",
+    "Matikan lampu langit-langit agar warna tidak bercampur.",
+    "Dengan iPhone Duo terbuka, ketuk Outer Display Options, lalu Duo Preview: orang yang difoto melihat bingkai di layar luar dan bisa membetulkan posenya sebelum Anda memotret."
+   ]
+  ],
+  "instant-square": [
+   "Kotak Instan",
+   "Bingkai persegi, bayangan lembut, warna pastel.",
+   [
+    "Letakkan subjek di tengah; bingkai persegi cocok dengan simetri.",
+    "Nada +30 menjaga bagian gelap tetap lembut dan terang, seperti foto instan."
+   ]
+  ],
+  "faded-film-35": [
+   "Film Pudar 35",
+   "Warna redup dan pandangan jalanan klasik 35 mm.",
+   [
+    "35 mm adalah panjang fokus klasik fotografi jalanan dengan film.",
+    "Potret dari ketinggian pinggang untuk menangkap momen spontan."
+   ]
+  ],
+  "disposable-flash": [
+   "Kilat Kamera Sekali Pakai",
+   "Lampu kilat langsung, rona hangat, foto pesta ala 90-an.",
+   [
+    "Tetap dalam jarak 2–3 m; cahaya lampu kilat cepat melemah.",
+    "Bayangan keras adalah bagian dari tampilannya, jadi posisikan orang di dekat dinding."
+   ]
+  ],
+  "noir-rain": [
+   "Hujan Noir",
+   "Hitam putih kontras tinggi di bawah lampu jalan.",
+   [
+    "Cari lampu jalan di belakang hujan agar tetesannya berkilau.",
+    "Siluet dan payung terlihat jelas dalam monokrom."
+   ]
+  ],
+  "blue-hour-skyline": [
+   "Kota di Jam Biru",
+   "Lampu kota yang seimbang dengan langit biru pekat.",
+   [
+    "Potret 10–25 menit setelah matahari terbenam, saat terang langit setara dengan lampu.",
+    "Letakkan iPhone di pagar atau tripod; pewaktu 3 s menghilangkan guncangan."
+   ]
+  ],
+  "night-street": [
+   "Jalanan Malam",
+   "Foto malam genggam dengan warna hitam yang pekat dan bersih.",
+   [
+    "Tahan siku ke badan dan jangan bergerak sampai mode Malam selesai.",
+    "Kurangi eksposur agar papan neon tidak terlalu terang."
+   ]
+  ],
+  "neon-signs": [
+   "Papan Neon",
+   "Papan neon, diperbesar.",
+   [
+    "Tumpuk beberapa papan neon dalam satu bingkai dengan mundur lalu memperbesar."
+   ]
+  ],
+  "starry-sky": [
+   "Langit Berbintang",
+   "Eksposur panjang mode Malam untuk bintang.",
+   [
+    "Gunakan tripod; waktu mode Malam terpanjang (hingga 30 s) hanya muncul saat iPhone benar-benar diam.",
+    "Pergilah jauh dari lampu kota dan hindari malam dengan bulan yang terang.",
+    "Tambahkan latar depan seperti pohon atau batu sebagai pembanding skala.",
+    "Tidak ada tripod? Lipat sebagian iPhone Duo Anda dan berdirikan di atas tembok atau batu; iPhone akan tetap diam dengan sendirinya."
+   ],
+   "bimasakti rasi meteor astronomi"
+  ],
+  "moonlit-snow": [
+   "Salju di Bawah Bulan",
+   "Suasana malam biru yang tenang di atas salju segar.",
+   [
+    "Salju memantulkan cahaya bulan, jadi mode Malam memerlukan waktu lebih singkat dari biasanya.",
+    "Salju yang jatuh di dekat lensa tampak buram; lindungi lensa dengan tangan Anda.",
+    "Letakkan iPhone di atas sesuatu yang kokoh; waktu mode Malam terpanjang hanya muncul saat iPhone diam.",
+    "Saat dilipat sebagian, iPhone Duo Anda dapat berdiri sendiri di atas tembok atau atap mobil."
+   ]
+  ],
+  "cozy-cabin": [
+   "Kabin yang Hangat",
+   "Lampu hangat, lilin, dan lampu hias di dalam ruangan.",
+   [
+    "Matikan lampu kilat untuk mempertahankan cahaya yang hangat.",
+    "Masukkan lampu atau lilin ke dalam bingkai sebagai sumber cahaya."
+   ]
+  ],
+  "cafe-table": [
+   "Meja Kafe",
+   "Makanan dan minuman yang cerah dan menggugah selera.",
+   [
+    "Duduklah di dekat jendela dan potret dengan cahaya yang datang dari samping.",
+    "2x dari atas menghindari tepi melengkung dari lensa lebar.",
+    "Mendekatlah untuk latte art; Makro aktif dengan sendirinya di iPhone yang mendukung."
+   ]
+  ],
+  "concert-lights": [
+   "Lampu Konser",
+   "Penampil yang tajam di bawah lampu panggung berwarna.",
+   [
+    "Lampu panggung yang terang bisa membuat wajah menjadi putih; kurangi eksposur hingga wajah terlihat jelas.",
+    "Sentuh dan tahan penampil untuk mengunci fokus dan eksposur.",
+    "Seret tombol rana ke kiri dan tahan untuk memotret burst."
+   ]
+  ],
+  "forest-macro": [
+   "Makro Hutan",
+   "Lumut, embun, dan detail daun dari dekat.",
+   [
+    "Potret tepat setelah hujan untuk menangkap tetesan di daun."
+   ]
+  ],
+  "garden-flowers": [
+   "Bunga di Taman",
+   "Warna kelopak yang pekat dengan latar belakang lembut.",
+   [
+    "Potret pada pagi hari atau saat berawan: cahaya lembut membuat warna kelopak tetap pekat.",
+    "Turunkan kamera setinggi bunga dan biarkan latar belakang jauh di belakangnya.",
+    "Ketuk bunga untuk fokus.",
+    "Untuk satu kuntum bunga dari jarak sangat dekat, gunakan resep Makro Hutan sebagai gantinya."
+   ]
+  ],
+  "silky-water": [
+   "Air Sehalus Sutra",
+   "Air yang mengalir lembut dari Live Photo.",
+   [
+    "Jaga iPhone tetap diam selama seluruh Live Photo.",
+    "Di Foto, buka jepretan, ketuk LIVE, lalu pilih Eksposur Panjang."
+   ]
+  ],
+  "faraway-hills": [
+   "Bukit yang Jauh",
+   "Bukit dan bukit pasir di kejauhan, diperbesar hingga tampak bertumpuk.",
+   [
+    "Saat diperbesar, punggung bukit di kejauhan tampak saling berdekatan, bertumpuk berlapis-lapis.",
+    "Cahaya samping yang rendah menonjolkan riak di pasir dan salju."
+   ]
+  ],
+  "postcard-1975": [
+   "Kartu Pos 1975",
+   "Warna liburan yang cerah dan pekat.",
+   [
+    "Pastikan matahari berada di belakang Anda untuk mendapatkan langit biru.",
+    "Tempatkan landmark tepat di tengah, gaya kartu pos."
+   ]
+  ],
+  "sunrise-pano": [
+   "Pano Matahari Terbit",
+   "Sapuan luas pegunungan atau laut di cahaya pertama.",
+   [
+    "Ketuk panah untuk menyapu ke arah sebaliknya."
+   ]
+  ],
+  "group-selfie": [
+   "Swafoto Bersama",
+   "Semua orang masuk bingkai dari kamera depan.",
+   [
+    "Center Stage memperlebar bingkai dan dapat beralih ke lanskap saat Anda memegang iPhone tegak.",
+    "Menghadaplah ke cahaya, bukan ke jendela di belakang Anda.",
+    "Dengan iPhone Duo, buka lalu balikkan, kemudian ketuk Outer Display Options dan pindahkan tampilan kamera ke layar luar: kamera belakang mengambil swafoto, dibingkai di sana.",
+    "Dengan iPhone Duo, letakkan ponsel atau pegang tanpa bergerak sama sekali, lalu ketuk Smart Take (jika tombolnya tidak tampil, buka Kontrol Kamera dan ketuk di sana): setiap kali semua orang berpose, ponsel memotret sendiri; ketuk tombolnya lagi untuk berhenti."
+   ]
+  ],
+  "back-camera-selfie": [
+   "Swafoto Kamera Belakang",
+   "Swafoto lebih tajam dengan kamera belakang, dibingkai di layar luar.",
+   [
+    "Layar luar menunjukkan bingkai dan tombol rana kepada Anda.",
+    "Pegang dengan lengan terentang, setinggi mata atau sedikit lebih tinggi; 0.5x memuat Anda dan tempat di belakang Anda.",
+    "Kamera belakang menangkap lebih banyak detail daripada kamera depan, jadi inilah swafoto yang layak disimpan."
+   ],
+   "selfie swafoto belakang lipat layar luar duo"
+  ],
+  "rainy-window": [
+   "Jendela Berhujan",
+   "Lampu kota yang lembut menembus tetesan di kaca.",
+   [
+    "Ketuk tetesan di kaca untuk memfokuskan di sana; lampu di belakangnya berubah menjadi lingkaran lembut.",
+    "Matikan lampu ruangan untuk menghindari pantulan."
+   ]
+  ],
+  "fireworks": [
+   "Kembang Api",
+   "Ledakan yang tajam, atau jejak cahaya dari Live Photo.",
+   [
+    "Sentuh dan tahan di tempat ledakan mekar untuk mengunci fokus dan eksposur.",
+    "Untuk jejak cahaya, buka foto di Foto, ketuk LIVE, lalu pilih Eksposur Panjang."
+   ],
+   "petasan tahun mercon +tahunbaru"
+  ],
+  "northern-lights": [
+   "Aurora Utara",
+   "Aurora di atas lanskap gelap, dari tripod.",
+   [
+    "Gunakan tripod atau letakkan iPhone di atas sesuatu yang kokoh; waktu mode Malam terpanjang hanya muncul saat iPhone diam.",
+    "Jika aurora bergerak cepat, pilih waktu mode Malam yang lebih singkat agar bentuknya tetap terjaga.",
+    "Masukkan pohon, kabin, atau punggung bukit ke dalam bingkai sebagai pembanding skala.",
+    "Tidak ada tripod? Lipat sebagian iPhone Duo Anda dan berdirikan di atas tembok atau batu; iPhone akan tetap diam dengan sendirinya."
+   ],
+   "kutub borealis islandia norwegia"
+  ],
+  "sunset-silhouette": [
+   "Siluet Senja",
+   "Bentuk gelap berlatar langit yang menyala.",
+   [
+    "Ketuk bagian langit yang paling terang, lalu kurangi eksposur hingga warna langit pekat.",
+    "Beri celah antara lengan dan badan agar garis siluet terbaca jelas."
+   ]
+  ],
+  "pet-portrait": [
+   "Potret Hewan Piaraan",
+   "Latar lembut untuk anjing dan kucing, setinggi mata mereka.",
+   [
+    "Turunkan badan hingga setinggi mata hewan piaraan Anda.",
+    "Pegang camilan tepat di atas lensa agar ia menatap kamera.",
+    "Mode Potret mengenali anjing dan kucing, selain manusia.",
+    "Dengan iPhone Duo terbuka, ketuk Outer Display Options, lalu Kid Cue: animasi diputar di layar luar agar anak-anak dan hewan piaraan melihat ke kamera."
+   ]
+  ],
+  "architecture-lines": [
+   "Garis Arsitektur",
+   "Garis vertikal yang lurus dan bentuk yang berulang.",
+   [
+    "Perhatikan Level dan jaga iPhone tetap tegak agar bangunan tidak tampak miring.",
+    "Potret lurus dari depan dan isi bingkai dengan satu pola berulang."
+   ]
+  ],
+  "cinematic-walk": [
+   "Jalan Sinematik",
+   "Video 24 fps yang mulus dengan nuansa film.",
+   [
+    "Berjalanlah perlahan dan rapatkan siku agar rekaman lebih mulus.",
+    "Sentuh dan tahan subjek untuk mengunci fokus dan eksposur agar kecerahan tidak melonjak."
+   ]
+  ],
+  "streetlight-glow": [
+   "Cahaya Lampu Jalan",
+   "Pendar hangat lampu jalan dengan nuansa era film.",
+   [
+    "Potret di sepanjang jalan yang berderet lampu untuk memberi kedalaman.",
+    "Gaya Hangat dengan lampu jalan oranye menghasilkan warna lampu jalan zaman dulu."
+   ]
+  ],
+  "pink-peaks-at-sunset": [
+   "Puncak Merah Muda saat Senja",
+   "Cahaya merah muda di puncak gunung tepat setelah matahari terbenam.",
+   [
+    "Amati puncak gunung pada menit-menit setelah matahari terbenam, saat pendarnya berubah merah muda.",
+    "Kurangi eksposur agar pendar tetap berwarna; letakkan iPhone di tempat yang stabil."
+   ]
+  ],
+  "ski-trip-84": [
+   "Liburan Ski ’84",
+   "Foto salju yang pudar dan hangat, seperti album lama.",
+   [
+    "Naikkan eksposur agar salju tetap putih dalam tampilan pudar.",
+    "Pakaian ski berwarna cerah menonjol di antara warna yang redup."
+   ]
+  ],
+  "desert-midday": [
+   "Gurun Tengah Hari",
+   "Bayangan keras dan bentuk sederhana di bawah matahari terik.",
+   [
+    "Cari satu bentuk dan bayangannya; cahaya tengah hari membuat keduanya tampak grafis.",
+    "Jauhkan iPhone dari sinar matahari langsung di antara jepretan agar tidak terlalu panas."
+   ]
+  ],
+  "campfire": [
+   "Api Unggun",
+   "Wajah dan nyala api yang hanya diterangi api.",
+   [
+    "Kurangi eksposur agar nyala api tetap berbentuk.",
+    "Wajah yang diterangi api dari samping terlihat paling bagus; minta orang-orang untuk tetap diam."
+   ],
+   "kemah berkemah camping pramuka marshmallow"
+  ],
+  "snowfall-blue": [
+   "Salju Turun Kebiruan",
+   "Salju yang turun berpendar di bawah lampu jalan.",
+   [
+    "Berdirilah sehingga lampu jalan berada di belakang salju yang turun; butiran salju akan berkilau.",
+    "Biarkan lampu kilat mati, kecuali Anda ingin butiran salju tampak sebagai titik-titik putih."
+   ]
+  ],
+  "film-portrait": [
+   "Potret Film",
+   "Potret yang hangat dan lembut dengan bayangan yang halus.",
+   [
+    "Tempatkan matahari yang rendah di belakang subjek untuk garis tepi yang hangat.",
+    "Nada +30 menjaga bagian gelap tetap lembut dan terang, seperti cetakan foto lama."
+   ]
+  ],
+  "playground-burst": [
+   "Burst di Taman Bermain",
+   "Bingkai tajam anak-anak yang sedang melompat.",
+   [
+    "Hanya menahan tombol rana akan merekam video; seret ke kiri untuk burst, lalu pilih bingkai terbaik di Foto.",
+    "Dengan iPhone Duo terbuka, ketuk Outer Display Options, lalu Kid Cue: animasi diputar di layar luar agar anak-anak dan hewan piaraan melihat ke kamera."
+   ]
+  ],
+  "bedtime-story": [
+   "Dongeng Sebelum Tidur",
+   "Cahaya lampu yang lembut pada anak yang membaca, tanpa lampu kilat.",
+   [
+    "Matikan lampu kilat, dan matikan mode Malam jika ikon bulan berubah kuning: eksposur Malam yang panjang membuat anak yang bergerak tampak buram dan mematikan Live Photo.",
+    "Live Photo menangkap momen sebelum dan sesudahnya, yang membantu untuk pembaca yang tidak bisa diam."
+   ]
+  ],
+  "birthday-candles": [
+   "Lilin Ulang Tahun",
+   "Wajah diterangi kue, lilin masih menyala.",
+   [
+    "Potret burst sedetik sebelum lilin ditiup."
+   ],
+   "ultah tiup pesta birthday"
+  ],
+  "things-on-a-table": [
+   "Benda di Atas Meja",
+   "Benda-benda dari atas dengan cahaya jendela.",
+   [
+    "Berdirilah di atas meja; saat iPhone datar, kedua tanda silang akan menyatu.",
+    "Letakkan barang di permukaan polos dan beri ruang di antaranya."
+   ]
+  ],
+  "listing-photo": [
+   "Foto untuk Iklan",
+   "Foto produk yang bersih dan jujur untuk berjualan online.",
+   [
+    "Mundur selangkah dan gunakan 2x untuk menghindari distorsi lensa lebar.",
+    "Cahaya siang dari jendela lebih baik daripada lampu langit-langit untuk warna yang akurat.",
+    "Potret setiap sisi dan setiap cacat; pembeli lebih percaya dengan itu."
+   ]
+  ],
+  "jewelry-macro": [
+   "Makro Perhiasan",
+   "Detail mungil dengan latar belakang yang melebur.",
+   [
+    "Letakkan iPhone di atas buku agar tetap diam; pewaktu 3 s menghilangkan guncangan saat mengetuk.",
+    "Tetap di 1x; iPhone dengan makro beralih ke Ultra Wide dengan sendirinya. Gerakkan perhiasannya, bukan iPhone, hingga ikon bunga muncul."
+   ]
+  ],
+  "dog-run": [
+   "Anjing Berlari",
+   "Anjing yang sedang berlari, tajam dan tidak buram.",
+   [
+    "Berjongkoklah rendah dan biarkan anjing berlari ke arah Anda.",
+    "Cahaya siang yang terang memberi kecepatan rana tinggi yang membekukan gerakan; burst memberi banyak bingkai untuk memilih yang paling tajam."
+   ],
+   "lari taman frisbee"
+  ],
+  "cat-by-the-window": [
+   "Kucing di Dekat Jendela",
+   "Cahaya samping yang lembut dan kumis yang fokus.",
+   [
+    "Mode Potret mengenali kucing, bukan hanya orang.",
+    "Ketuk mata kucing Anda untuk memfokuskan di sana.",
+    "Cahaya jendela dari samping menampilkan tekstur bulu.",
+    "Dengan iPhone Duo terbuka, ketuk Outer Display Options, lalu Kid Cue: animasi diputar di layar luar agar anak-anak dan hewan piaraan melihat ke kamera."
+   ]
+  ],
+  "restaurant-plate": [
+   "Hidangan Restoran",
+   "Hidangan menggugah selera di bawah lampu restoran yang hangat.",
+   [
+    "Potret dari sudut 45° untuk mangkuk dan dari atas untuk piring datar."
+   ]
+  ],
+  "street-food-clip": [
+   "Klip Jajanan Kaki Lima",
+   "Klip pendek dan stabil saat makanan dibuat.",
+   [
+    "Pegang iPhone dengan kedua tangan dan bergeraklah perlahan; Stabilisasi yang Ditingkatkan menghaluskan sisanya.",
+    "Kunci fokus dan eksposur pada makanan agar kecerahan tidak melonjak saat tangan bergerak."
+   ]
+  ],
+  "sidelines": [
+   "Pinggir Lapangan",
+   "Pemain dan aksi dari tepi lapangan.",
+   [
+    "Ketuk pemain sekali agar kamera mengatur eksposur untuknya, lalu tahan burst; jangan kunci fokus, karena pemain terus bergerak."
+   ]
+  ],
+  "skate-slow-mo": [
+   "Skate Slo-mo",
+   "Satu trik yang diperlambat pada 240 bingkai per detik.",
+   [
+    "Slo-mo memerlukan cahaya terang; rekam di siang hari atau di bawah lampu yang kuat.",
+    "Mulai merekam sebelum trik, lalu atur bagian lambat pada saat mendarat."
+   ]
+  ],
+  "room-for-rent": [
+   "Kamar Disewakan",
+   "Ruangan yang terang dan lurus untuk iklan.",
+   [
+    "Potret dari sudut ruangan setinggi dada dengan iPhone tegak; sejajarkan kusen pintu dengan kisi hingga garis Level berubah kuning.",
+    "Buka tirai dan nyalakan semua lampu.",
+    "Koreksi Lensa meluruskan tepi lensa lebar."
+   ]
+  ],
+  "museum-hall": [
+   "Aula Museum",
+   "Interior megah dalam cahaya redup dan campuran.",
+   [
+    "Tetap diam dan biarkan mode Malam bekerja; museum jarang mengizinkan tripod atau lampu kilat.",
+    "Posisikan aula yang simetris di tengah dan biarkan langit-langit mengisi bagian atas bingkai."
+   ]
+  ],
+  "texture-macro": [
+   "Makro Tekstur",
+   "Kulit kayu, kain, karat, dan batu dari dekat.",
+   [
+    "Cahaya dari samping menonjolkan tekstur; bergeraklah mengelilingi subjek hingga bayangan muncul.",
+    "Jaga iPhone sejajar dengan permukaan agar seluruh area tetap tajam."
+   ]
+  ],
+  "travel-dual-capture": [
+   "Jalan-jalan dengan Tangkapan Ganda",
+   "Anda dan pemandangan dalam satu klip.",
+   [
+    "Pengurangan Bising Angin paling berguna di pesisir dan punggung bukit."
+   ]
+  ],
+  "waterfall-time-lapse": [
+   "Time-lapse Air Terjun",
+   "Awan dan air yang dipercepat selama beberapa menit.",
+   [
+    "Letakkan iPhone di atas batu atau tripod dan rekam selama tiga hingga lima menit.",
+    "Masukkan latar depan yang tidak bergerak (batu, pohon) agar air dan awan yang bergerak memiliki pembanding yang diam.",
+    "Lipat sebagian iPhone Duo Anda dan berdirikan di atas batu atau tembok, agar time-lapse tetap stabil tanpa tripod."
+   ]
+  ],
+  "cinematic-portrait": [
+   "Potret Sinematik",
+   "Video bergaya film dengan latar belakang buram.",
+   [
+    "24 fps adalah kecepatan bingkai sinema; jaga gerakan Anda tetap pelan agar serasi.",
+    "Beri jarak beberapa meter antara subjek dan latar belakang; keburaman Sinematik tampak paling alami jika ada jarak nyata di belakang orang tersebut.",
+    "Campuran Audio Sinematik menempatkan suara di depan dan meredam latar belakang."
+   ]
+  ],
+  "light-trails": [
+   "Jejak Cahaya",
+   "Lampu mobil yang tergambar melintasi jalan di malam hari.",
+   [
+    "Jaga iPhone tetap diam selama seluruh Live Photo.",
+    "Untuk jejak cahaya, buka foto di Foto, ketuk LIVE, lalu pilih Eksposur Panjang.",
+    "Berdirilah di jembatan atau sudut jalan tempat lalu lintas mengalir ke arah Anda."
+   ]
+  ],
+  "studio-headshot": [
+   "Potret Studio",
+   "Potret yang bersih dan merata di bawah satu lampu.",
+   [
+    "Letakkan lampu pada sudut 45° dari wajah dan sedikit di atas ketinggian mata.",
+    "Bohlam cahaya siang, atau memantulkan lampu ke dinding putih, mencegah kulit tampak oranye.",
+    "Dengan iPhone Duo terbuka, ketuk Outer Display Options, lalu Duo Preview: orang yang difoto melihat bingkai di layar luar dan bisa membetulkan posenya sebelum Anda memotret."
+   ]
+  ],
+  "panning-blur": [
+   "Pesepeda Melaju Kencang",
+   "Pesepeda yang tajam dengan latar belakang tersapu jadi garis-garis.",
+   [
+    "Berdirilah menyamping ke jalur dan ayunkan seluruh tubuh bagian atas mengikuti pesepeda, sebelum, selama, dan sesudah burst.",
+    "Latar belakang yang ramai dan berwarna, seperti deretan toko atau pagar tanaman, memberi garis-garis terbaik, jadi jangan masukkan langit terang ke dalam bingkai.",
+    "Potret di tempat teduh atau setelah matahari turun di balik gedung, karena sinar matahari langsung membuat foto terlalu terang, dan berhentilah saat senja, ketika foto mulai berbintik."
+   ]
+  ],
+  "no-blur-living-room": [
+   "Ruang Keluarga Tanpa Buram",
+   "Anak-anak dan hewan piaraan yang aktif di dalam rumah, tanpa buram.",
+   [
+    "Nyalakan semua lampu dan buka tirai, karena dengan kecepatan rana tinggi, foto di ruangan redup akan tampak berbintik.",
+    "Tangkap mereka saat datang ke arah Anda, bukan saat berlari melintasi ruangan; gerakan yang harus dibekukan jadi lebih sedikit.",
+    "Jika di bawah lampu LED muncul garis-garis melintang di foto, geser Kecepatan rana sedikit lebih lambat hingga garisnya hilang."
+   ]
+  ],
+  "tungsten-blue-night": [
+   "Malam Biru Tungsten",
+   "Biru sejuk ala film bioskop dengan lampu yang berpendar lembut.",
+   [
+    "Keluarlah dalam setengah jam setelah matahari terbenam, saat langit paling biru, dan cari jalan tempat etalase toko, papan nama, dan lampu berbaur.",
+    "Wajah menjadi kebiruan dalam cahaya ini, jadi biarkan orang tampak kecil di bingkai atau hanya sebagai siluet gelap."
+   ]
+  ],
+  "cinematic-chase": [
+   "Kejar-kejaran Sinematik",
+   "Video 60 fps yang mulus saat anak-anak bermain, dengan latar belakang buram.",
+   [
+    "Berjongkoklah setinggi anak-anak, biarkan mereka berlari melintas di depan Anda atau ke arah Anda, bukan menjauh, dan berputarlah mengikuti mereka alih-alih ikut berlari.",
+    "Rekam di luar ruangan saat siang; mode Sinematik butuh banyak cahaya, dan pada laju bingkai yang lebih tinggi setiap bingkai mendapat lebih sedikit cahaya, jadi di dalam ruangan klipnya bisa tampak berbintik."
+   ]
+  ],
+  "summer-film-roll": [
+   "Rol Film Liburan",
+   "Foto liburan hangat dengan tampilan film.",
+   [
+    "Mundurlah hingga teman-teman Anda mengisi sekitar setengah bingkai, dengan pantai atau jalan di sekeliling mereka.",
+    "Tekstur ditambahkan setelah Anda memotret dan tidak terlihat di layar saat memotret, jadi buka foto pertama dan perbesar untuk melihat apakah Anda menyukainya."
+   ]
+  ],
+  "moon-up-close": [
+   "Bulan dari Dekat",
+   "Laut dan kawah terbesar di bulan, bukan sekadar bulatan putih.",
+   [
+    "Bulan separuh sudah tinggi di langit saat senja dan menampilkan paling banyak kawah di sepanjang tepi bayangannya; bulan purnama tampak datar.",
+    "Sandarkan ponsel di dinding, pagar, atau atap mobil, karena saat diperbesar sejauh ini, goyangan sekecil apa pun membuat kawah buram.",
+    "Jika bulan masih berupa piringan putih setelah dikunci, seret ikon matahari di samping kotak kuning ke bawah hingga laut abu-abunya terlihat."
+   ],
+   "purnama sabit supermoon gerhana"
+  ],
+  "garden-birds": [
+   "Burung di Halaman",
+   "Burung di halaman dari dekat, tanpa membuat mereka terbang.",
+   [
+    "Duduklah diam sekitar 3 m dari tempat makan atau tempat minum burung pada pagi hari, saat burung paling banyak makan; mereka akan segera tak menghiraukan Anda.",
+    "Kunci fokus pada tenggeran yang kosong sebelum burung hinggap, bukan pada burungnya, agar burst sudah tajam saat burung datang.",
+    "Sandarkan siku atau ponsel di meja, pagar, atau lutut selagi menunggu, karena saat diperbesar sejauh ini, goyangan kecil saja membuat tenggeran keluar dari bingkai."
+   ],
+   "pipit kenari tekukur"
+  ],
+  "school-play-from-your-seat": [
+   "Pentas Sekolah dari Kursi",
+   "Video yang stabil dan jelas saat anak Anda tampil di panggung.",
+   [
+    "Pilih kursi di separuh depan aula dengan pandangan yang leluasa di sela-sela kepala penonton.",
+    "Rapatkan siku, pegang ponsel setinggi dada, dan redupkan layar, agar video tetap stabil dan Anda tidak mengganggu orang di belakang.",
+    "Saat lampu panggung berubah untuk adegan baru, sentuh dan tahan anak Anda lagi agar kecerahannya sesuai dengan cahaya yang baru."
+   ],
+   "drama perpisahan pensi paduan"
+  ],
+  "tower-details": [
+   "Detail di Ketinggian",
+   "Jam, patung, dan ukiran di bagian atas bangunan.",
+   [
+    "Seberangi alun-alun dan potret dari jarak lebih jauh, agar Anda melihat wajah patung, bukan bagian bawah dagunya.",
+    "Matahari pagi atau sore yang rendah dari samping menonjolkan ukiran batu; matahari tepat dari belakang Anda membuatnya datar.",
+    "Ketuk detailnya, bukan langit, agar langit terang di belakangnya tidak membuatnya gelap."
+   ]
+  ],
+  "storm-clouds-raw": [
+   "Awan Badai RAW",
+   "Awan badai yang gelap dan detail, bisa diolah nanti.",
+   [
+    "Potret saat badai datang atau mulai reda, ketika matahari menyinari daratan di bawah awan gelap.",
+    "Nanti di Foto, ketuk Edit dan turunkan Sorotan; file RAW memunculkan kembali detail awan yang akan hilang pada foto biasa.",
+    "Masuklah ke dalam ruangan begitu terdengar gemuruh guntur pertama; petir bisa menyambar jauh sebelum hujan turun."
+   ]
+  ],
+  "graduation-cap-toss": [
+   "Lempar Toga Wisuda",
+   "Rekam lengkap dengan suara, lalu perlambat detik terbaiknya nanti.",
+   [
+    "Tetap di 1x, pegang ponsel menyamping, dan mundur hingga rombongan beserta langit di atasnya masuk bingkai, karena 0.5x tidak merekam pada 120 fps.",
+    "Jika Anda sempat menutup app Kamera, pastikan masih tertulis 120 sebelum hitung mundur, lalu terus merekam sampai semua topi toga mendarat.",
+    "Setelahnya di Foto, ketuk Edit, lalu tombol Kecepatan Pemutaran, pilih kecepatan yang lebih lambat, dan seret bilah di bawah klip agar hanya lemparannya yang diputar lambat."
+   ],
+   "wisudawan kelulusan lulus topi sarjana"
+  ],
+  "crashing-waves-slo-mo": [
+   "Deburan Ombak Slo-mo",
+   "Percikan ombak yang pecah di bebatuan, diperlambat dalam 4K yang tajam.",
+   [
+    "Berdirilah jauh dari tepi dan jangan pernah memunggungi laut.",
+    "Ombak datang berkelompok, jadi bingkai batunya lebih dulu dan mulai merekam saat ombak besar mulai menggulung.",
+    "Dengan matahari rendah di belakang ombak, percikannya berkilau seperti glitter."
+   ]
+  ],
+  "fairy-light-portrait": [
+   "Potret Lampu Hias",
+   "Wajah diterangi lampu, dengan lampu hias yang buram menjadi bulatan-bulatan.",
+   [
+    "Tempatkan subjek dua atau tiga meter di depan lampu hias; makin jauh lampunya di belakang, makin besar bulatannya.",
+    "Biarkan cahaya etalase toko atau lampu menerangi wajah dari samping, agar wajah tetap terang dan tajam.",
+    "Minta subjek diam di setiap jepretan, karena di cahaya redup gerakan kecil pun membuat wajah buram."
+   ]
+  ],
+  "home-life-in-black-white": [
+   "Keseharian Rumah dalam Hitam Putih",
+   "Momen keluarga yang spontan, lengkap dengan ruangan di sekitarnya.",
+   [
+    "Berdirilah beberapa langkah ke belakang agar orang itu mengisi sekitar sepertiga bingkai dan ruangan menceritakan sisanya.",
+    "Tunggu momen yang nyata, seperti saat mengaduk masakan atau membalik halaman, alih-alih meminta berpose.",
+    "Cahaya samping dari jendela memberi kedalaman pada hitam putih, jadi matikan lampu langit-langit."
+   ]
+  ],
+  "friend-at-the-landmark": [
+   "Teman di Depan Landmark",
+   "Teman di depan tempat terkenal, keduanya terlihat jelas.",
+   [
+    "Berdirilah empat atau lima langkah ke belakang, agar teman Anda terlihat dari kepala hingga kaki dengan landmark di belakangnya.",
+    "Bergeserlah ke samping hingga landmark berada di sebelah kepalanya, bukan seolah tumbuh dari kepalanya.",
+    "Pastikan matahari ada di salah satu sisi Anda, agar keduanya terkena cahaya, tidak ada yang menyipitkan mata, dan bayangan Anda tidak masuk ke foto."
+   ]
+  ],
+  "selfie-with-a-view": [
+   "Swafoto dengan Pemandangan",
+   "Swafoto lanskap yang lebar dengan pemandangan di belakang Anda.",
+   [
+    "Berdirilah dengan matahari menyinari wajah atau dari samping; jika bersinar dari belakang, wajah Anda jadi gelap.",
+    "Jika sendirian, ketuk ikon putar di tampilan kamera depan untuk bingkai lanskap, lalu ikon panah untuk memperlebarnya.",
+    "Jika sendirian, pegang ponsel menyamping untuk bingkai lanskap dan ketuk ikon panah di tampilan kamera depan untuk memperlebarnya.",
+    "Bergeserlah agar kepala Anda tidak menutupi landmark.",
+    "Di dekat pagar pembatas dan tepian, genggam ponsel dengan erat dan tekan tombol volume untuk memotret alih-alih mengetuk layar."
+   ]
+  ],
+  "gift-opening-reactions": [
+   "Reaksi Buka Kado",
+   "Kegembiraan anak dan senyum Anda dalam satu klip.",
+   [
+    "Duduklah menghadap anak setinggi matanya, satu atau dua langkah darinya.",
+    "Pegang ponsel setinggi dada agar wajah Anda tetap ada di jendela kecil.",
+    "Mulai merekam sebelum kertas kado dibuka; senyum terlebar muncul di detik-detik pertama.",
+    "Duduklah di dekat jendela atau nyalakan lampu agar wajah terang; video lebih bersih dalam cahaya yang baik."
+   ],
+   "hadiah bingkisan unboxing natal kejutan"
+  ],
+  "first-bike-ride": [
+   "Pertama Kali Naik Sepeda",
+   "Video stabil dari kayuhan pertama yang masih goyah, direkam sambil berlari.",
+   [
+    "Mulai merekam beberapa detik sebelum mereka mulai mengayuh, agar kayuhan pertama yang goyah tidak terlewat.",
+    "Berlari kecillah selangkah di depan dan agak ke samping, pegang ponsel rendah setinggi setang dan arahkan ke belakang, ke wajah mereka.",
+    "Pilih jalur terbuka di siang hari, bukan di bawah pepohonan rimbun; jika muncul Perlu Lebih Banyak Cahaya, pindahlah ke tempat yang lebih terang."
+   ],
+   "bersepeda roda gowes"
+  ],
+  "everyone-at-the-table": [
+   "Semua di Meja Makan",
+   "Seluruh keluarga di sekeliling meja, termasuk Anda.",
+   [
+    "Berdirikan ponsel menyamping di rak atau tumpukan buku di salah satu ujung meja, setinggi mata orang yang duduk. Lalu tekan tombol rana dan duduklah.",
+    "Minta semua orang mencondongkan badan ke tengah meja, karena wajah di dekat tepi foto lebar tampak melar.",
+    "Nyalakan lampu di atas meja dan singkirkan botol atau vas tinggi yang menutupi wajah.",
+    "Dengan iPhone Duo, lipat sebagian lalu berdirikan di salah satu ujung meja, tanpa perlu disandarkan ke apa pun.",
+    "Dengan iPhone Duo, letakkan ponsel atau pegang tanpa bergerak sama sekali, lalu ketuk Smart Take (jika tombolnya tidak tampil, buka Kontrol Kamera dan ketuk di sana): setiap kali semua orang berpose, ponsel memotret sendiri; ketuk tombolnya lagi untuk berhenti."
+   ],
+   "bukber puasa sahur lebaran arisan kumpul"
+  ],
+  "snowflake-macro": [
+   "Makro Kepingan Salju",
+   "Kepingan salju berbentuk bintang yang tertangkap di sarung tangan gelap.",
+   [
+    "Keluarlah pada hari yang jauh di bawah titik beku dan biarkan kepingan salju jatuh di sarung tangan wol gelap yang sudah beberapa menit di luar, agar tidak langsung meleleh.",
+    "Atur gaya dan eksposur sebelum menangkap kepingan, lalu dekatkan ponsel dan potret dalam hitungan detik, sambil mengembuskan napas ke arah lain.",
+    "Fokus hanya setipis kertas pada jarak sedekat ini, jadi ketuk kepingan di layar dan ambil beberapa jepretan untuk setiap kepingan."
+   ],
+   "kristal beku embun"
+  ],
+  "tiny-hands-and-toes": [
+   "Jari Mungil Si Kecil",
+   "Jari tangan dan kaki bayi dari dekat dalam cahaya jendela.",
+   [
+    "Potret saat bayi tidur, di dekat jendela, dengan lampu kilat dan lampu langit-langit mati.",
+    "Posisikan jendela di satu sisi; dari jarak sedekat ini, ponsel Anda menghalangi cahaya dari belakang Anda.",
+    "Dari jarak sekitar satu telapak tangan, isi bingkai dengan satu kaki, atau dengan tangan mungil yang menggenggam jari orang dewasa untuk menunjukkan betapa kecilnya."
+   ],
+   "newborn lahir dedek baby"
+  ],
+  "two-generations": [
+   "Dua Generasi",
+   "Kakek atau nenek bersama cucu, kedua wajah tajam.",
+   [
+    "Minta mereka mendekat hingga pipi atau dahi bersentuhan, agar kedua wajah berjarak sama dari ponsel.",
+    "Hadapkan mereka ke jendela atau ke tempat teduh yang terbuka; cahaya lembut ramah untuk segala usia.",
+    "Minta si anak membisikkan rahasia ke telinga kakek atau neneknya untuk mendapat tawa yang tulus.",
+    "Dengan iPhone Duo, letakkan ponsel atau pegang tanpa bergerak sama sekali, lalu ketuk Smart Take (jika tombolnya tidak tampil, buka Kontrol Kamera dan ketuk di sana): setiap kali semua orang berpose, ponsel memotret sendiri; ketuk tombolnya lagi untuk berhenti."
+   ],
+   "eyang oma opa mbah uti kakung"
+  ],
+  "napping-pet": [
+   "Hewan Piaraan Tidur Siang",
+   "Kucing atau anjing yang tertidur, dipotret diam-diam dari jarak selangkah.",
+   [
+    "Nyalakan Mode Senyap dan pastikan lampu kilat mati, agar tidak ada bunyi klik atau kilatan yang membangunkannya (di beberapa negara, bunyi rana selalu terdengar).",
+    "Berjongkoklah setinggi tempat tidur atau bantalnya, alih-alih memotret ke bawah sambil berdiri.",
+    "Terus memotret saat ia bergerak; jika momen ia menguap sedikit terlewat, buka fotonya di app Foto, ketuk Edit, lalu Live, dan jadikan bingkai itu Foto Utama."
+   ]
+  ],
+  "autumn-leaves": [
+   "Daun Musim Gugur",
+   "Warna merah dan keemasan yang berpendar, tidak pudar.",
+   [
+    "Potret daun dengan matahari di belakangnya: saat disinari dari belakang, daun berpendar seperti kaca patri.",
+    "Hari mendung juga cocok: cahaya lembut membuat warna merah dan kuning tetap pekat.",
+    "Isi bingkai dengan satu pohon atau dahan, dan jangan masukkan langit putih ke dalamnya."
+   ],
+   "dedaunan maple rontok"
+  ],
+  "festive-lights": [
+   "Lampu Perayaan",
+   "Untaian lampu hias, lilin, dan lentera yang berpendar dengan warnanya sendiri.",
+   [
+    "Biarkan satu lampu tetap menyala, agar lampu hias berpendar dan ruangan di sekitarnya tidak menjadi hitam.",
+    "Kurangi eksposur hingga bohlam menampakkan warnanya, bukan putih.",
+    "Sandarkan ponsel pada kusen pintu atau sandaran kursi agar tetap diam dalam cahaya redup."
+   ],
+   "natal dekorasi hiasan lebaran ramadan imlek lampion diwali tumblr +pohonnatal"
+  ],
+  "aquarium": [
+   "Akuarium",
+   "Ikan di balik kaca, tajam dan tanpa pantulan.",
+   [
+    "Dekatkan lensa ke kaca dengan posisi agak miring, agar ruangan tidak terpantul di kaca.",
+    "Matikan lampu kilat: cahayanya memantul dari kaca dan mengagetkan ikan.",
+    "Untuk anak yang sedang memandangi ikan, mundurlah dan biarkan sosoknya tampak gelap berlatar akuarium yang bercahaya."
+   ],
+   "hias koki ubur hiu penyu aquarium"
+  ]
+ }
+}

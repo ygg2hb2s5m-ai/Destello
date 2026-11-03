@@ -1,0 +1,58 @@
+# Every push to main and every pull request is checked: lint, the build and HTML validation (check), and every test
+# an iteration must pass (test). Publishing is a separate workflow, started by hand (pages.yml).
+name: Checks
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+      - run: npm ci
+      - run: npx eslint .
+      - run: node tools/build.mjs
+      - run: npx html-validate dist/index.html
+
+  # Every check an iteration passes (tools/test.mjs): the data, all 33 languages, every recipe on every iPhone,
+  # search, accessibility and layout at every text size, in Chromium through Playwright, with the fonts the layout
+  # checks were written against: Inter for the system font (standing in for SF Pro) and the Japanese, Chinese, Thai
+  # and other fonts Playwright installs with Chromium.
+  test:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+      - run: npm ci
+      - run: npm install -g playwright@1.56.1 && playwright install --with-deps chromium
+      - name: Fonts
+        run: |
+          sudo apt-get install -y fonts-inter
+          printf '%s\n' '<?xml version="1.0"?>' '<!DOCTYPE fontconfig SYSTEM "urn:fontconfig:fonts.dtd">' '<fontconfig>' \
+            '<alias><family>system-ui</family><prefer><family>Inter</family></prefer></alias>' \
+            '<alias><family>ui-sans-serif</family><prefer><family>Inter</family></prefer></alias>' \
+            '<alias><family>-apple-system</family><prefer><family>Inter</family></prefer></alias>' \
+            '<alias><family>sans-serif</family><prefer><family>Inter</family></prefer></alias>' '</fontconfig>' \
+            | sudo tee /etc/fonts/conf.d/56-prefer-inter.conf > /dev/null
+          fc-cache -f
+          fc-match system-ui
+      - run: node tools/build.mjs
+      - run: node tools/test.mjs
+      - if: failure()
+        uses: actions/upload-artifact@v7
+        with:
+          name: screenshots
+          path: qa/
+          retention-days: 7

@@ -1,0 +1,42 @@
+name: A step is wrong
+description: A recipe tells you to do something your iPhone's Camera app does not have or does differently.
+title: "Wrong step: "
+labels: [steps]
+body:
+  - type: input
+    id: phone
+    attributes:
+      label: iPhone model
+      description: Settings › General › About › Model Name
+      placeholder: iPhone 16 Pro
+    validations:
+      required: true
+  - type: input
+    id: ios
+    attributes:
+      label: iOS version
+      description: Settings › General › About › iOS Version
+      placeholder: "26.1"
+    validations:
+      required: true
+  - type: input
+    id: recipe
+    attributes:
+      label: Recipe
+      placeholder: Starry Sky
+    validations:
+      required: true
+  - type: textarea
+    id: step
+    attributes:
+      label: The step, and what your Camera app shows instead
+      description: Copy the step's text. A screenshot of the Camera app helps.
+      placeholder: |
+        Step 3 says “Tap RAW at the top of the screen”, but there is no RAW button.
+    validations:
+      required: true
+  - type: input
+    id: language
+    attributes:
+      label: App language
+      placeholder: English

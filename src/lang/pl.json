@@ -1,0 +1,1167 @@
+{
+ "name": "Polski",
+ "plural": "one few many",
+ "ui": {
+  "lede": "Ustawienia aparatu krok po kroku dla modelu {phone}",
+  "search": "Szukaj przepisów",
+  "search.short": "Szukaj",
+  "search.ph": "Szukaj: zachód słońca, pies, urodziny…",
+  "q.what": "Co fotografujesz?",
+  "c.special": "Dla mojego iPhone’a",
+  "q.when": "Kiedy?",
+  "now": "Teraz",
+  "clear": "Wyczyść",
+  "tab.recipes": "Przepisy",
+  "tab.saved": "Zapisane",
+  "tab.settings": "Ustawienia",
+  "nav": "Sekcje",
+  "skip": "Przejdź do przepisów",
+  "filters": "Filtry",
+  "count": "{n} przepis|{n} przepisy|{n} przepisów",
+  "fine": "Sprawdzone ze stronami Apple o aplikacji Aparat w iOS 27 i z recenzjami, październik 2026. Wartości to punkt wyjścia.",
+  "version": "Wersja {v}.",
+  "about.privacy": "Polityka prywatności",
+  "about.help": "Pomoc i kontakt",
+  "about.sources": "Skąd pochodzą ustawienia",
+  "set.phone": "Mój iPhone",
+  "set.text": "Wielkość tekstu",
+  "text.about": "Przeciągaj suwak, aż ten tekst będzie łatwo czytać.",
+  "text.larger": "Większe rozmiary dostępności",
+  "text.bold": "Pogrubiony tekst",
+  "set.look": "Wygląd",
+  "set.about": "Informacje",
+  "set.lang": "Język",
+  "lang.auto": "Automatycznie",
+  "look.system": "Systemowy",
+  "look.light": "Jasny",
+  "look.dark": "Ciemny",
+  "phone.title": "Jakiego iPhone’a masz?",
+  "phone.hint": "Nie wiesz? Otwórz Ustawienia › Ogólne › To urządzenie i spójrz na pozycję Nazwa modelu.",
+  "phone.why": "Każdy przepis dopasowuje się do tego iPhone’a.",
+  "phone.other": "Nie ma go na liście? Wybierz iPhone 16e, jeśli ma z tyłu jeden aparat, iPhone 15, jeśli dwa, i iPhone 15 Pro, jeśli trzy.",
+  "phone.assumed": "Kroki dotyczą modelu {dev}, dopóki nie wybierzesz swojego iPhone’a.",
+  "phone.pick": "Wybierz",
+  "phone.auto": "Automatycznie · {phone}",
+  "phone.all": "Pokaż wszystkie modele",
+  "phone.not": "Kroki dotyczą modelu {dev}, a nie tego iPhone’a.",
+  "c.people": "Ludzie",
+  "c.kids": "Dzieci",
+  "c.pets": "Zwierzęta",
+  "c.landscape": "Krajobrazy",
+  "c.street": "Ulica",
+  "c.architecture": "Budynki",
+  "c.food": "Jedzenie",
+  "c.product": "Produkt",
+  "c.detail": "Zbliżenia",
+  "c.sky": "Niebo i zachody słońca",
+  "c.action": "Sport i akcja",
+  "c.events": "Imprezy i wydarzenia",
+  "c.interiors": "Wnętrza",
+  "c.day": "W dzień",
+  "c.golden": "Wschód i zachód słońca",
+  "c.blue": "Zmierzch i świt",
+  "c.night": "Noc",
+  "c.backlight": "Pod światło",
+  "c.hardsun": "Ostre słońce",
+  "c.soft": "Miękkie",
+  "c.lowlight": "Słabe światło",
+  "c.artificial": "Sztuczne",
+  "c.neon": "Neon",
+  "c.photo": "Zdjęcie",
+  "c.video": "Wideo",
+  "c.city": "Miasto",
+  "c.coast": "Wybrzeże",
+  "c.mountain": "Góry",
+  "c.forest": "Las",
+  "c.desert": "Pustynia",
+  "c.snowfield": "Pole śnieżne",
+  "c.indoor": "Wewnątrz",
+  "c.clear": "Bezchmurnie",
+  "c.cloudy": "Pochmurno",
+  "c.rain": "Deszcz",
+  "c.fog": "Mgła",
+  "c.snow": "Śnieg",
+  "c.modern": "Nowoczesny",
+  "c.retro": "Retro",
+  "kw.people": "osoba osoby człowiek ludzie portret twarz rodzina przyjaciele znajomi para selfie grupa babcia dziadek dziadkowie mama tata matka ojciec rodzice profilowe profil drużyna zespół tłum lustro",
+  "kw.kids": "dziecko dzieci niemowlę bobas maluch wnuk wnuczka wnuki wnuczęta syn córka urodziny rodzina noworodek zabawki zabawka wnuczek dzieciaki",
+  "kw.pets": "zwierzak zwierzaki pupil pies psy szczeniak szczeniaki kot koty kotek kocięta zwierzę zwierzęta koń konie królik piesek pieski psiak kotki kicia",
+  "kw.food": "jedzenie posiłek obiad kolacja śniadanie lunch restauracja danie talerz ciasto tort deser kawa napój napoje pizza wino koktajl drink owoce warzywa piknik",
+  "kw.landscape": "natura przyroda widok krajobraz ogród park wycieczka podróż wakacje urlop wędrówka jezioro morze plaża góry jesień lato rzeka kemping biwak",
+  "kw.sky": "zachód zachody wschód słońca słońce gwiazdy księżyc fajerwerki zorza chmury niebo tęcza zaćmienie mleczna galaktyka astrofotografia",
+  "kw.events": "impreza imprezy przyjęcie wesele ślub urodziny koncert festiwal święto uroczystość święta narodzenie wigilia halloween rocznica taniec teatr sylwester rok wielkanoc komunia chrzciny chrzest imieniny andrzejki mikołajki osiemnastka studniówka zaręczyny boże",
+  "kw.action": "sport mecz gra piłka nożna koszykówka tenis bieg bieganie wyścig szybko ruch pływanie basen",
+  "kw.detail": "zbliżenie makro kwiat kwiaty kwiatek owad owady biżuteria pierścionek mały małe drobne motyl roślina rośliny słonecznik tulipan tulipany kwitnienie",
+  "kw.street": "miasto miasta ulica ulice spacer centrum rynek osiedle targ zakupy",
+  "kw.architecture": "budynek budynki dom domy kościół most wieża panorama architektura zamek",
+  "kw.interiors": "pokój pokoje dom mieszkanie kuchnia salon wnętrze wnętrza sypialnia",
+  "kw.product": "sprzedaż sprzedać sprzedam ogłoszenie sklep przedmiot przedmioty rzecz rzeczy produkt marketplace",
+  "kw.day": "rano poranek popołudnie południe dzień dzienne słonecznie słońce",
+  "kw.golden": "zachód wschód słońca wieczór rano poranek ciepło ciepłe",
+  "kw.blue": "zmierzch zmrok świt wieczór poranek szarówka niebieski niebieska",
+  "kw.night": "noc nocą ciemno ciemność wieczór światła lampy oświetlenie lampion latarnia",
+  "kw.retro": "vintage film stary stare analog analogowy nostalgia nostalgiczny estetyka",
+  "kw.video": "film filmik nagranie nagrywać nagrywanie klip wideo filmować",
+  "kw.snow": "zima lód mróz zamarznięty narty narciarstwo bałwan",
+  "kw.coast": "ocean wybrzeże morze plaża fale surfing port brzeg bałtyk molo wydmy",
+  "kw.indoor": "dom domu domowe mieszkanie pokój salon sypialnia kuchnia środku pomieszczenie",
+  "kw.tele": "teleobiektyw tele",
+  "kw.wide": "ultraszerokokątny szerokokątny",
+  "kw.skip": "zdjęcie zdjęcia zdjęć fotografia fotografować fotka fotki robić zrobić jak najlepsze najlepszy dobre ładne pomysł pomysły porada porady ustawienia aparat kamera iphone dla moje mój moja mojego tryb trybie",
+  "kw.m.Portrait": "portret portrety rozmyte tło rozmycie nieostre bokeh przysłona",
+  "kw.m.Video": "wideo film filmik nagranie nagrywać klip filmować",
+  "kw.m.Cinematic": "kinowy kino film filmowy ostrość rozmycie wideo",
+  "kw.m.Slo-mo": "slo-mo slowmo zwolnione tempo spowolnienie slow motion",
+  "kw.m.Time-lapse": "poklatkowe poklatkowy timelapse time-lapse przyspieszone przyspieszony",
+  "kw.m.Pano": "pano panorama panoramiczne szerokie widok",
+  "kw.m.Selfie": "selfie selfik przedni aparat autoportret",
+  "empty.saved": "Nic jeszcze nie zapisano. Otwórz przepis i stuknij w Zapisz albo stuknij w Nowy przepis, aby stworzyć własny.",
+  "search.near": "Nic nie pasuje dokładnie. Te są najbliżej:",
+  "search.close": "Te są najbliżej:",
+  "empty.all": "Brak pasujących przepisów. Sprawdź pisownię albo spróbuj prostszego słowa, na przykład rodzina, ogród albo urodziny.",
+  "empty.choice": "Żaden przepis nie pasuje do tych wyborów. Stuknij Wyczyść, aby zobaczyć wszystkie.",
+  "empty.special": "Żaden z przepisów dla Twojego iPhone’a nie pasuje do tego wyboru.",
+  "empty.choiceOne": "Żaden przepis nie pasuje do „{what}” razem z tym, co już masz wybrane.",
+  "now.day": "Jest dzień. Światło zachodu zaczyna się o {t}.",
+  "now.night": "Jest noc. Świt zaczyna się o {t}.",
+  "now.sunrise": "Światło wschodu trwa do {t}.",
+  "now.sunset": "Światło zachodu trwa do {t}.",
+  "now.dawn": "Świt trwa do {t}.",
+  "now.dusk": "Zmierzch trwa do {t}.",
+  "now.about": "około {t}",
+  "m.Photo": "Zdjęcie",
+  "m.Portrait": "Portret",
+  "m.Video": "Wideo",
+  "m.Cinematic": "Kinowy",
+  "m.Slo-mo": "Slo-mo",
+  "m.Time-lapse": "Poklatkowe",
+  "m.Pano": "Pano",
+  "m.Selfie": "Selfie",
+  "mine.tag": "Mój",
+  "v.off": "Wył.",
+  "v.on": "Wł.",
+  "v.auto": "Auto",
+  "v.max": "Maks.",
+  "saved.aria": "Zapisano",
+  "mix.standard": "Standardowy",
+  "mix.inframe": "W kadrze",
+  "mix.studio": "Studyjny",
+  "mix.cinematic": "Kinowy",
+  "wb.auto": "AWB (automatyczny)",
+  "wb.tungsten": "Żarowe",
+  "wb.fluorescent": "Jarzeniowe",
+  "wb.daylight": "Światło dzienne",
+  "wb.cloudy": "Pochmurno",
+  "wb.shade": "Cień",
+  "tex.none": "Standardowy",
+  "tex.soft": "Gładka skóra",
+  "tex.glow": "Poświata",
+  "tex.film": "Film",
+  "s.Standard": "Standardowy",
+  "s.Amber": "Bursztynowy",
+  "s.Gold": "Złoty",
+  "s.Rose Gold": "Różowe złoto",
+  "s.Neutral": "Neutralny",
+  "s.Cool Rose": "Chłodny róż",
+  "s.Bright": "Jasny",
+  "s.Vibrant": "Żywy",
+  "s.Natural": "Naturalny",
+  "s.Luminous": "Świetlisty",
+  "s.Dramatic": "Dramatyczny",
+  "s.Quiet": "Spokojny",
+  "s.Cozy": "Przytulny",
+  "s.Ethereal": "Eteryczny",
+  "s.Muted B&W": "Stonowany cz.-b.",
+  "s.Stark B&W": "Surowy cz.-b.",
+  "s.Rich Contrast": "Bogaty kontrast",
+  "s.Warm": "Ciepły",
+  "s.Cool": "Chłodny",
+  "pl.Natural": "Światło naturalne",
+  "pl.Studio": "Światło studyjne",
+  "pl.Contour": "Światło konturowe",
+  "pl.Stage": "Światło sceniczne",
+  "pl.Stage Mono": "Światło sceniczne mono",
+  "pl.High-Key Mono": "Światło high-key mono",
+  "n.noCenterStage": "{dev} nie ma przedniego aparatu z funkcją Centrowanie. Trzymaj telefon dalej albo połóż go na stabilnej powierzchni i użyj tylnego aparatu z samowyzwalaczem 10 s.",
+  "n.noLens": "{dev} nie ma obiektywu {want}. Użyj {lens} i {how}.",
+  "n.closer": "podejdź bliżej albo przytnij później",
+  "n.back": "cofnij się, jeśli możesz, aby zmieścić więcej w kadrze",
+  "n.noRaw": "ProRAW jest dostępny tylko w modelach Pro, więc tutaj używany jest HEIF Max (48 MP).",
+  "n.noMacro": "Makro wymaga aparatu ultraszerokokątnego, którego {dev} nie ma. Rób zdjęcia przy 2x z nieco większej odległości i przytnij.",
+  "n.noMacroAF": "Aparat ultraszerokokątny w modelu {dev} nie ostrzy z bliska, więc nie ma trybu makro. Rób zdjęcia przy 2x z nieco większej odległości i przytnij.",
+  "n.lens12": "W modelu {dev} obiektyw {lens} zapisuje zdjęcia w 12 MP, więc 48 MP nie jest tam dostępne.",
+  "n.noAction": "{dev} nie ma trybu akcji. Nagrywaj w 4K 60 fps i trzymaj telefon obiema rękami.",
+  "n.no120": "Model {dev} nagrywa 4K maksymalnie w 60 fps, więc tutaj używane jest 4K 60 fps.",
+  "n.crop12": "2x i 8x to kadrowania zapisywane w 12 MP, więc 48 MP nie jest tam dostępne.",
+  "n.noRaw12": "ProRAW jest dostępny tylko w modelach Pro, więc tutaj zapisywane jest zwykłe zdjęcie 24 MP.",
+  "n.noRawAt12": "ProRAW jest dostępny tylko w modelach Pro, więc tutaj zapisywane jest zwykłe zdjęcie 12 MP.",
+  "n.crop35": "Aby uzyskać wygląd obiektywu {mm} mm, lekko przytnij zdjęcie w aplikacji Zdjęcia.",
+  "n.cineIf": "Jeśli w aplikacji Aparat nie ma trybu kinowego, nagrywaj zamiast tego w trybie Wideo w 4K · 30 fps.",
+  "n.slo120": "Jeśli {dev} oferuje w slo-mo tylko 120 fps, użyj tej opcji.",
+  "n.noPro1": "{what}: tylko w modelu iPhone 18 Pro. {dev} ustawia to automatycznie.",
+  "n.noTex": "Tekstura jest tylko w modelach iPhone 18 Pro i iPhone Duo, więc zdjęcia w modelu {dev} powstają bez niej.",
+  "n.oldStyle": "{dev} ma starszą generację stylów fotograficznych, która nie pozwala uzyskać dokładnie takiego wyglądu. Poniższe kroki dają efekt jak najbardziej zbliżony.",
+  "n.bw": "Aby uzyskać czerń i biel, rób zdjęcia w kolorze, a potem w aplikacji Zdjęcia stuknij w Edycja › Filtry i wybierz Mono lub Noir.",
+  "n.12mp": "48 MP nie jest dostępne przy użyciu {why}, więc aparat zapisze to zdjęcie w niższej rozdzielczości.",
+  "n.nightMode": "trybu nocnego",
+  "n.flash": "lampy błyskowej",
+  "n.macro": "trybu makro",
+  "n.and": " i ",
+  "n.live24": "Zdjęcia Live Photo są zapisywane w rozdzielczości do 24 MP. Wyłącz Live, aby uzyskać pełne 48 MP.",
+  "n.nightPortrait": "W modelu {dev} tryb Portret nie ma trybu nocnego. Przy słabym świetle użyj trybu Zdjęcie z trybem nocnym lub dodaj lampę.",
+  "n.ppl": "W modelu {dev} tryb Portret działa tylko z ludźmi, więc tutaj używany jest tryb Zdjęcie przy 2x. Zostaw przestrzeń za tym, co fotografujesz, a tło będzie bardziej miękkie.",
+  "n.noCine": "{dev} nie ma trybu kinowego, więc tutaj nagrywane jest zwykłe wideo w {v}. Aby rozmyć tło, użyj zamiast tego trybu Portret do zdjęć.",
+  "n.cineMax": "Tryb kinowy w modelu {dev} nagrywa maksymalnie w {v}, więc tutaj używane jest {v}.",
+  "n.noSlo4k": "Model {dev} nie ma slo-mo w 4K, więc tutaj nagrywane jest 1080p w 240 fps.",
+  "n.noDual": "{dev} nie ma funkcji Podwójne nagrywanie, więc tutaj nagrywany jest tylko tylny aparat.",
+  "n.noFold": "{dev} nie ma ekranu zewnętrznego, więc nie pokaże Ci kadru, gdy tylne aparaty są zwrócone w Twoją stronę. Wykonaj kroki, oprzyj telefon o coś, w kroku Samowyzwalacz wybierz 10 s zamiast 3 s i wejdź w kadr, albo po prostu użyj przedniego aparatu.",
+  "setup": "Zanim zaczniesz: zrób to raz w aplikacji Ustawienia",
+  "su.raw48": "Ustawienia › Aparat › Formaty: włącz ProRAW i sterowanie rozdzielczością, a jako Domyślny format Pro wybierz ProRAW Max.",
+  "su.raw12": "Ustawienia › Aparat › Formaty: włącz ProRAW i sterowanie rozdzielczością, a jako Domyślny format Pro wybierz ProRAW 12 MP.",
+  "su.heifPro": "Ustawienia › Aparat › Formaty: włącz ProRAW i sterowanie rozdzielczością, a jako Domyślny format Pro wybierz HEIF Max.",
+  "su.heif": "Ustawienia › Aparat › Formaty: włącz Sterowanie rozdzielczością.",
+  "st.lenses": "Ustawienia › Aparat › Aparat Fusion › Dodatkowe obiektywy: włącz 28 mm i 35 mm (przy Trybie zdjęć ustawionym na 24 MP).",
+  "st.lensesMain": "Ustawienia › Aparat › Aparat główny › Dodatkowe obiektywy: włącz 28 mm i 35 mm (przy Trybie zdjęć ustawionym na 24 MP).",
+  "st.grid": "Ustawienia › Aparat: włącz opcje Siatka i Poziomica.",
+  "st.stab": "Ustawienia › Aparat › Nagrywanie wideo: włącz opcję Ulepszona stabilizacja (lekko przycina obraz).",
+  "st.openSelfie": "Otwórz Aparat w trybie Zdjęcie i przełącz na przedni aparat.",
+  "st.openSelfieDuo": "Złóż iPhone Duo i na ekranie zewnętrznym otwórz Aparat, wybierz Zdjęcie i przełącz na przedni aparat.",
+  "st.flip": "Rozłóż iPhone Duo i odwróć go tak, aby tylne aparaty były zwrócone w Twoją stronę, a potem stuknij w Outer Display Options i przenieś widok aparatu na ekran zewnętrzny.",
+  "st.open": "Otwórz Aparat i wybierz tryb {mode}.",
+  "st.centerStage": "W widoku przedniego aparatu stuknij w przycisk Centrowanie i włącz Automatyczne zbliżenie oraz Automatyczny obrót.",
+  "st.tap2": "Stuknij w {lens}.",
+  "st.tapCycle2": "Stukaj w 1x, aż pojawi się {lens}.",
+  "st.macro": "Zbliż się na kilka centymetrów. Jeśli pojawi się ikona kwiatka, pozostaw ją włączoną.",
+  "st.rawOn": "U góry ekranu stuknij w HEIC (lub JPEG), a potem stuknij w RAW. Jeśli go nie widzisz, najpierw wykonaj ustawienie z sekcji „Zanim zaczniesz”.",
+  "st.heifOn": "U góry ekranu stuknij w HEIC (lub JPEG), a potem wybierz 48 MP (HEIF Max). Jeśli go nie widzisz, najpierw wykonaj ustawienie z sekcji „Zanim zaczniesz”.",
+  "st.depth": "Stuknij w Głębia (lub Przysłona) i przeciągnij suwak pod kadrem na {f}.",
+  "st.light": "Przeciągnij pokrętło Oświetlenie portretowe nad przyciskiem migawki na {light}.",
+  "st.tl": "Oprzyj telefon na czymś stabilnym. Przy słabym świetle film poklatkowy sam włącza tryb nocny.",
+  "st.action": "Stuknij w Akcja, aby włączyć Tryb akcji. Nagrywa maksymalnie w 2.8K przy 60 fps.",
+  "st.video": "U góry ekranu stukaj w liczby, aż pokażą {v}.",
+  "st.ctlOpen": "Stuknij w sześć kropek w prawym dolnym rogu (w iOS 26 — w prawym górnym), aby otworzyć Narzędzia aparatu.",
+  "st.ctlOpenDuo": "Stuknij w sześć kropek, aby otworzyć Narzędzia aparatu.",
+  "st.styleIn": "Stuknij w Style i wybierz {style}.",
+  "st.pad": "Stuknij w Dostosuj (jeśli jest), a potem przeciągaj palcem po kwadratowym panelu, aż pokaże Ton {t} i Kolor {c}.",
+  "st.padTone": "Stuknij w Dostosuj (jeśli jest), a potem przeciągaj palcem po kwadratowym panelu, aż pokaże Ton {t}.",
+  "st.padColor": "Stuknij w Dostosuj (jeśli jest), a potem przeciągaj palcem po kwadratowym panelu, aż pokaże Kolor {c}.",
+  "st.palette": "Przeciągnij suwak Paleta pod panelem na {p}.",
+  "st.apIn": "Stuknij w Przysłona obiektywu i wybierz {f}.",
+  "st.shIn": "Stuknij w Czas naświetlania i ustaw go na {v}.",
+  "st.wbIn": "Stuknij w Balans bieli i wybierz {v}.",
+  "st.evSet": "Stuknij w Ekspozycja i przeciągnij suwak na {v}.",
+  "st.timerSet": "Stuknij w Samowyzwalacz i wybierz {v}.",
+  "st.flashOn": "Stuknij w Lampa błyskowa i wybierz Wł.",
+  "st.flashOff": "Stuknij w Lampa błyskowa i wybierz Wył.",
+  "st.liveOn": "Stuknij w Live i wybierz Wł.",
+  "st.liveOff": "Stuknij w Live i wybierz Wył.",
+  "st.ratio": "Stuknij w Proporcje i wybierz {v}.",
+  "st.nightMax": "Gdy u góry pojawi się żółty księżyc (tryb nocny), stuknij w niego i przeciągnij suwak do pozycji Maks. Trzymaj telefon nieruchomo.",
+  "st.nightOff": "Jeśli u góry pojawi się żółty księżyc (tryb nocny), stuknij w niego i przeciągnij suwak do pozycji Wył.",
+  "st.tex": "W Stylach stuknij w Dostosuj i ustaw Teksturę na {v}.",
+  "st.dual": "Stuknij w Podwójne nagrywanie, aby je włączyć; Twoja twarz pojawi się w małym okienku na obrazie.",
+  "st.lock": "Dotknij osoby lub rzeczy, którą fotografujesz, i przytrzymaj, aż pojawi się BLOKADA AE/AF, aby ostrość i jasność się nie zmieniały.",
+  "st.burst": "Przeciągnij przycisk migawki w lewo i przytrzymaj, aby zrobić serię zdjęć.",
+  "st.cineFocus": "Podczas nagrywania stuknij w twarz, aby przenieść na nią ostrość, i stuknij ponownie, aby ją zablokować — wtedy ostrość podąża za tą osobą. Ostrość możesz później zmienić w Zdjęcia › Edycja.",
+  "st.pano": "Naciśnij przycisk migawki i powoli się obracaj, utrzymując strzałkę na linii. Aby zakończyć, ponownie stuknij w przycisk migawki.",
+  "st.sloTrim": "W aplikacji Zdjęcia stuknij w Edycja i przeciągnij pionowe paski pod wideo, aby wybrać, gdzie zaczyna się i kończy spowolniona część.",
+  "st.mix": "Po nagraniu otwórz wideo w aplikacji Zdjęcia, stuknij w Edycja › Miks audio i wybierz {v} (wymaga formatu nagrywania Dźwięk przestrzenny, domyślnego w Ustawieniach › Aparat › Nagrywanie dźwięku).",
+  "st.after": "Potem ustaw Style z powrotem na Standardowy, aby kolejne zdjęcia wyglądały normalnie.",
+  "st.afterPro": "Potem ustaw Style i Teksturę z powrotem na Standardowy, a Balans bieli na Auto, aby kolejne zdjęcia wyglądały normalnie.",
+  "st.afterTex": "Potem ustaw Style i Teksturę z powrotem na Standardowy, aby kolejne zdjęcia wyglądały normalnie.",
+  "st.afterWb": "Potem ustaw Style z powrotem na Standardowy, a Balans bieli na Auto, aby kolejne zdjęcia wyglądały normalnie.",
+  "why": "Dlaczego?",
+  "why.wide": "Szerszy obiektyw zmieści więcej: rozległe widoki, pokoje i grupy.",
+  "why.selfieDuo": "Gdy telefon jest złożony, przednim aparatem jest aparat 12 MP z funkcją Centrowanie na ekranie zewnętrznym. Gdy jest rozłożony, przednim aparatem jest mały aparat pod ekranem wewnętrznym, stworzony do rozmów FaceTime.",
+  "why.tele": "Przybliżenie sprawia, że obiekt jest bliżej, a tło wygląda na większe i bardziej miękkie.",
+  "why.ev": "Ekspozycja rozjaśnia (+) lub przyciemnia (−) całe zdjęcie. Lekkie przyciemnienie sprawia, że jasne niebo i światła nie robią się białe.",
+  "why.evUp": "Ekspozycja rozjaśnia (+) lub przyciemnia (−) całe zdjęcie. Lekkie rozjaśnienie sprawia, że śnieg, mgła i blade sceny wychodzą białe, a nie szare.",
+  "why.timer": "Samowyzwalacz czeka kilka sekund po stuknięciu, więc telefon przestaje się trząść, zanim zrobi zdjęcie.",
+  "why.flashOn": "Lampa błyskowa oświetla twarze przed Tobą i daje jasne, wyraźne zdjęcie jak spontaniczna fotka.",
+  "why.flashOff": "Inaczej lampa może błysnąć sama i spłaszczyć światło oraz nastrój.",
+  "why.live": "Live Photo nagrywa chwilę przed zdjęciem i po nim. W aplikacji Zdjęcia możesz zrobić z niego płynny efekt długiego naświetlania.",
+  "why.liveOff": "Zdjęcia Live Photo są zapisywane w rozdzielczości do 24 MP; po wyłączeniu Live dostajesz pełne 48 MP.",
+  "why.night": "Tryb nocny dłużej zbiera światło. Ustawienie Maks. używa najdłuższego czasu, więc oprzyj telefon o coś stabilnego.",
+  "why.style": "Styl fotograficzny ustala kolory i nastrój zdjęć już w chwili ich robienia.",
+  "why.raw": "RAW zachowuje najwięcej szczegółów i kolorów do późniejszej edycji. Pliki są dużo większe.",
+  "why.max": "HEIF Max zapisuje 48 megapikseli: więcej szczegółów do dużych odbitek i późniejszego kadrowania.",
+  "why.macro": "Makro pozwala ustawić ostrość już z odległości kilku centymetrów.",
+  "why.depth": "Niższa liczba mocniej rozmywa tło; wyższa liczba zostawia ostrą większą jego część.",
+  "why.act": "Tryb akcji wygładza bardzo roztrzęsione wideo, jakby telefon był na stabilizatorze.",
+  "why.lock": "Blokada sprawia, że ostrość i jasność się nie zmieniają, gdy czekasz na właściwy moment.",
+  "why.burst": "Seria to wiele zdjęć na sekundę, więc możesz zachować najostrzejsze.",
+  "sheet.on": "W modelu {dev}",
+  "sheet.how": "Jak to ustawić",
+  "sheet.done": "· gotowe {n} z {total}",
+  "sheet.start": "Wykonaj każdy krok w aplikacji Aparat, a potem zaznacz go tutaj.",
+  "sheet.ready": "Wszystko gotowe: możesz zaczynać.",
+  "sheet.tips": "Wskazówki",
+  "close": "Zamknij",
+  "save": "Zapisz",
+  "saved": "Zapisano",
+  "edit": "Edytuj",
+  "delete": "Usuń",
+  "copy": "Utwórz moją wersję",
+  "share": "Udostępnij",
+  "new": "Nowy przepis",
+  "ed.newName": "Mój przepis",
+  "share.copied": "Skopiowano link",
+  "deleted": "Usunięto „{name}”",
+  "undo": "Cofnij",
+  "added": "Dodano „{name}” do Zapisanych.",
+  "ed.copy": "Moja wersja",
+  "ed.myName": "{name} (moja wersja)",
+  "ed.edit": "Edytuj przepis",
+  "ed.name": "Nazwa",
+  "ed.note": "Notatka",
+  "ed.tips": "Wskazówki, po jednej w wierszu",
+  "ed.needName": "Nadaj przepisowi nazwę.",
+  "ed.tipsLong": "Maksymalnie 20 wskazówek, każda do 300 znaków.",
+  "ed.discard": "Odrzucić zmiany?",
+  "ed.discardBtn": "Odrzuć",
+  "ed.more": "Więcej ustawień",
+  "ed.about": "Te same ustawienia co w aplikacji Aparat w modelu {phone}. To, czego nie ma ten tryb lub Twój telefon, jest ukryte. Przycisk Zapisz zamienia Twoje wybory w kroki.",
+  "f.mode": "Tryb",
+  "f.zoom": "Obiektyw",
+  "f.st": "Styl fotograficzny",
+  "f.tone": "Ton",
+  "f.color": "Kolor",
+  "f.palette": "Paleta",
+  "f.ev": "Ekspozycja",
+  "f.timer": "Samowyzwalacz",
+  "f.flash": "Lampa błyskowa",
+  "f.night": "Tryb nocny",
+  "f.fmt": "Format",
+  "f.ratio": "Proporcje obrazu",
+  "f.depth": "Głębia portretu",
+  "f.light": "Oświetlenie portretowe",
+  "f.video": "Format wideo",
+  "f.ap": "Przysłona",
+  "f.live": "Live Photo",
+  "f.grid": "Siatka i poziomica",
+  "f.macro": "Makro",
+  "f.act": "Tryb akcji",
+  "f.cine": "Format trybu kinowego",
+  "f.slo": "Format slo-mo",
+  "f.stab": "Ulepszona stabilizacja",
+  "f.dual": "Podwójne nagrywanie",
+  "f.mix": "Miks audio",
+  "f.lock": "Blokada AE/AF",
+  "f.burst": "Zdjęcia seryjne",
+  "f.sh": "Czas naświetlania",
+  "f.wb": "Balans bieli",
+  "f.tex": "Tekstura",
+  "o.heif24": "HEIF 24 MP",
+  "o.heif48": "HEIF Max 48 MP",
+  "o.raw12": "ProRAW 12 MP",
+  "o.raw48": "ProRAW Max 48 MP",
+  "o.s": "{n} s",
+  "update": "Nowa wersja gotowa",
+  "reload": "Odśwież"
+ },
+ "recipes": {
+  "plain-daylight": [
+   "Zwykłe światło dnia",
+   "Wierne kolory i światła pod kontrolą.",
+   [
+    "Stuknij w obiekt, a jeśli niebo zrobi się białe, przeciągnij ikonę słońca w dół."
+   ]
+  ],
+  "midday-shadows": [
+   "Cienie w południe",
+   "Głębokie cienie i graficzne kształty w południe.",
+   [
+    "Stuknij w nasłonecznioną część kadru, aby wyszła dobrze, a cienie stały się czarne.",
+    "Poczekaj, aż ktoś wejdzie w plamę światła."
+   ]
+  ],
+  "cloudy-day": [
+   "Pochmurny dzień",
+   "Równe światło, łagodny kontrast, czyste odcienie skóry.",
+   [
+    "Chmury działają jak ogromny softbox, idealny do zdjęć ludzi i zieleni.",
+    "Nie umieszczaj w kadrze jednolitego, białego nieba."
+   ]
+  ],
+  "rain-reflections": [
+   "Odbicia w deszczu",
+   "Kałuże i mokre ulice podwajają kolory.",
+   [
+    "Trzymaj telefon tuż nad kałużą i przechyl go, aby złapać odbicie.",
+    "Przed każdym zdjęciem wycieraj krople z obiektywu.",
+    "Parasole dają jeden mocny kolor, który kotwiczy kadr."
+   ]
+  ],
+  "in-the-fog": [
+   "We mgle",
+   "Lekkie, przestrzenne plany i jeden ciemny obiekt.",
+   [
+    "Mgła może wyjść szara; zwiększ ekspozycję, aż będzie biała.",
+    "Jedno drzewo, osoba lub latarnia wystarczą jako obiekt."
+   ]
+  ],
+  "bright-snow": [
+   "Jasny śnieg",
+   "Biały śnieg, który zostaje biały i zachowuje fakturę.",
+   [
+    "Domyślnie śnieg wychodzi szary; zwiększ ekspozycję, aż będzie biały, ale wciąż z fakturą.",
+    "Zimno szybko rozładowuje baterię, więc trzymaj telefon w wewnętrznej kieszeni."
+   ]
+  ],
+  "ski-action": [
+   "Narty w akcji",
+   "Płynne wideo z ręki w ruchu.",
+   [
+    "Tryb akcji potrzebuje dobrego światła; najlepiej działa w jasne dni.",
+    "Trzymaj telefon obiema rękami blisko klatki piersiowej."
+   ]
+  ],
+  "coastline-blue": [
+   "Błękitne wybrzeże",
+   "Szerokie morze i niebo z wypoziomowanym horyzontem.",
+   [
+    "Włącz Poziomicę i umieść horyzont na linii siatki, a nie pośrodku.",
+    "Umieść skały lub piasek na pierwszym planie, aby dodać głębi ujęciu z szerokiego obiektywu."
+   ]
+  ],
+  "golden-glow": [
+   "Złota poświata",
+   "Ciepły, świecący kontur, ze słońcem za obiektem.",
+   [
+    "Fotografuj w stronę słońca, a potem stuknij w twarz, aby nie wyszła sama sylwetka.",
+    "Sprawdź, czy nie widać smug flary, i przetrzyj obiektyw."
+   ]
+  ],
+  "70s-sunset": [
+   "Zachód z lat 70.",
+   "Nasycone pomarańczowe niebo jak na wyblakłym slajdzie.",
+   [
+    "Ustaw niską ekspozycję, aby słońce było okrągłą tarczą, a niebo głęboko pomarańczowe.",
+    "Pokaż sylwetki ludzi, palm lub łodzi na tle nieba."
+   ]
+  ],
+  "golden-portrait": [
+   "Złoty portret",
+   "Miękko rozmyte tło w ciepłym wieczornym świetle.",
+   [
+    "Ustaw słońce za obiektem, aby uzyskać świetlisty kontur.",
+    "Rozmycie i punkt ostrości możesz później zmienić w aplikacji Zdjęcia.",
+    "Na rozłożonym iPhone Duo stuknij w Outer Display Options, a potem w Duo Preview: fotografowana osoba widzi kadr na ekranie zewnętrznym i może poprawić pozę, zanim zrobisz zdjęcie."
+   ]
+  ],
+  "window-portrait": [
+   "Portret przy oknie",
+   "Klasyczne boczne światło z jednego okna.",
+   [
+    "Obróć twarz o około 45° w stronę okna.",
+    "Wyłącz lampy sufitowe, aby kolory się nie mieszały.",
+    "Na rozłożonym iPhone Duo stuknij w Outer Display Options, a potem w Duo Preview: fotografowana osoba widzi kadr na ekranie zewnętrznym i może poprawić pozę, zanim zrobisz zdjęcie."
+   ]
+  ],
+  "instant-square": [
+   "Kwadratowa natychmiastówka",
+   "Kwadratowy kadr, miękkie cienie, pastelowe kolory.",
+   [
+    "Umieść obiekt pośrodku; kwadratowy kadr lubi symetrię.",
+    "Ton +30 zostawia ciemne partie miękkie i jasne, jak na zdjęciu z aparatu natychmiastowego."
+   ]
+  ],
+  "faded-film-35": [
+   "Wyblakły film 35",
+   "Stonowane kolory i klasyczne spojrzenie 35 mm na ulicę.",
+   [
+    "35 mm to klasyczna ogniskowa analogowej fotografii ulicznej.",
+    "Fotografuj z wysokości pasa, aby łapać spontaniczne chwile."
+   ]
+  ],
+  "disposable-flash": [
+   "Flesz jednorazówki",
+   "Bezpośredni flesz, ciepły odcień, imprezowa fotka z lat 90.",
+   [
+    "Trzymaj się w odległości 2–3 m; światło lampy szybko słabnie.",
+    "Ostre cienie są częścią stylu, więc ustaw ludzi blisko ściany."
+   ]
+  ],
+  "noir-rain": [
+   "Deszcz noir",
+   "Kontrastowa czerń i biel pod latarniami.",
+   [
+    "Znajdź latarnię za deszczem, aby krople świeciły.",
+    "Sylwetki i parasole dobrze wyglądają w monochromie."
+   ]
+  ],
+  "blue-hour-skyline": [
+   "Miasto w niebieskiej godzinie",
+   "Światła miasta w równowadze z głęboko niebieskim niebem.",
+   [
+    "Fotografuj 10–25 minut po zachodzie słońca, gdy niebo dorównuje światłom.",
+    "Oprzyj telefon na barierce lub statywie; samowyzwalacz 3 s eliminuje drgania."
+   ]
+  ],
+  "night-street": [
+   "Nocna ulica",
+   "Nocne zdjęcia z ręki z głęboką, czystą czernią.",
+   [
+    "Oprzyj łokcie o tułów i nie ruszaj się, dopóki tryb nocny nie skończy.",
+    "Zmniejsz ekspozycję, aby neony się nie prześwietliły."
+   ]
+  ],
+  "neon-signs": [
+   "Neony",
+   "Neony z przybliżeniem.",
+   [
+    "Zbierz kilka szyldów w jednym kadrze, cofając się i przybliżając."
+   ]
+  ],
+  "starry-sky": [
+   "Gwiaździste niebo",
+   "Długa ekspozycja w trybie nocnym dla gwiazd.",
+   [
+    "Użyj statywu; najdłuższe czasy trybu nocnego (do 30 s) pojawiają się tylko wtedy, gdy telefon jest idealnie nieruchomy.",
+    "Oddal się od świateł miasta i unikaj nocy z jasnym księżycem.",
+    "Dodaj pierwszy plan, np. drzewo lub skałę, aby pokazać skalę.",
+    "Nie masz statywu? Rozłożony do połowy iPhone Duo postaw na murku lub skale: sam będzie stał nieruchomo."
+   ],
+   "mleczna konstelacje gwiazdozbiór perseidy"
+  ],
+  "moonlit-snow": [
+   "Śnieg w blasku księżyca",
+   "Ciche, niebieskie nocne sceny nad świeżym śniegiem.",
+   [
+    "Śnieg odbija światło księżyca, więc tryb nocny potrzebuje mniej czasu niż zwykle.",
+    "Padający śnieg blisko obiektywu wychodzi jako rozmazane plamy; osłoń go dłonią.",
+    "Oprzyj telefon na czymś stabilnym; najdłuższe czasy trybu nocnego pojawiają się tylko wtedy, gdy jest nieruchomy.",
+    "Rozłożony do połowy iPhone Duo sam stoi na murku lub dachu samochodu."
+   ]
+  ],
+  "cozy-cabin": [
+   "Przytulna chatka",
+   "Ciepłe lampy, świece i lampki we wnętrzu.",
+   [
+    "Nie włączaj lampy błyskowej, aby zachować ciepłe światło.",
+    "Umieść w kadrze lampę lub świecę jako źródło światła."
+   ]
+  ],
+  "cafe-table": [
+   "Stolik w kawiarni",
+   "Jasne, apetyczne jedzenie i napoje.",
+   [
+    "Usiądź przy oknie i fotografuj ze światłem padającym z boku.",
+    "2x z góry pozwala uniknąć wygiętych krawędzi szerokiego obiektywu.",
+    "Podejdź bliżej do latte art; na obsługiwanych telefonach włączy się Makro."
+   ]
+  ],
+  "concert-lights": [
+   "Światła koncertu",
+   "Ostrzy wykonawcy w kolorowym świetle scenicznym.",
+   [
+    "Jasne światła sceniczne mogą sprawić, że twarze wyjdą białe; zmniejszaj ekspozycję, aż będzie je dobrze widać.",
+    "Dotknij wykonawcy i przytrzymaj, aby zablokować ostrość i ekspozycję.",
+    "Przeciągnij przycisk migawki w lewo i przytrzymaj, aby zrobić serię zdjęć."
+   ]
+  ],
+  "forest-macro": [
+   "Makro w lesie",
+   "Mech, rosa i detale liści z bliska.",
+   [
+    "Fotografuj tuż po deszczu, aby uchwycić krople na liściach."
+   ]
+  ],
+  "garden-flowers": [
+   "Kwiaty w ogrodzie",
+   "Nasycone kolory płatków na miękkim tle.",
+   [
+    "Fotografuj rano lub w pochmurny dzień: miękkie światło zachowuje nasycone kolory płatków.",
+    "Zejdź na wysokość kwiatu i zostaw tło daleko za nim.",
+    "Stuknij w kwiat, aby ustawić ostrość.",
+    "Do pojedynczego kwiatu z bardzo bliska użyj raczej przepisu Makro w lesie."
+   ]
+  ],
+  "silky-water": [
+   "Jedwabista woda",
+   "Gładko płynąca woda ze zdjęcia Live Photo.",
+   [
+    "Trzymaj telefon nieruchomo przez całe Live Photo.",
+    "W aplikacji Zdjęcia otwórz zdjęcie, stuknij w LIVE i wybierz Długa ekspozycja."
+   ]
+  ],
+  "faraway-hills": [
+   "Dalekie wzgórza",
+   "Dalekie wzgórza i wydmy przybliżone tak, że wyglądają jak warstwy.",
+   [
+    "Przybliżenie sprawia, że dalekie grzbiety wydają się blisko siebie, ułożone warstwami.",
+    "Niskie boczne światło wydobywa zmarszczki na piasku i śniegu."
+   ]
+  ],
+  "postcard-1975": [
+   "Pocztówka 1975",
+   "Słoneczne, nasycone wakacyjne kolory.",
+   [
+    "Miej słońce za plecami, aby niebo było niebieskie.",
+    "Umieść zabytek dokładnie pośrodku, jak na pocztówce."
+   ]
+  ],
+  "sunrise-pano": [
+   "Panorama o świcie",
+   "Szeroki widok gór lub morza w pierwszym świetle dnia.",
+   [
+    "Stuknij w strzałkę, aby obracać się w drugą stronę."
+   ]
+  ],
+  "group-selfie": [
+   "Grupowe selfie",
+   "Wszyscy w kadrze z przedniego aparatu.",
+   [
+    "Centrowanie poszerza kadr i może przełączyć na poziom, gdy trzymasz telefon pionowo.",
+    "Stańcie twarzą do światła, a nie z oknem za plecami.",
+    "Jeśli masz iPhone Duo, rozłóż go i odwróć, a potem stuknij w Outer Display Options i przenieś widok aparatu na ekran zewnętrzny: selfie zrobią tylne aparaty, a kadr zobaczysz właśnie tam.",
+    "Jeśli masz iPhone Duo, odłóż go albo trzymaj zupełnie nieruchomo i stuknij w Smart Take (jeśli przycisku nie widać, otwórz Narzędzia aparatu i stuknij w niego tam): sam robi zdjęcia za każdym razem, gdy wszyscy ustawią się do zdjęcia; stuknij w przycisk ponownie, aby zakończyć."
+   ]
+  ],
+  "back-camera-selfie": [
+   "Selfie z tylnego aparatu",
+   "Ostrzejsze selfie z tylnych aparatów, z kadrem na ekranie zewnętrznym.",
+   [
+    "Na ekranie zewnętrznym zobaczysz kadr i przycisk migawki.",
+    "Trzymaj go w wyciągniętej ręce, na wysokości oczu lub trochę wyżej; 0.5x zmieści w kadrze Ciebie i miejsce za Tobą.",
+    "Tylne aparaty widzą więcej szczegółów niż przedni aparat, więc to selfie warto zachować."
+   ],
+   "selfie tylny główny składany składak zewnętrzny ekran duo"
+  ],
+  "rainy-window": [
+   "Deszczowe okno",
+   "Miękkie światła miasta przez krople na szybie.",
+   [
+    "Stuknij w kroplę na szybie, aby ustawić na niej ostrość; światła w tle zmienią się w miękkie kółka.",
+    "Wyłącz światło w pokoju, aby uniknąć odbić."
+   ]
+  ],
+  "fireworks": [
+   "Fajerwerki",
+   "Ostre wybuchy lub smugi światła ze zdjęcia Live Photo.",
+   [
+    "Dotknij miejsca, w którym rozbłyskują fajerwerki, i przytrzymaj, aby zablokować ostrość i ekspozycję.",
+    "Aby uzyskać smugi, otwórz zdjęcie w aplikacji Zdjęcia, stuknij w LIVE i wybierz Długa ekspozycja."
+   ],
+   "sylwester rok petardy ognie +nowyrok"
+  ],
+  "northern-lights": [
+   "Zorza polarna",
+   "Zorza nad ciemnym krajobrazem, ze statywu.",
+   [
+    "Użyj statywu lub oprzyj telefon na czymś stabilnym; najdłuższe czasy trybu nocnego pojawiają się tylko wtedy, gdy jest nieruchomy.",
+    "Jeśli zorza szybko się porusza, wybierz krótszy czas trybu nocnego, aby zachować jej kształty.",
+    "Umieść w kadrze drzewo, chatkę lub grzbiet, aby pokazać skalę.",
+    "Nie masz statywu? Rozłożony do połowy iPhone Duo postaw na murku lub skale: sam będzie stał nieruchomo."
+   ],
+   "aurora borealis islandia norwegia laponia"
+  ],
+  "sunset-silhouette": [
+   "Sylwetka o zachodzie",
+   "Ciemne kształty na tle płonącego nieba.",
+   [
+    "Stuknij w najjaśniejszą część nieba, a potem zmniejszaj ekspozycję, aż kolor nieba będzie nasycony.",
+    "Zostaw odstęp między rękami a tułowiem, aby kontur był czytelny."
+   ]
+  ],
+  "pet-portrait": [
+   "Portret pupila",
+   "Miękkie tło dla psów i kotów, na wysokości ich oczu.",
+   [
+    "Zejdź do poziomu oczu swojego pupila.",
+    "Trzymaj smakołyk tuż nad obiektywem, aby nawiązać kontakt wzrokowy.",
+    "Tryb Portret rozpoznaje psy i koty, a także ludzi.",
+    "Na rozłożonym iPhone Duo stuknij w Outer Display Options, a potem w Kid Cue: na ekranie zewnętrznym odtwarza się animacja, dzięki czemu dzieci i zwierzęta patrzą w aparat."
+   ]
+  ],
+  "architecture-lines": [
+   "Linie architektury",
+   "Proste piony i powtarzające się kształty.",
+   [
+    "Obserwuj Poziomicę i trzymaj telefon pionowo, aby budynki się nie przechylały.",
+    "Fotografuj na wprost i wypełnij kadr jednym powtarzającym się wzorem."
+   ]
+  ],
+  "cinematic-walk": [
+   "Kinowy spacer",
+   "Płynne wideo 24 fps z filmowym klimatem.",
+   [
+    "Idź powoli i trzymaj łokcie przy ciele, aby nagranie było płynniejsze.",
+    "Dotknij obiektu i przytrzymaj, aby zablokować ostrość i ekspozycję, tak by jasność nie skakała."
+   ]
+  ],
+  "streetlight-glow": [
+   "Blask latarni",
+   "Ciepły blask latarni w stylu epoki filmu.",
+   [
+    "Fotografuj wzdłuż ulicy z rzędem latarni, aby uzyskać głębię.",
+    "Styl Ciepły i pomarańczowe latarnie dają kolor dawnych lamp ulicznych."
+   ]
+  ],
+  "pink-peaks-at-sunset": [
+   "Różowe szczyty o zachodzie",
+   "Różowe światło na szczytach tuż po zachodzie słońca.",
+   [
+    "Obserwuj szczyty w pierwszych minutach po zachodzie słońca, gdy poświata staje się różowa.",
+    "Zmniejsz ekspozycję, aby poświata zachowała kolor; oprzyj telefon na czymś stabilnym."
+   ]
+  ],
+  "ski-trip-84": [
+   "Wyjazd na narty ’84",
+   "Wyblakłe, ciepłe zdjęcia ze śniegu jak ze starego albumu.",
+   [
+    "Zwiększ ekspozycję, aby śnieg pozostał biały mimo wyblakłego wyglądu.",
+    "Jaskrawe stroje narciarskie wyróżniają się na tle stonowanych kolorów."
+   ]
+  ],
+  "desert-midday": [
+   "Pustynia w południe",
+   "Ostre cienie i proste kształty w mocnym słońcu.",
+   [
+    "Szukaj jednego kształtu i jego cienia; południowe światło nadaje obu graficzny charakter.",
+    "Między zdjęciami chroń telefon przed bezpośrednim słońcem, aby się nie przegrzał."
+   ]
+  ],
+  "campfire": [
+   "Ognisko",
+   "Twarze i płomienie oświetlone tylko ogniem.",
+   [
+    "Zmniejsz ekspozycję, aby płomienie zachowały kształt.",
+    "Najlepiej wyglądają twarze oświetlone ogniem z boku; poproś ludzi, by się nie ruszali."
+   ],
+   "ogień kiełbaski pianki biwak kemping sobótka"
+  ],
+  "snowfall-blue": [
+   "Niebieska śnieżyca",
+   "Padający śnieg lśniący w świetle latarni.",
+   [
+    "Stań tak, aby latarnia była za padającym śniegiem; płatki będą migotać.",
+    "Nie włączaj lampy błyskowej, chyba że chcesz, by płatki świeciły jak białe kropki."
+   ]
+  ],
+  "film-portrait": [
+   "Portret na kliszy",
+   "Ciepły, miękki portret z łagodnymi cieniami.",
+   [
+    "Ustaw nisko stojące słońce za obiektem, aby uzyskać ciepły kontur.",
+    "Ton +30 zostawia ciemne partie miękkie i jasne, jak na starej odbitce."
+   ]
+  ],
+  "playground-burst": [
+   "Seria na placu zabaw",
+   "Ostre klatki dzieci w połowie skoku.",
+   [
+    "Samo przytrzymanie migawki nagrywa wideo; przeciągnij ją w lewo, aby zrobić serię, a potem wybierz najlepszą klatkę w aplikacji Zdjęcia.",
+    "Na rozłożonym iPhone Duo stuknij w Outer Display Options, a potem w Kid Cue: na ekranie zewnętrznym odtwarza się animacja, dzięki czemu dzieci i zwierzęta patrzą w aparat."
+   ]
+  ],
+  "bedtime-story": [
+   "Bajka na dobranoc",
+   "Miękkie światło lampy na czytającym dziecku, bez lampy błyskowej.",
+   [
+    "Nie włączaj lampy błyskowej i wyłącz tryb nocny, jeśli księżyc zrobi się żółty: długa ekspozycja nocna rozmazuje ruszające się dziecko i wyłącza Live Photo.",
+    "Live Photo uchwyci chwilę przed i po, co pomaga przy wiercących się czytelnikach."
+   ]
+  ],
+  "birthday-candles": [
+   "Urodzinowe świeczki",
+   "Twarze oświetlone przez tort, świeczki wciąż płoną.",
+   [
+    "Zrób serię zdjęć w sekundzie przed zdmuchnięciem."
+   ],
+   "impreza przyjęcie urodzinki zdmuchnąć osiemnastka"
+  ],
+  "things-on-a-table": [
+   "Rzeczy na stole",
+   "Przedmioty dokładnie z góry w świetle z okna.",
+   [
+    "Stań nad stołem; gdy telefon jest poziomo, dwa krzyżyki się połączą.",
+    "Ułóż przedmioty na gładkiej powierzchni i zostaw między nimi trochę miejsca."
+   ]
+  ],
+  "listing-photo": [
+   "Zdjęcie do ogłoszenia",
+   "Czyste, uczciwe zdjęcia produktów do sprzedaży w sieci.",
+   [
+    "Cofnij się o krok i użyj 2x, aby uniknąć rozciągnięcia szerokokątnego.",
+    "Światło dzienne z okna daje wierniejsze kolory niż lampy sufitowe.",
+    "Sfotografuj każdą stronę i każdą wadę; to buduje zaufanie kupujących."
+   ]
+  ],
+  "jewelry-macro": [
+   "Makro biżuterii",
+   "Drobne detale z rozpłyniętym tłem.",
+   [
+    "Oprzyj telefon na książce, aby był nieruchomy; samowyzwalacz 3 s eliminuje drgania od stuknięcia.",
+    "Zostań przy 1x; telefony z makro same przełączają się na aparat ultraszerokokątny. Przesuwaj przedmiot, a nie telefon, aż pojawi się ikona kwiatka."
+   ]
+  ],
+  "dog-run": [
+   "Pies w biegu",
+   "Biegnący pies, ostry i nierozmazany.",
+   [
+    "Kucnij nisko i pozwól psu biec w Twoją stronę.",
+    "Jasne światło dzienne daje krótki czas naświetlania, który zamraża ruch; seria daje wiele klatek do wyboru najostrzejszej."
+   ],
+   "piesek psiak wybieg frisbee aport"
+  ],
+  "cat-by-the-window": [
+   "Kot przy oknie",
+   "Miękkie boczne światło i ostre wąsy.",
+   [
+    "Tryb Portret rozpoznaje nie tylko ludzi, ale też koty.",
+    "Stuknij w oko kota, aby ustawić na nim ostrość.",
+    "Boczne światło z okna podkreśla fakturę futra.",
+    "Na rozłożonym iPhone Duo stuknij w Outer Display Options, a potem w Kid Cue: na ekranie zewnętrznym odtwarza się animacja, dzięki czemu dzieci i zwierzęta patrzą w aparat."
+   ]
+  ],
+  "restaurant-plate": [
+   "Talerz w restauracji",
+   "Apetyczne dania w ciepłym świetle restauracyjnych lamp.",
+   [
+    "Miski fotografuj pod kątem 45°, a płaskie dania z góry."
+   ]
+  ],
+  "street-food-clip": [
+   "Klip z ulicznym jedzeniem",
+   "Krótkie, stabilne ujęcia przygotowywania jedzenia.",
+   [
+    "Trzymaj telefon obiema rękami i ruszaj się powoli; Ulepszona stabilizacja wygładzi resztę.",
+    "Zablokuj ostrość i ekspozycję na jedzeniu, aby jasność nie skakała, gdy poruszają się ręce."
+   ]
+  ],
+  "sidelines": [
+   "Przy linii bocznej",
+   "Zawodnicy i akcja z brzegu boiska.",
+   [
+    "Stuknij raz w zawodnika, aby aparat ustawił pod niego ekspozycję, a potem przytrzymaj serię; nie blokuj ostrości, bo zawodnicy się ruszają."
+   ]
+  ],
+  "skate-slow-mo": [
+   "Deskorolka w slo-mo",
+   "Trik rozciągnięty do 240 klatek na sekundę.",
+   [
+    "Slo-mo potrzebuje mocnego światła; nagrywaj w dzień lub pod mocnymi lampami.",
+    "Zacznij nagrywać przed trikiem i przytnij spowolnioną część do lądowania."
+   ]
+  ],
+  "room-for-rent": [
+   "Pokój do wynajęcia",
+   "Jasne, proste wnętrza do ogłoszeń.",
+   [
+    "Fotografuj z rogu na wysokości klatki piersiowej, trzymając telefon pionowo; wyrównuj framugi drzwi z siatką, aż linia poziomicy zmieni kolor na żółty.",
+    "Odsłoń zasłony i włącz wszystkie lampy.",
+    "Korekcja obiektywu prostuje krawędzie z szerokiego kąta."
+   ]
+  ],
+  "museum-hall": [
+   "Sala muzealna",
+   "Okazałe wnętrza w słabym, mieszanym świetle.",
+   [
+    "Stój nieruchomo i pozwól trybowi nocnemu skończyć; muzea rzadko pozwalają na statywy lub lampę błyskową.",
+    "Wykadruj symetryczną salę centralnie i pozwól, by sufit wypełnił górę kadru."
+   ]
+  ],
+  "texture-macro": [
+   "Makro faktur",
+   "Kora, tkanina, rdza i kamień z bliska.",
+   [
+    "Światło z boku wydobywa fakturę; obchodź obiekt, aż pojawią się cienie.",
+    "Trzymaj telefon równolegle do powierzchni, aby cały obszar był ostry."
+   ]
+  ],
+  "travel-dual-capture": [
+   "Podróż z dwóch stron",
+   "Ty i widok w jednym klipie.",
+   [
+    "Redukcja szumu wiatru ma największe znaczenie na wybrzeżach i grzbietach górskich."
+   ]
+  ],
+  "waterfall-time-lapse": [
+   "Wodospad poklatkowo",
+   "Chmury i woda przyspieszone w ciągu kilku minut.",
+   [
+    "Oprzyj telefon na skale lub statywie i nagrywaj przez trzy do pięciu minut.",
+    "Umieść w kadrze nieruchomy pierwszy plan (skały, drzewo), aby ruch wody i chmur kontrastował z czymś stałym.",
+    "Rozłożony do połowy iPhone Duo postaw na skale lub murku: przy nagrywaniu poklatkowym kadr nie drgnie nawet bez statywu."
+   ]
+  ],
+  "cinematic-portrait": [
+   "Kinowy portret",
+   "Wideo w filmowym stylu z rozmytym tłem.",
+   [
+    "24 fps to liczba klatek kina; poruszaj się powoli, aby do niej pasować.",
+    "Zostaw kilka metrów między obiektem a tłem; rozmycie trybu kinowego wygląda najnaturalniej przy rzeczywistej odległości za osobą.",
+    "Miks audio Kinowy wysuwa głosy na pierwszy plan i wycisza tło."
+   ]
+  ],
+  "light-trails": [
+   "Smugi świateł",
+   "Światła samochodów rysujące linie na nocnej ulicy.",
+   [
+    "Trzymaj telefon nieruchomo przez całe Live Photo.",
+    "Aby uzyskać smugi, otwórz zdjęcie w aplikacji Zdjęcia, stuknij w LIVE i wybierz Długa ekspozycja.",
+    "Stań na moście lub na rogu, gdzie ruch płynie w Twoją stronę."
+   ]
+  ],
+  "studio-headshot": [
+   "Portret studyjny",
+   "Czysty, równy portret w świetle jednej lampy.",
+   [
+    "Ustaw lampę pod kątem 45° do twarzy i nieco powyżej linii oczu.",
+    "Żarówka o barwie dziennej albo światło lampy odbite od białej ściany sprawi, że skóra nie zrobi się pomarańczowa.",
+    "Na rozłożonym iPhone Duo stuknij w Outer Display Options, a potem w Duo Preview: fotografowana osoba widzi kadr na ekranie zewnętrznym i może poprawić pozę, zanim zrobisz zdjęcie."
+   ]
+  ],
+  "panning-blur": [
+   "Panoramowanie w ruchu",
+   "Ostry rowerzysta na tle rozmytym w smugi.",
+   [
+    "Stań z boku ścieżki i obracaj całą górną częścią ciała razem z rowerzystą przed serią, w jej trakcie i po niej.",
+    "Ruchliwe, kolorowe tło, np. witryny sklepów albo żywopłot, daje najlepsze smugi, więc nie łap w kadr jasnego nieba.",
+    "Fotografuj w cieniu albo gdy słońce schowa się za budynkami, bo bezpośrednie słońce sprawia, że zdjęcia wychodzą za jasne, i skończ o zmierzchu, gdy robią się ziarniste."
+   ]
+  ],
+  "no-blur-living-room": [
+   "Salon bez rozmycia",
+   "Biegające po domu dzieci i zwierzaki, bez rozmazanych zdjęć.",
+   [
+    "Włącz wszystkie lampy i odsłoń zasłony, bo przy krótkim czasie naświetlania ciemny pokój wychodzi ziarnisty.",
+    "Łap je, gdy biegną w Twoją stronę, a nie w poprzek pokoju; wtedy jest mniej ruchu do zamrożenia.",
+    "Jeśli przy lampach LED na zdjęciu pojawią się pasy, ustaw nieco dłuższy Czas naświetlania, aż znikną."
+   ]
+  ],
+  "tungsten-blue-night": [
+   "Niebieska noc jak z filmu",
+   "Chłodne, filmowe błękity i miękko świecące światła.",
+   [
+    "Wyjdź w ciągu pół godziny po zachodzie słońca, gdy niebo jest najgłębiej niebieskie, i znajdź ulicę, na której mieszają się witryny, szyldy i latarnie.",
+    "Twarze robią się w tym świetle niebieskie, więc pokazuj ludzi jako małe postacie w kadrze albo ciemne sylwetki."
+   ]
+  ],
+  "cinematic-chase": [
+   "Kinowy berek",
+   "Płynne wideo 60 fps z bawiącymi się dziećmi i rozmytym tłem.",
+   [
+    "Kucnij na wysokość dzieci, pozwól im biec w poprzek przed Tobą lub w Twoją stronę, a nie od Ciebie, i obracaj się za nimi, zamiast biec obok.",
+    "Nagrywaj na zewnątrz w świetle dziennym; tryb kinowy potrzebuje dużo światła, a przy wyższej liczbie klatek na sekundę każda klatka dostaje go mniej, więc w domu nagranie może wyglądać ziarniście."
+   ]
+  ],
+  "summer-film-roll": [
+   "Letnia klisza",
+   "Ciepłe zdjęcia z wakacji, jak z kliszy.",
+   [
+    "Cofnij się, aby przyjaciele zajmowali mniej więcej pół kadru, a wokół nich była plaża albo ulica.",
+    "Tekstura jest dodawana po zrobieniu zdjęcia i nie widać jej wcześniej na ekranie, więc otwórz pierwsze zdjęcie i powiększ je, aby sprawdzić, czy Ci się podoba."
+   ]
+  ],
+  "moon-up-close": [
+   "Księżyc z bliska",
+   "Morza i największe kratery Księżyca zamiast białej plamy.",
+   [
+    "Półksiężyc o zmierzchu jest już wysoko na niebie i pokazuje najwięcej kraterów wzdłuż granicy cienia; w pełni Księżyc wygląda płasko.",
+    "Oprzyj telefon na murku, płocie albo dachu samochodu, bo przy takim przybliżeniu najmniejsze drgnięcie rozmywa kratery.",
+    "Jeśli po zablokowaniu Księżyc nadal jest białą tarczą, przeciągnij ikonę słońca obok żółtej ramki w dół, aż pokażą się jego szare morza."
+   ],
+   "pełnia superksiężyc półksiężyc sierp"
+  ],
+  "garden-birds": [
+   "Ptaki w ogrodzie",
+   "Ptaki w ogrodzie z bliska, bez płoszenia ich.",
+   [
+    "Usiądź spokojnie około 3 m od karmnika lub poidełka rano, gdy ptaki najwięcej jedzą; szybko przestaną zwracać na Ciebie uwagę.",
+    "Zablokuj ostrość na pustej żerdce, zanim ptak usiądzie, a nie na ptaku, aby seria była ostra od razu, gdy jakiś przyleci.",
+    "Czekając, oprzyj łokcie lub telefon o stół, płot albo kolano, bo przy takim przybliżeniu nawet małe drgnięcie przesuwa żerdkę poza kadr."
+   ],
+   "ptaszki karmnik sikorka wróbel rudzik gil"
+  ],
+  "school-play-from-your-seat": [
+   "Szkolne przedstawienie z widowni",
+   "Stabilne, wyraźne wideo z Twoim dzieckiem na scenie.",
+   [
+    "Wybierz miejsce w przedniej połowie sali z dobrym widokiem między głowami.",
+    "Przyciśnij łokcie do ciała, trzymaj telefon na wysokości klatki piersiowej i przyciemnij ekran, dzięki temu wideo będzie stabilne, a Ty nie będziesz przeszkadzać osobom z tyłu.",
+    "Gdy przed kolejną sceną zmienią się światła, znowu dotknij dziecka na ekranie i przytrzymaj, aby jasność pasowała do nowego światła."
+   ],
+   "jasełka akademia przedszkole teatrzyk"
+  ],
+  "tower-details": [
+   "Detale na wysokości",
+   "Zegary, posągi i zdobienia wysoko na budynkach.",
+   [
+    "Przejdź na drugą stronę placu i fotografuj z większej odległości, aby widzieć twarz posągu, a nie jego podbródek od spodu.",
+    "Niskie poranne lub popołudniowe słońce z boku wydobywa rzeźbienia w kamieniu; słońce prosto zza pleców je spłaszcza.",
+    "Stuknij w detal, a nie w niebo, aby jasne niebo za nim go nie przyciemniło."
+   ]
+  ],
+  "storm-clouds-raw": [
+   "Burzowe chmury w RAW",
+   "Ciemne, szczegółowe chmury burzowe, które dopracujesz później.",
+   [
+    "Fotografuj, gdy burza nadciąga albo się rozchodzi, a słońce oświetla ziemię pod ciemnymi chmurami.",
+    "Później w aplikacji Zdjęcia stuknij w Edycja i zmniejsz Podświetlenia; plik RAW odzyska szczegóły chmur, które zwykłe zdjęcie by straciło.",
+    "Przy pierwszym grzmocie schowaj się w budynku; piorun może uderzyć daleko przed deszczem."
+   ]
+  ],
+  "graduation-cap-toss": [
+   "Birety w górę",
+   "Nagraj to z dźwiękiem, a najlepszą sekundę spowolnij później.",
+   [
+    "Zostań przy 1x, trzymaj telefon poziomo i cofaj się, aż grupa i niebo nad nią zmieszczą się w kadrze, bo 0.5x nie nagrywa w 120 fps.",
+    "Jeśli aplikacja Aparat była zamknięta, przed odliczaniem sprawdź, czy nadal pokazuje 120, i nagrywaj, aż wszystkie birety wylądują.",
+    "Potem w aplikacji Zdjęcia stuknij w Edycja, a następnie w przycisk Szybkość odtwarzania, wybierz wolniejsze tempo i przeciągnij paski pod klipem tak, aby zwolniony był tylko rzut."
+   ],
+   "absolutorium dyplom ukończenie absolwenci"
+  ],
+  "crashing-waves-slo-mo": [
+   "Fale na skałach w slo-mo",
+   "Bryzgi fal rozbijających się o skały, spowolnione w ostrym 4K.",
+   [
+    "Stań daleko od krawędzi i nigdy nie odwracaj się plecami do morza.",
+    "Fale przychodzą seriami, więc najpierw wykadruj skałę i zacznij nagrywać, gdy narasta duża fala.",
+    "Gdy nisko stojące słońce jest za falami, bryzgi skrzą się jak brokat."
+   ]
+  ],
+  "fairy-light-portrait": [
+   "Portret z lampkami",
+   "Twarz oświetlona lampą, a lampki w tle rozmyte w kropki.",
+   [
+    "Ustaw osobę dwa lub trzy metry przed lampkami; im dalej za nią są, tym większe kropki.",
+    "Niech witryna sklepu lub lampa oświetla twarz z boku, aby była jasna i ostra.",
+    "Poproś osobę, by przy każdym zdjęciu się nie ruszała, bo przy słabym świetle nawet mały ruch rozmywa twarz."
+   ]
+  ],
+  "home-life-in-black-white": [
+   "Dom w czerni i bieli",
+   "Spontaniczne rodzinne chwile z całym pokojem wokół.",
+   [
+    "Stań kilka kroków dalej, aby osoba zajmowała około jednej trzeciej kadru, a resztę opowiadało wnętrze.",
+    "Poczekaj na prawdziwą chwilę, np. mieszanie w garnku czy przewracanie strony, zamiast prosić o pozowanie.",
+    "Boczne światło z okna nadaje czerni i bieli głębię, więc wyłącz lampy sufitowe."
+   ]
+  ],
+  "friend-at-the-landmark": [
+   "Przyjaciel przy zabytku",
+   "Przyjaciel na tle słynnego zabytku, wszystko wyraźnie widoczne.",
+   [
+    "Cofnij się o cztery, pięć kroków, aby przyjaciel był widoczny od stóp do głów, a zabytek za nim.",
+    "Przesuń się w bok, aż zabytek znajdzie się obok głowy, a nie będzie z niej wyrastał.",
+    "Miej słońce z boku, aby oba plany były oświetlone, nikt nie mrużył oczu, a Twój cień nie wchodził w kadr."
+   ]
+  ],
+  "selfie-with-a-view": [
+   "Selfie z widokiem",
+   "Szerokie, poziome selfie z krajobrazem za Tobą.",
+   [
+    "Stań tak, by słońce świeciło Ci w twarz lub z boku; jeśli świeci zza pleców, twarz będzie ciemna.",
+    "Robiąc zdjęcie w pojedynkę, stuknij w widoku przedniego aparatu w ikonę obrotu, aby uzyskać kadr poziomy, a potem w ikonę strzałek, aby go poszerzyć.",
+    "Robiąc zdjęcie w pojedynkę, obróć telefon na bok, aby uzyskać kadr poziomy, i stuknij w widoku przedniego aparatu w ikonę strzałek, aby go poszerzyć.",
+    "Odsuń się w bok, by głowa nie zasłaniała zabytku.",
+    "Przy barierkach i krawędziach trzymaj telefon pewnie i zamiast stukać w ekran, naciśnij przycisk głośności, aby zrobić zdjęcie."
+   ]
+  ],
+  "gift-opening-reactions": [
+   "Radość z prezentów",
+   "Radość dziecka i Twój uśmiech w jednym klipie.",
+   [
+    "Usiądź naprzeciw dziecka na wysokości jego oczu, krok lub dwa dalej.",
+    "Trzymaj telefon na wysokości klatki piersiowej, aby Twoja twarz pozostała w małym okienku.",
+    "Zacznij nagrywać, zanim papier zostanie zdarty; największe uśmiechy pojawiają się w pierwszych sekundach.",
+    "Usiądź przy oknie lub włącz lampę, aby twarze były oświetlone; w dobrym świetle wideo jest czystsze."
+   ],
+   "rozpakowywanie mikołaj gwiazdka wigilia choinka niespodzianka"
+  ],
+  "first-bike-ride": [
+   "Pierwsza jazda na rowerze",
+   "Stabilne wideo chwiejnej pierwszej jazdy, nagrywane w biegu.",
+   [
+    "Zacznij nagrywać kilka sekund przed ruszeniem, aby nie przegapić pierwszych chwiejnych obrotów pedałów.",
+    "Truchtaj krok przed dzieckiem i nieco z boku, trzymając telefon nisko, na wysokości kierownicy, i kierując go do tyłu, na jego twarz.",
+    "Wybierz otwartą ścieżkę w świetle dziennym, nie pod gęstymi drzewami; jeśli pojawi się komunikat o potrzebie większej ilości światła, przejdź w jaśniejsze miejsce."
+   ],
+   "rowerek biegówka kółka pedałowanie"
+  ],
+  "everyone-at-the-table": [
+   "Wszyscy przy stole",
+   "Cała rodzina przy stole, razem z Tobą.",
+   [
+    "Postaw telefon pionowo i bokiem na półce lub stosie książek na jednym końcu stołu, na wysokości oczu siedzących. Potem naciśnij przycisk migawki i usiądź.",
+    "Poproś wszystkich, by pochylili się w stronę środka stołu, bo twarze przy krawędziach szerokiego zdjęcia wyglądają na rozciągnięte.",
+    "Włącz światło nad stołem i odsuń wysokie butelki lub wazony, które zasłaniają twarze.",
+    "Jeśli masz iPhone Duo, nie musisz go niczym podpierać: rozłóż go do połowy i postaw na jednym końcu stołu.",
+    "Jeśli masz iPhone Duo, odłóż go albo trzymaj zupełnie nieruchomo i stuknij w Smart Take (jeśli przycisku nie widać, otwórz Narzędzia aparatu i stuknij w niego tam): sam robi zdjęcia za każdym razem, gdy wszyscy ustawią się do zdjęcia; stuknij w przycisk ponownie, aby zakończyć."
+   ],
+   "wigilia wieczerza rodzinny niedzielny uczta"
+  ],
+  "snowflake-macro": [
+   "Makro płatków śniegu",
+   "Gwiaździste płatki śniegu złapane na ciemnej rękawiczce.",
+   [
+    "Wyjdź w dzień z porządnym mrozem i łap płatki na ciemną wełnianą rękawiczkę, która poleżała kilka minut na zewnątrz, aby nie topniały od razu.",
+    "Ustaw styl i ekspozycję, zanim złapiesz płatek, potem zbliż się i zrób zdjęcie w ciągu kilku sekund, oddychając w bok.",
+    "Z tak bliska głębia ostrości jest cienka jak papier, więc stuknij w płatek na ekranie i zrób kilka zdjęć każdego."
+   ],
+   "płatek śnieżynka kryształki szron"
+  ],
+  "tiny-hands-and-toes": [
+   "Małe rączki i stópki",
+   "Paluszki rączek i stópek niemowlęcia z bliska w świetle z okna.",
+   [
+    "Fotografuj, gdy dziecko śpi, przy oknie, z wyłączoną lampą błyskową i lampami sufitowymi.",
+    "Miej okno z boku; z tak bliska telefon zasłoni każde światło padające zza Twoich pleców.",
+    "Z odległości mniej więcej szerokości dłoni wypełnij kadr jedną stópką albo małą rączką trzymającą palec dorosłego, aby pokazać, jaka jest mała."
+   ],
+   "noworodek bobas nóżki dzidzia"
+  ],
+  "two-generations": [
+   "Dwa pokolenia",
+   "Dziadek lub babcia z wnukiem, obie twarze ostre.",
+   [
+    "Poproś, by przytulili się policzkami lub czołami, tak aby obie twarze były w tej samej odległości od telefonu.",
+    "Obróć ich w stronę okna lub do otwartego cienia; miękkie światło jest łaskawe dla każdego wieku.",
+    "Poproś dziecko, by szepnęło sekret do ucha babci lub dziadka, a śmiech będzie prawdziwy.",
+    "Jeśli masz iPhone Duo, odłóż go albo trzymaj zupełnie nieruchomo i stuknij w Smart Take (jeśli przycisku nie widać, otwórz Narzędzia aparatu i stuknij w niego tam): sam robi zdjęcia za każdym razem, gdy wszyscy ustawią się do zdjęcia; stuknij w przycisk ponownie, aby zakończyć."
+   ],
+   "dziadkowie wnuczka wnuki wnuczek babunia dziadziuś"
+  ],
+  "napping-pet": [
+   "Drzemka pupila",
+   "Śpiący kot lub pies sfotografowany po cichu z odległości kroku.",
+   [
+    "Włącz tryb cichy i upewnij się, że lampa błyskowa jest wyłączona, aby ani dźwięk, ani błysk nie obudził zwierzaka (w niektórych krajach dźwięk migawki jest zawsze słyszalny).",
+    "Kucnij do wysokości legowiska lub poduszki, zamiast fotografować z góry na stojąco.",
+    "Fotografuj dalej, gdy zwierzak się porusza; jeśli przegapisz ziewnięcie, otwórz zdjęcie w aplikacji Zdjęcia, stuknij w Edycja, a potem w Live i ustaw tę klatkę jako zdjęcie kluczowe."
+   ]
+  ],
+  "autumn-leaves": [
+   "Jesienne liście",
+   "Czerwone i złote barwy, które świecą, a nie blakną.",
+   [
+    "Fotografuj liście tak, by słońce było za nimi: podświetlone od tyłu świecą jak witraże.",
+    "Szary dzień też się sprawdzi: miękkie światło zachowuje głęboką czerwień i żółć.",
+    "Wypełnij kadr jednym drzewem lub gałęzią i nie łap w niego białego nieba."
+   ],
+   "jesień klon kasztany kolory"
+  ],
+  "festive-lights": [
+   "Świąteczne światełka",
+   "Sznury lampek, świece i lampiony, które świecą własnymi kolorami.",
+   [
+    "Zostaw jedną lampę zapaloną, aby lampki świeciły, a pokój wokół nich nie zrobił się czarny.",
+    "Zmniejszaj ekspozycję, aż żarówki pokażą swoje kolory zamiast bieli.",
+    "Oprzyj telefon o framugę drzwi lub oparcie krzesła, aby przy słabym świetle był nieruchomy."
+   ],
+   "choinka lampki dekoracje ozdoby iluminacje wigilia diwali chanuka"
+  ],
+  "aquarium": [
+   "Akwarium",
+   "Ryby za szybą, ostre i bez odbić.",
+   [
+    "Trzymaj obiektyw blisko szyby, pod lekkim kątem, aby nie odbijało się w niej pomieszczenie.",
+    "Nie włączaj lampy błyskowej: błysk odbija się od szyby i płoszy ryby.",
+    "Fotografując dziecko, które ogląda ryby, cofnij się i pokaż je jako ciemną sylwetkę na tle rozświetlonego akwarium."
+   ],
+   "ryba rybki meduzy rekiny żółwie zoo oceanarium"
+  ]
+ }
+}

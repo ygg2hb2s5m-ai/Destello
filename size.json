@@ -1,0 +1,45 @@
+{
+ "hash": "4be98786",
+ "files": {
+  "app.html": {
+   "raw": 162504,
+   "gzip": 57045
+  },
+  "icon-180.png": {
+   "raw": 1898,
+   "gzip": 1904
+  },
+  "icon-192.png": {
+   "raw": 1973,
+   "gzip": 1970
+  },
+  "icon-512.png": {
+   "raw": 6296,
+   "gzip": 5778
+  },
+  "index.html": {
+   "raw": 163648,
+   "gzip": 57483
+  },
+  "manifest.webmanifest": {
+   "raw": 510,
+   "gzip": 268
+  },
+  "privacy.html": {
+   "raw": 2797,
+   "gzip": 1330
+  },
+  "sources.html": {
+   "raw": 132530,
+   "gzip": 13495
+  },
+  "support.html": {
+   "raw": 3134,
+   "gzip": 1398
+  },
+  "sw.js": {
+   "raw": 1294,
+   "gzip": 547
+  }
+ }
+}

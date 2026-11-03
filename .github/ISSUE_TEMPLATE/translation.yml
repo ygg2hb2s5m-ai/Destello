@@ -1,0 +1,26 @@
+name: A translation reads wrong
+description: Text in one of the 33 languages is wrong, unclear, cut off or not what iOS calls it.
+title: "Translation ("
+labels: [translation]
+body:
+  - type: input
+    id: language
+    attributes:
+      label: Language
+      placeholder: Deutsch
+    validations:
+      required: true
+  - type: textarea
+    id: where
+    attributes:
+      label: Where it appears, and the text as it is
+      description: The screen or recipe, and the words exactly as shown. A screenshot helps.
+    validations:
+      required: true
+  - type: textarea
+    id: better
+    attributes:
+      label: What it should say
+      description: Use the names iOS uses in that language for its settings and buttons.
+    validations:
+      required: true

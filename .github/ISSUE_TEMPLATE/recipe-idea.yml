@@ -1,0 +1,22 @@
+name: An idea for a recipe
+description: Something you photograph that no recipe covers yet, or a search word that finds nothing.
+title: "Recipe idea: "
+labels: [recipes]
+body:
+  - type: textarea
+    id: subject
+    attributes:
+      label: What you want to photograph, and when
+      placeholder: My grandchildren's school play, indoors in the evening, from my seat.
+    validations:
+      required: true
+  - type: input
+    id: search
+    attributes:
+      label: The words you searched for, if any
+      placeholder: school play
+  - type: input
+    id: phone
+    attributes:
+      label: iPhone model
+      placeholder: iPhone 15

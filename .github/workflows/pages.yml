@@ -1,0 +1,43 @@
+# Publishes the app to GitHub Pages when started by hand (Actions › Deploy app › Run workflow), after Pages is turned
+# on in Settings › Pages (Source: GitHub Actions); a private repository needs a paid plan for Pages. It lints, builds
+# and validates the page first; the full tests run on every push (checks.yml).
+name: Deploy app
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+      - run: npm ci
+      - run: npx eslint .
+      - run: node tools/build.mjs
+      - run: npx html-validate dist/index.html
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: dist
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    concurrency:
+      group: pages
+      cancel-in-progress: true
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/configure-pages@v6
+      - id: deployment
+        uses: actions/deploy-pages@v5

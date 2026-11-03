@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Help with the app
+    url: https://ygg2hb2s5m-ai.github.io/destello/support.html
+    about: Questions about using Destello, and how to reach its developer privately (including security reports).

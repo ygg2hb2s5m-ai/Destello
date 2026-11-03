@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
+  <!-- Destello: "Sun in the D". A blue-hour arch (a geometric D) whose counter is a golden-hour sun. Flat, 2 colours + background. -->
+  <rect width="1024" height="1024" fill="#0b0c0f"/>
+  <!-- D: outer stem x 232, outer bowl r 304 about (520,512); counter r 176. Bowl and bars 128 thick, stem 112 (optical compensation), stem corners r 126. Mark spans x 232..824, y 208..816 (inside the 820 px safe circle). -->
+  <path fill="#3e56d4" fill-rule="evenodd"
+        d="M358 208 H520 A304 304 0 0 1 520 816 H358 A126 126 0 0 1 232 690 V334 A126 126 0 0 1 358 208 Z
+           M520 336 A176 176 0 1 0 520 688 A176 176 0 1 0 520 336 Z"/>
+  <!-- the sun fills the counter; centred 8 px right of the tile centre so the ink balances optically -->
+  <circle cx="520" cy="512" r="176" fill="#e3962b"/>
+</svg>
