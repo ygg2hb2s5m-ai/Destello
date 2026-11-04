@@ -11,12 +11,12 @@ S, SW, SH, B, R, BAR = 3, 402, 874, 11, 55, 59     # px per pt, screen pt, bezel
 FONT = next((d for d in ('/usr/share/fonts/opentype/inter/', '/usr/local/share/fonts/inter/', str(Path.home() / 'Library/Fonts') + '/') if Path(d + 'Inter-SemiBold.otf').exists()), None)
 assert FONT, 'the Inter font is needed: fonts-inter (Linux) or Inter in ~/Library/Fonts (Mac)'
 p = lambda v: round(v * S)
-DARK = {'08-dark'}
+DARK = {'09-dark'}
 CAPTIONS = {'01-phone': 'Asks once: which iPhone?', '02-home': 'What are you shooting? When?',
             '03-mine': 'Made for my iPhone', '04-recipe': 'Save and share at the top',
             '05-steps': 'Steps you tick off, with Why?', '06-now': 'Now: one sentence about the light',
-            '07-editor': 'Make your own version', '08-dark': 'Settings with Text Size',
-            '09-spanish': 'Spanish, following the phone'}
+            '07-editor': 'Make your own version', '08-work': 'Work: your pay, by the second',
+            '09-dark': 'Settings with Text Size', '10-spanish': 'Spanish, following the phone'}
 
 def frame():
     pad = 4; W, H = p(SW + 2 * B + 2 * pad), p(SH + 2 * B); ox = p(pad)
@@ -62,7 +62,7 @@ for f in sorted(RAW.glob('*.png')):
     im = Image.new('RGBA', body.size); im.paste(screen, (sx, sy)); im.alpha_composite(body)
     im.save(OUT / f.name); framed[f.stem] = im
 
-k, gap, top, cap, cols = 0.4, 90, 230, 120, 3
+k, gap, top, cap, cols = 0.4, 90, 230, 120, 5
 pw, ph = round(body.width * k), round(body.height * k)
 rows = -(-len(framed) // cols)
 CW, CH = cols * pw + (cols + 1) * gap, top + rows * (ph + cap + gap)

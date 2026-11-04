@@ -1,6 +1,7 @@
 // Screenshots: drives the built app at iPhone 17 Pro size (402 x 815 pt below the
 // status bar, 3x) through its main screens, then frames them with tools/screens.py.
 // Usage: node tools/screens.mjs   → qa/screens/*.png, media/overview.jpg and media/duo.jpg (the iPhone Duo, closed and open)
+// The Work screen is shown with a London salary, 09:30 to 18:30 with an hour at 13:00, at 17:50.
 import { createRequire } from 'node:module';
 import { execSync } from 'node:child_process';
 import { mkdirSync, rmSync } from 'node:fs';
@@ -31,6 +32,7 @@ await ctx.addInitScript(() => addEventListener('DOMContentLoaded', () => {
   st.textContent = ':root{--dock-b:28px!important}.sb{padding-bottom:58px!important}#form-body{padding-bottom:0!important}';
   document.head.append(st);
 }));
+await ctx.addInitScript(() => localStorage.setItem('sr.work', JSON.stringify({ pay: 3600, per: 'month', cur: 'GBP', start: '09:30', end: '18:30', brk: '13:00', brkMin: 60, days: [1, 2, 3, 4, 5] })));
 const page = await ctx.newPage();
 await page.clock.setFixedTime(new Date('2026-10-12T16:50:00Z')); // 17:50 in London: golden hour
 await page.goto(`http://localhost:${server.address().port}/`);
@@ -65,8 +67,10 @@ await pause();
 await shot('07-editor');
 // Escape asks before an edited form goes: Discard, which goes back to the recipe; close it for Settings, in dark.
 await page.keyboard.press('Escape'); await page.tap('#edit #toast button'); await page.waitForSelector('#sheet[open]'); await page.tap('#sheet [data-close]');
+await page.tap('[data-tab="work"]'); await top(); await page.waitForTimeout(1200);
+await shot('08-work');
 await page.tap('[data-tab="settings"]'); await page.tap('[data-look="dark"]'); await top(); await page.waitForTimeout(500);
-await shot('08-dark');
+await shot('09-dark');
 // Spanish: the app follows the phone's language.
 const es = await browser.newContext({ viewport: { width: 402, height: 815 }, deviceScaleFactor: 3, isMobile: true, hasTouch: true, serviceWorkers: 'block', locale: 'es-ES' });
 await es.addInitScript(() => addEventListener('DOMContentLoaded', () => {
@@ -79,7 +83,7 @@ await esPage.addInitScript(() => localStorage.setItem('sr.dev', '"17p"'));
 await esPage.goto(`http://localhost:${server.address().port}/`);
 await esPage.waitForFunction(() => document.documentElement.lang === 'es');
 await esPage.tap('.card[data-id="golden-portrait"] .open'); await esPage.waitForTimeout(500);
-await esPage.screenshot({ path: join(out, '09-spanish.png') });
+await esPage.screenshot({ path: join(out, '10-spanish.png') });
 // iPhone Duo, recognised from its screen as on the phone: closed, the outer display (466 x 678 pt; its status bar and
 // controls are a column at the right edge, 84 pt, with the navigation beside it), and open, held wide (951 x 669), a
 // recipe's steps. The column and the home indicator are given as the safe areas the phone reports.

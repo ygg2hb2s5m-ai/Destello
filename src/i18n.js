@@ -140,6 +140,19 @@ export const EN = {
   'o.heif24': 'HEIF 24 MP', 'o.heif48': 'HEIF Max 48 MP', 'o.raw12': 'ProRAW 12 MP', 'o.raw48': 'ProRAW Max 48 MP', 'o.s': '{n}s',
   // updates
   'update': 'New version ready', 'reload': 'Reload',
+  // Work: the day's pay counted by the second, and Pay and hours. {t} is a duration or a clock time, {v} money, {d} a
+  // weekday with a time, {a} and {b} hours, all formatted in the language already.
+  'tab.work': 'Work', 'w.settings': 'Pay and hours', 'w.why': 'Counts your pay by the second as the workday goes by.',
+  'w.title': 'Your pay, by the second', 'w.about': 'Enter your pay and hours, and Destello counts what you earn as the day goes by.', 'w.setup': 'Set up', 'w.none': 'Not set yet', 'w.kept': 'Kept on this iPhone only. Nothing is sent anywhere.',
+  'w.working': 'At work', 'w.lunch': 'Lunch break', 'w.before': 'Before work', 'w.done': 'Off work', 'w.off': 'Day off', 'w.paused': 'Counter off',
+  'w.untilEnd': 'Off work in {t}', 'w.backAt': 'Back at {t}', 'w.untilStart': 'Work starts in {t}', 'w.next': 'Next workday: {d}', 'w.stoppedAt': 'Stopped at {t}',
+  'w.today': 'Earned today', 'w.rate': 'Earning {v} a second', 'w.in': 'In {t}, today’s pay reaches {v}.', 'w.full': 'Today’s full pay is in: {v}.',
+  'w.stop': 'Stop the counter', 'w.start': 'Start the counter',
+  'w.hours': 'Today’s hours', 'w.worked': 'Worked {a} of {b}', 'w.month': 'This month so far', 'w.monthNote': 'Workdays gone by count as full days.',
+  'w.hourly': 'Hourly rate', 'w.dayPay': 'A full day', 'w.monthPay': 'A full month',
+  'w.g.lang': 'Language and currency', 'w.g.pay': 'Pay', 'w.g.hours': 'Hours and days',
+  'w.f.cur': 'Currency', 'w.f.per': 'Kind of pay', 'w.per.hour': 'Hourly wage', 'w.per.day': 'Daily pay', 'w.per.month': 'Monthly salary', 'w.f.pay': 'Amount',
+  'w.f.start': 'Work starts', 'w.f.end': 'Work ends', 'w.f.brk': 'Break starts', 'w.f.brkMin': 'Break', 'w.noBreak': 'No break', 'w.f.days': 'Workdays',
 };
 
 // The 33 languages: Claude's own display languages plus the most-spoken languages iPhones support.

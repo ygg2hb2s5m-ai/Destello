@@ -10,6 +10,7 @@ import { HtmlValidate } from 'html-validate';
 import { GROUPS, DEVICES, MODELS, SCREENS as BY_SCREEN, OLDER, EVERYDAY, RECIPES, STYLES, OLD_STYLES, NEED } from '../src/data.js';
 import htmlRules from '../.htmlvalidate.mjs';
 import { LANGS, EN } from '../src/i18n.js';
+import { safeWork, status, milestone, shift, paidNominal, hourly, workdaysIn, CURRENCIES, CUR_FOR } from '../src/pay.js';
 import { checkPack, PENDING } from './i18n-check.mjs';
 import { SOURCES, render, renderHtml, gaps } from './sources.mjs';
 
@@ -80,6 +81,65 @@ for (const code of Object.keys(LANGS).filter((c) => c !== 'en')) {
 // Urdu says “tap” one way throughout (… پر تھپتھپائیں), as its steps do.
 ok(!JSON.stringify(PACK.ur).includes('ٹیپ'), 'lang/ur.json says tap one way');
 console.log(`data lint: ${RECIPES.length} recipes, ${DEVICES.length} devices, ${Object.keys(PACK).length + 1} languages`);
+
+// ---- the Work screen's arithmetic (src/pay.js) -----------------------------
+// The reference day: an hourly wage of 17.24, 09:30 to 18:00 with an hour's break at 12:00, Monday to Friday, seen on
+// Monday 2 November 2026 at 15:05:35 (the first workday of the month).
+{
+  const at = (y, mo, d, h, m, s = 0) => new Date(y, mo - 1, d, h, m, s);
+  const near = (a, b, e = 0.01) => Math.abs(a - b) <= e;
+  const cfg = safeWork({ pay: 17.24, per: 'hour', cur: 'CNY', start: '09:30', end: '18:00', brk: '12:00', brkMin: 60, days: [1, 2, 3, 4, 5] });
+  const st = status(cfg, at(2026, 11, 2, 15, 5, 35));
+  ok(st.state === 'working' && near(st.earned, 79.18) && st.left === 10465 && near(st.pct, 61.2, 0.05) && near(st.worked / 3600, 4.593, 0.001) && st.paid === 27000 && near(st.dayPay, 129.3, 1e-9) && near(st.hourly, 17.24, 1e-9) && near(st.perSecond, 17.24 / 3600, 1e-12),
+    `the reference day at 15:05:35: at work, 79.18 earned, 2 h 54 min 25 s to go, 61.2% of 7.5 h, a full day 129.30 (${JSON.stringify({ state: st.state, earned: st.earned, left: st.left, pct: st.pct })})`);
+  ok(near(st.monthSoFar, st.earned, 1e-9) && near(st.monthFull, 129.3 * 21, 1e-6) && workdaysIn(cfg, at(2026, 11, 2, 12, 0)) === 21, 'the month so far is today alone on 2 November (a Monday, its first workday); a full month is 21 days');
+  const m = milestone(st);
+  ok(m.amount === 100 && !m.done && near(m.seconds, (100 - st.earned) / st.perSecond, 1), 'the next round amount of the day is 100, about 1 h 12 min away');
+  const before = status(cfg, at(2026, 11, 2, 8, 0)), bm = milestone(before);
+  ok(before.state === 'before' && before.untilStart === 5400 && before.earned === 0 && bm.amount === 5 && near(bm.seconds, 5400 + 5 / st.perSecond, 1), 'before work: nothing earned, work starts in 1 h 30 min, the first round amount (5) counts the wait in');
+  const lunch = status(cfg, at(2026, 11, 2, 12, 30)), lm = milestone(lunch);
+  ok(lunch.state === 'lunch' && lunch.worked === 9000 && near(lunch.earned, 43.1, 1e-9) && +lunch.lunchEnd === +at(2026, 11, 2, 13, 0) && lm.amount === 50 && near(lm.seconds, 1800 + (50 - 43.1) / st.perSecond, 1), 'the lunch break: 2.5 h worked, 43.10 earned, back at 13:00, the next round amount (50) counts the rest of the break in');
+  const done = status(cfg, at(2026, 11, 2, 19, 0));
+  ok(done.state === 'done' && done.worked === 27000 && near(done.earned, 129.3, 1e-9) && done.pct === 100 && +done.next === +at(2026, 11, 3, 9, 30) && milestone(done).done && near(milestone(done).amount, 129.3, 1e-9), 'off work: the full day earned, the next workday Tuesday 09:30, the full pay is in');
+  const sun = status(cfg, at(2026, 11, 1, 12, 0)), sat = status(cfg, at(2026, 11, 7, 12, 0));
+  ok(sun.state === 'off' && sun.earned === 0 && sun.monthSoFar === 0 && +sun.next === +at(2026, 11, 2, 9, 30) && milestone(sun) === null && sat.state === 'off' && near(sat.monthSoFar, 5 * 129.3, 1e-6) && +sat.next === +at(2026, 11, 9, 9, 30), 'a day off: nothing earned, the next workday named, no round amount; Saturday 7 November counts the five workdays before it');
+  const stopped = safeWork({ ...cfg, off: +at(2026, 11, 2, 14, 0) }), fr = status(stopped, at(2026, 11, 2, 15, 5, 35));
+  ok(fr.frozen && fr.state === 'working' && fr.worked === 12600 && near(fr.earned, 60.34, 1e-9) && +fr.at === +at(2026, 11, 2, 14, 0) && !status(stopped, at(2026, 11, 3, 10, 0)).frozen && near(status(stopped, at(2026, 11, 3, 10, 0)).earned, 17.24 * 0.5, 1e-9), 'stopped at 14:00, the numbers stay at 14:00 for the day; the next day counts again');
+  // The three ways of paying give the same hourly rate for the same day.
+  const monthly = safeWork({ ...cfg, pay: 3000, per: 'month' }), daily = safeWork({ ...cfg, pay: 129.3, per: 'day' });
+  ok(near(hourly(monthly, at(2026, 11, 2, 12, 0)), 3000 / (21 * 7.5), 1e-9) && near(status(monthly, at(2026, 11, 2, 12, 0)).monthFull, 3000, 1e-6) && near(hourly(daily, at(2026, 11, 2, 12, 0)), 17.24, 1e-9), 'a monthly salary is spread over the month’s workdays and paid hours; daily pay over the paid hours');
+  // A break that runs past the end of the shift counts only as far as the end; one outside it does not count.
+  ok(shift(safeWork({ ...cfg, brk: '17:30' }), at(2026, 11, 2, 0, 0)).paid === 8 * 3600 && paidNominal(safeWork({ ...cfg, brk: '17:30' })) === 8 * 3600 && shift(safeWork({ ...cfg, brk: '18:30' }), at(2026, 11, 2, 0, 0)).brk === null && shift(safeWork({ ...cfg, brk: '18:30' }), at(2026, 11, 2, 0, 0)).paid === 8.5 * 3600, 'a break straddling the end of the day deducts only the part inside it; a break after the day deducts nothing');
+  // A night shift is keyed to the day it starts: Tuesday 01:00 is still Monday's shift (and Monday is not paid twice);
+  // Tuesday 06:30 is before Tuesday's; on the 1st at 01:00 the month is still the one the shift started in.
+  const night = safeWork({ pay: 20, per: 'hour', start: '22:00', end: '06:00', brk: '02:00', brkMin: 30, days: [1, 2, 3, 4, 5] });
+  const tue2 = status(night, at(2026, 11, 3, 1, 0)), tue630 = status(night, at(2026, 11, 3, 6, 30)), dec1 = status(night, at(2026, 12, 1, 1, 0)), brk = status(night, at(2026, 11, 4, 2, 10));
+  ok(tue2.state === 'working' && tue2.worked === 3 * 3600 && tue2.earned === 60 && tue2.monthSoFar === 60 && tue630.state === 'before' && tue630.earned === 0 && tue630.monthSoFar === 150 && dec1.state === 'working' && dec1.monthSoFar === 20 * 150 + 60 && brk.state === 'lunch' && +brk.lunchEnd === +at(2026, 11, 4, 2, 30) && status(night, at(2026, 11, 7, 23, 0)).state === 'off' && status(night, at(2026, 11, 7, 3, 0)).state === 'working',
+    `a night shift belongs to the day it starts (${JSON.stringify({ tue2: [tue2.state, tue2.earned, tue2.monthSoFar], tue630: [tue630.state, tue630.monthSoFar], dec1: [dec1.state, dec1.monthSoFar], sat: status(night, at(2026, 11, 7, 3, 0)).state })})`);
+  // The night the clocks change (America/New_York, 1 November 2026: 25 hours) is paid for its real hours, while the
+  // hourly rate stays the one of an ordinary day.
+  const tz = process.env.TZ;
+  process.env.TZ = 'America/New_York';
+  const ny = safeWork({ pay: 3000, per: 'month', start: '22:00', end: '06:00', brk: '02:00', brkMin: 30, days: [0, 1, 2, 3, 4, 5, 6] });
+  const long = shift(ny, at(2026, 10, 31, 0, 0)), short = shift(ny, at(2026, 3, 7, 0, 0)), plain = shift(ny, at(2026, 11, 9, 0, 0));
+  ok(long.paid === 8.5 * 3600 && short.paid === 6.5 * 3600 && plain.paid === 7.5 * 3600 && paidNominal(ny) === 7.5 * 3600 && near(hourly(ny, at(2026, 10, 31, 0, 0)), hourly(ny, at(2026, 10, 9, 0, 0)), 1e-9) && near(status(ny, at(2026, 11, 1, 5, 59)).pct, 99.8, 0.05),
+    `the night the clocks change is paid for its real hours (${long.paid / 3600}, ${short.paid / 3600}) at an ordinary day’s rate`);
+  if (tz === undefined) delete process.env.TZ; else process.env.TZ = tz;
+  // Nothing divides by zero: no workdays chosen, a break as long as the day, daily pay with no paid hours.
+  const finite = (s) => ['worked', 'paid', 'left', 'untilStart', 'hourly', 'perSecond', 'earned', 'dayPay', 'monthSoFar', 'monthFull', 'pct'].every((k) => Number.isFinite(s[k]));
+  const none = status(safeWork({ pay: 100, per: 'month', days: [] }), at(2026, 11, 2, 12, 0)), eaten = status(safeWork({ pay: 100, per: 'day', start: '09:00', end: '10:00', brk: '09:00', brkMin: 120 }), at(2026, 11, 2, 9, 30));
+  ok(finite(none) && none.state === 'off' && none.next === null && milestone(none) === null && finite(eaten) && eaten.paid === 0 && eaten.pct === 0 && eaten.hourly === 0 && milestone(eaten) === null, 'no workdays, or a break as long as the day: every number stays finite, nothing is promised');
+  // Stored or hand-edited settings come back to known values; pay 0 is nothing to count.
+  const bad = safeWork({ pay: 'abc', per: 'x', cur: 'ab', start: '25:00', end: '9:00', brk: '', brkMin: 37, days: ['1', 1, 9, 3.5, 'x'], off: 'soon' });
+  ok(bad.pay === null && bad.per === 'month' && bad.cur === '' && bad.start === '09:00' && bad.end === '18:00' && bad.brk === '12:00' && bad.brkMin === 60 && JSON.stringify(bad.days) === '[1]' && bad.off === 0 && safeWork({ pay: 0 }).pay === null && safeWork({ pay: -5 }).pay === null && safeWork({ pay: '12.5', cur: 'EUR', days: [5, 6, 0] }).pay === 12.5 && safeWork({ pay: '12.5', cur: 'EUR' }).cur === 'EUR' && JSON.stringify(safeWork(null).days) === '[1,2,3,4,5]',
+    `settings from an earlier version or edited by hand come back to known values (${JSON.stringify(bad)})`);
+  // Every language has a currency to start with, every currency offered is one this Node's Intl knows, and the money
+  // formats of the languages written in other digits still use Latin digits as the app asks.
+  const known = (c) => { try { new Intl.NumberFormat('en', { style: 'currency', currency: c }); return true; } catch { return false; } };
+  ok(Object.keys(LANGS).every((l) => CURRENCIES.includes(CUR_FOR[l])) && CURRENCIES.every(known) && new Set(CURRENCIES).size === CURRENCIES.length, `every language starts with one of the ${CURRENCIES.length} currencies offered, all of them known to Intl`);
+  const latn = (l, c) => new Intl.NumberFormat(l, { style: 'currency', currency: c, currencyDisplay: 'narrowSymbol', numberingSystem: 'latn', minimumFractionDigits: 4, maximumFractionDigits: 4 }).format(79.1875);
+  ok([['bn', 'BDT'], ['mr', 'INR'], ['ar', 'SAR'], ['hi', 'INR']].every(([l, c]) => /79\.1875|79,1875/.test(latn(l, c)) && !/[০-৯०-९٠-٩]/.test(latn(l, c))), 'amounts in Bengali, Marathi, Arabic and Hindi are written in Latin digits, like every number in the app');
+}
 
 // ---- App Store package --------------------------------------------------
 // The store listing in every language gives the same privacy and help addresses the app links to in Settings › About.
@@ -481,7 +541,7 @@ const shown = (dev) => RECIPES.filter((r) => canOn(r, dev)).length;
     const r = d.getBoundingClientRect(), cs = getComputedStyle(d), w = [...d.children].map((b) => Math.round(b.getBoundingClientRect().width));
     return { b: innerHeight - r.bottom, l: r.left, r: innerWidth - r.right, round: parseFloat(cs.borderTopLeftRadius) >= r.height / 2, blur: /blur/.test(cs.backdropFilter || cs.webkitBackdropFilter), n: w.length, even: Math.max(...w) - Math.min(...w) <= 1 };
   });
-  ok(dock.b >= 12 && dock.l >= 16 && dock.r >= 16 && dock.round && dock.blur && dock.n === 3 && dock.even, 'navigation is one floating, rounded, blurred capsule with three even entries: ' + JSON.stringify(dock));
+  ok(dock.b >= 12 && dock.l >= 16 && dock.r >= 16 && dock.round && dock.blur && dock.n === 4 && dock.even, 'navigation is one floating, rounded, blurred capsule with four even entries: ' + JSON.stringify(dock));
   await page.evaluate(() => scrollTo(0, document.body.scrollHeight));
   ok(await page.evaluate(() => [...document.querySelectorAll('.card')].at(-1).getBoundingClientRect().bottom <= document.querySelector('.tabs').getBoundingClientRect().top), 'the last recipe scrolls clear of the navigation bar');
 
@@ -797,13 +857,104 @@ ok(PENDING.size === 0, 'no strings wait for translation');
   await ctx.close();
 }
 
+// The Work screen: first use, Pay and hours, the day's pay by the second on the reference day (Monday 2 November 2026,
+// 15:05:35 in Shanghai, an hourly wage of 17.24 CNY, 09:30 to 18:00 with an hour at 12:00), Stop and Start, the lunch
+// break, the end of the day, a day off, the next day; what Settings shows; language and currency from the sheet.
+const WORK_EXAMPLE = { pay: 17.24, per: 'hour', cur: 'CNY', start: '09:30', end: '18:00', brk: '12:00', brkMin: 60, days: [1, 2, 3, 4, 5] };
+{
+  const ctx = await phone(402, 874, { locale: 'en-US', timezoneId: 'Asia/Shanghai' }), page = await ctx.newPage(), errors = [];
+  page.on('pageerror', (e) => errors.push(e.message));
+  await page.clock.install({ time: new Date('2026-11-02T15:05:35+08:00') });
+  await page.goto(url);
+  await page.click('[data-tab="work"]');
+  ok((await page.locator('#work-body .w-start').count()) === 1 && (await text(page, '#work-body .w-start h3')) === 'Your pay, by the second' && (await text(page, '#settings .work-sum')) === 'Not set yet' && (await page.getAttribute('body', 'data-view')) === 'work' && !(await page.locator('#list .card').count()),
+    'first use: the Work tab opens on a card that says what it does, with Set up; Settings’ row reads Not set yet; no recipe list is built underneath');
+  ok(await page.evaluate(() => getComputedStyle(document.querySelector('.top')).position === 'absolute' && getComputedStyle(document.querySelector('.home')).display === 'none'), 'the Work screen opens on its own large title, like Saved and Settings');
+  await page.click('#work-body [data-work-set]'); await page.waitForSelector('#wset[open]');
+  ok(await page.evaluate(() => document.activeElement?.id === 'wset-title'), 'Set up opens Pay and hours on its title');
+  ok((await page.locator('#wform [name="lang"] option').count()) === Object.keys(LANGS).length + 1 && (await page.inputValue('#wform [name="cur"]')) === '' && (await text(page, '#wform [name="cur"] option:checked')).startsWith('Automatic · US Dollar') && (await page.locator('#wform [data-day]').count()) === 7 && (await page.locator('#wform [data-day][aria-pressed="true"]').count()) === 5 && (await page.getAttribute('#wform [data-day="1"]', 'aria-label')) === 'Monday',
+    'the sheet offers every language, the currency that goes with it (Automatic · US Dollar in English), and the seven weekdays with Monday to Friday pressed, each named in full for VoiceOver');
+  ok(await page.$$eval('#wform input', (els) => els.every((e) => parseFloat(getComputedStyle(e).fontSize) >= 16 && e.getBoundingClientRect().height >= 44)), 'every field is at least 16 px and 44 pt tall, so iOS neither zooms nor misses a tap');
+  await page.selectOption('#wform [name="per"]', 'hour'); await page.fill('#wform [name="pay"]', '17.24');
+  await page.fill('#wform [name="start"]', '09:30'); await page.fill('#wform [name="end"]', '18:00');
+  await page.selectOption('#wform [name="cur"]', 'CNY');
+  ok((await text(page, '#wform .money b')) === '¥' && (await page.evaluate(() => JSON.parse(localStorage.getItem('sr.work')))).pay === 17.24, 'the amount field shows the chosen currency’s sign, and every change is kept at once');
+  await page.click('#wset [data-close]'); await page.waitForSelector('#wset:not([open])', { state: 'attached' });
+  ok(await page.waitForFunction(() => document.activeElement?.matches('.w-pick'), null, { timeout: 2000 }).then(() => true, () => false), 'closed, the focus lands on the Pay and hours row (Set up has gone)');
+  const read = async () => ({ state: await text(page, '.w-state'), left: await text(page, '.w-left'), amount: await text(page, '.w-amount'), rate: await text(page, '.w-rate'), fun: await text(page, '.w-fun'), pct: await text(page, '.w-pct'), worked: await text(page, '.w-worked'), sum: await text(page, '.w-sum'), rows: await page.$$eval('.w-rows dd', (els) => els.map((e) => e.textContent)), toggle: await text(page, '#w-toggle'), date: await text(page, '.w-date'), bar: await page.$eval('.w-bar', (p) => [p.value, p.getAttribute('aria-labelledby')]) });
+  await page.clock.runFor(1000);
+  let r = await read();
+  ok(r.date === 'Monday, November 2' && r.state === 'At work' && /^Off work in 2 hr 54 min 2\d sec$/.test(r.left) && /^¥79\.1[89]\d\d$/.test(r.amount) && r.rate === 'Earning ¥0.0048 a second' && /^In 1 hr 1[12] min, today’s pay reaches ¥100\.$/.test(r.fun) && /^61\.[23]%$/.test(r.pct) && r.worked === 'Worked 4.59 hr of 7.50 hr' && /^¥79\.1[89]$/.test(r.sum) && r.rows.join(' ') === '¥17.24 ¥129.30 ¥2,715.30' && r.toggle === 'Stop the counter' && Math.abs(r.bar[0] - 61.25) < 0.1 && r.bar[1] === 'w-hours-h',
+    `the reference day as the screen shows it (${JSON.stringify(r)})`);
+  ok(await page.evaluate(() => !document.querySelector('.w-amount').getAttribute('aria-live') && document.querySelector('.w-state').getAttribute('aria-live') === 'polite' && document.querySelector('.w-pct').getAttribute('aria-hidden') === 'true'), 'VoiceOver hears the day’s state when it changes, never the ticking amount or the percentage twice');
+  const amount = r.amount, left = r.left;
+  await page.clock.runFor(2000);
+  r = await read();
+  ok(r.amount > amount && r.left !== left && Math.abs((parseFloat(r.amount.slice(1)) - parseFloat(amount.slice(1))) - 2 * 17.24 / 3600) < 0.0002, `two seconds later the amount has grown by two seconds’ pay and the countdown moved (${amount} → ${r.amount})`);
+  const node = await page.evaluateHandle(() => document.querySelector('.w-state'));
+  await page.focus('#w-toggle'); await page.click('#w-toggle');
+  r = await read();
+  const stopped = r.amount;
+  ok(r.state === 'Counter off' && r.left === 'Stopped at 3:05 PM' && r.toggle === 'Start the counter' && await page.$eval('#w-toggle', (b) => b.classList.contains('pri') && document.activeElement === b) && await page.evaluate((n) => n === document.querySelector('.w-state') && document.querySelector('.w-hero').classList.contains('off'), node),
+    'Stop: the counter stops where it is, Start becomes the one dark button, the focus stays on it and the state line is the same node (so VoiceOver hears the change)');
+  await page.clock.runFor(3000);
+  ok((await text(page, '.w-amount')) === stopped && (await text(page, '.w-left')) === 'Stopped at 3:05 PM', 'stopped, nothing moves');
+  await page.click('[data-tab="settings"]'); await page.click('[data-tab="work"]'); await page.clock.runFor(1000);
+  ok((await text(page, '.w-amount')) === stopped && (await text(page, '#w-toggle')) === 'Start the counter', 'and it stays stopped after leaving and coming back');
+  await page.click('#w-toggle'); await page.clock.runFor(1500);
+  ok((await text(page, '.w-state')) === 'At work' && (await text(page, '.w-amount')) > stopped && (await text(page, '#w-toggle')) === 'Stop the counter' && await page.$eval('#w-toggle', (b) => !b.classList.contains('pri')), 'Start: counting again from the clock, not from where it stopped');
+  // Through the day: the lunch break, the end of the day, then Sunday and Tuesday morning.
+  await page.clock.setSystemTime(new Date('2026-11-02T12:29:59+08:00')); await page.clock.runFor(1500);
+  r = await read();
+  ok(r.state === 'Lunch break' && r.left === 'Back at 1:00 PM' && /^¥43\.10\d\d$/.test(r.amount) && /^In 54 min, today’s pay reaches ¥50\.$/.test(r.fun), `the lunch break: Back at 1:00 PM, the amount holds at ¥43.10 (${JSON.stringify([r.state, r.left, r.amount, r.fun])})`);
+  await page.clock.setSystemTime(new Date('2026-11-02T18:00:01+08:00')); await page.clock.runFor(1500);
+  r = await read();
+  ok(r.state === 'Off work' && r.left === 'Next workday: Tuesday 9:30 AM' && r.amount === '¥129.3000' && r.fun === 'Today’s full pay is in: ¥129.30.' && r.pct === '100.0%' && r.sum === '¥129.30' && r.toggle === 'Stop the counter', `off work: the full day, the next workday, the full pay is in (${JSON.stringify([r.state, r.left, r.amount, r.fun])})`);
+  await page.clock.setSystemTime(new Date('2026-11-08T10:00:00+08:00')); await page.clock.runFor(1500);
+  r = await read();
+  ok(r.date === 'Sunday, November 8' && r.state === 'Day off' && r.left === 'Next workday: Monday 9:30 AM' && r.amount === '¥0.0000' && r.fun === '' && r.sum === '¥646.50' && await page.$eval('.w-fun', (e) => getComputedStyle(e).display === 'none'), `a day off, with the five workdays gone by in the month (${JSON.stringify([r.date, r.state, r.left, r.sum])})`);
+  await page.clock.setSystemTime(new Date('2026-11-03T07:00:00+08:00')); await page.clock.runFor(1500);
+  r = await read();
+  ok(r.date === 'Tuesday, November 3' && r.state === 'Before work' && /^Work starts in 2 hr (29 min 5\d|30 min 0) sec$/.test(r.left) && /^In 2 hr 4\d min, today’s pay reaches ¥5\.$/.test(r.fun) && r.sum === '¥129.30', `before work on Tuesday: the countdown to the start, the first round amount counts the wait in (${JSON.stringify([r.state, r.left, r.fun])})`);
+  // Settings: the row says what is set; the sheet from there changes the language and the currency for the whole app.
+  await page.click('[data-tab="settings"]');
+  ok((await text(page, '#settings .work-sum')) === 'Hourly wage ¥17.24 · 9:30 AM–6:00 PM', 'Settings › Pay and hours shows the kind of pay, the amount and the hours');
+  await page.click('#settings [data-work-set]'); await page.waitForSelector('#wset[open]');
+  await page.selectOption('#wform [name="lang"]', 'de'); await page.waitForFunction(() => document.documentElement.lang === 'de');
+  ok((await page.inputValue('#lang')) === 'de' && (await page.inputValue('#wform [name="lang"]')) === 'de' && (await text(page, '#wset-title')) === PACK.de.ui['w.settings'] && await page.evaluate(() => document.activeElement?.name === 'lang' && document.querySelector('#wset').open),
+    'the sheet’s Language menu switches the whole app, Settings › Language follows, and the sheet is rebuilt in German with the focus still on the menu');
+  await page.selectOption('#wform [name="lang"]', 'en'); await page.waitForFunction(() => document.documentElement.lang === 'en');
+  await page.selectOption('#wform [name="cur"]', 'EUR');
+  await page.click('#wset [data-close]'); await page.waitForSelector('#wset:not([open])', { state: 'attached' });
+  ok(await page.waitForFunction(() => document.activeElement?.closest('#settings [data-work-set]'), null, { timeout: 2000 }).then(() => true, () => false) && (await text(page, '#settings .work-sum')) === 'Hourly wage €17.24 · 9:30 AM–6:00 PM', 'closed from Settings, the focus returns to its row, now in euros');
+  await page.click('[data-tab="work"]'); await page.clock.runFor(1000);
+  ok((await text(page, '.w-amount')).startsWith('€'), 'the Work screen counts in euros');
+  // The next visit keeps the pay and hours and opens on Recipes, like every visit.
+  await page.reload(); await page.waitForSelector('#list .card');
+  await page.click('[data-tab="work"]'); await page.clock.runFor(1000);
+  ok((await page.getAttribute('body', 'data-view')) === 'work' && (await text(page, '.w-state')) === 'Before work' && (await text(page, '.w-amount')).startsWith('€'), 'the next visit remembers the pay, hours and currency');
+  ok(!errors.length, 'Work: no page errors' + (errors.length ? ': ' + errors[0] : ''));
+  await ctx.close();
+}
+// Automatic currency follows the language (CNY for Chinese), and a stop made on an earlier day no longer holds.
+{
+  const ctx = await phone(402, 874, { locale: 'zh-CN', timezoneId: 'Asia/Shanghai' }), page = await ctx.newPage();
+  await page.addInitScript((w) => localStorage.setItem('sr.work', JSON.stringify({ ...w, cur: '', off: new Date('2026-11-02T14:00:00+08:00').getTime() })), WORK_EXAMPLE);
+  await page.clock.install({ time: new Date('2026-11-03T10:00:00+08:00') });
+  await page.goto(url); await page.waitForFunction(() => document.documentElement.lang === 'zh-Hans');
+  await page.click('[data-tab="work"]'); await page.clock.runFor(1000);
+  ok((await text(page, '.w-amount')).startsWith('¥') && (await text(page, '.w-state')) === PACK['zh-Hans'].ui['w.working'] && (await text(page, '#w-toggle')) === PACK['zh-Hans'].ui['w.stop'] && (await page.evaluate(() => JSON.parse(localStorage.getItem('sr.work')).off)) === 0,
+    'in Chinese the amount is in yuan by itself; yesterday’s stop is over, the counter runs and Stop is offered');
+  await ctx.close();
+}
+
 // Every language at 375 pt (the narrowest width, iPhone Display Zoom): the navigation labels fit, nothing scrolls sideways,
 // and recipes, steps and the editor render without missing strings.
 for (let i = 0, codes = Object.keys(LANGS); i < codes.length; i += 8) {
   await Promise.all(codes.slice(i, i + 8).map(async (code) => {
     const ctx = await phone(375, 667, { reducedMotion: 'reduce' }), page = await ctx.newPage(), errors = [];
     page.on('pageerror', (e) => errors.push(e.message));
-    await page.addInitScript((c) => localStorage.setItem('sr.lang', JSON.stringify(c)), code);
+    await page.addInitScript(([c, w]) => { localStorage.setItem('sr.lang', JSON.stringify(c)); localStorage.setItem('sr.work', JSON.stringify(w)); }, [code, WORK_EXAMPLE]);
     await page.goto(url);
     await page.waitForFunction((c) => document.documentElement.lang === c, code);
     // A prefix or particle written against the phone name stays on its line (Hebrew ל-, Korean 에, Japanese 向けの).
@@ -892,6 +1043,27 @@ for (let i = 0, codes = Object.keys(LANGS); i < codes.length; i += 8) {
     if (!glued) fits.push('a prefix or particle can end a line apart from the phone name');
     // Urdu is set in Nastaliq on iPhone, whose tall letters collide at ordinary line heights.
     if (code === 'ur' && await page.evaluate(() => { const cs = getComputedStyle(document.body); return parseFloat(cs.lineHeight) < 1.9 * parseFloat(cs.fontSize); })) fits.push('Urdu lines are too tight for Nastaliq');
+    // The Work screen and Pay and hours in this language at the largest size: no missing string, nothing sideways, every
+    // amount on one line, the four navigation labels at 10 px or more, every menu choice and weekday chip whole.
+    await page.click('[data-tab="work"]'); await page.waitForTimeout(100);
+    fits.push(...await page.evaluate(() => {
+      const bad = [];
+      if (/undefined|\{\w+\}/.test(document.querySelector('#work-body').textContent)) bad.push('the Work screen has a missing string');
+      if (innerWidth !== 375 || document.documentElement.scrollWidth > innerWidth) bad.push('the Work screen widens the page');
+      document.querySelectorAll('#work-body .fit').forEach((e) => { if (e.getClientRects().length > 1 || e.scrollWidth > e.clientWidth + 1) bad.push(`“${e.textContent}” is cut or wraps`); });
+      document.querySelectorAll('.tabs span').forEach((x) => { if (parseFloat(getComputedStyle(x).fontSize) < 10) bad.push('a navigation label under 10 px'); });
+      return bad;
+    }));
+    await page.click('#work-body .w-pick'); await page.waitForSelector('#wset[open]');
+    fits.push(...await page.evaluate(() => {
+      const bad = [], d = document.querySelector('#wset'), box = d.getBoundingClientRect();
+      if (/undefined|\{\w+\}/.test(document.querySelector('#wform').textContent)) bad.push('Pay and hours has a missing string');
+      if (d.scrollWidth > d.clientWidth + 1) bad.push('Pay and hours scrolls sideways');
+      document.querySelectorAll('#wform .val').forEach((v) => { if (v.scrollWidth > v.clientWidth + 1) bad.push(`a menu choice is cut: ${v.textContent}`); });
+      document.querySelectorAll('#wform [data-day]').forEach((b) => { const r = b.getBoundingClientRect(); if (r.right > box.right + 1 || r.left < box.left - 1 || b.scrollWidth > b.clientWidth + 1) bad.push(`a weekday chip is cut: ${b.textContent}`); });
+      return bad;
+    }));
+    await page.click('#wset [data-close]'); await page.waitForSelector('#wset:not([open])', { state: 'attached' });
     ok(!fits.length && !errors.length, `${code}: everything fits at 375 pt` + (fits.length || errors.length ? ': ' + [...fits, ...errors].slice(0, 4).join(' | ') : ''));
     await ctx.close();
   }));
@@ -949,7 +1121,7 @@ for (let i = 0, codes = Object.keys(LANGS); i < codes.length; i += 8) {
 // Every text size at 375 pt: no screen scrolls sideways and the navigation bar stays tappable.
 await Promise.all(Array.from({ length: 12 }, (_, size) => size).map(async (size) => {
   const ctx = await phone(375, 667, { reducedMotion: 'reduce' }), page = await ctx.newPage(), bad = [];
-  await page.addInitScript((z) => localStorage.setItem('sr.size', String(z)), size);
+  await page.addInitScript(([z, w]) => { localStorage.setItem('sr.size', String(z)); localStorage.setItem('sr.work', JSON.stringify(w)); }, [size, WORK_EXAMPLE]);
   await page.goto(url);
   const check = async (where) => {
     const r = await page.evaluate(() => {
@@ -1011,6 +1183,13 @@ await Promise.all(Array.from({ length: 12 }, (_, size) => size).map(async (size)
   if (!set.seg) bad.push('Appearance choices do not fit');
   if (!set.pick) bad.push('My iPhone row is oversized');
   if (!set.sw) bad.push('a Text Size switch drops below its label');
+  // The Work screen: nothing sideways, every amount on one line; Pay and hours: nothing sideways, every field 16 px or more.
+  await page.evaluate(() => document.querySelector('[data-tab="work"]').click()); await check('work');
+  if (!await page.evaluate(() => [...document.querySelectorAll('#work-body .fit')].every((e) => e.getClientRects().length === 1 && e.scrollWidth <= e.clientWidth + 1))) bad.push('an amount on the Work screen wraps or is cut');
+  await page.evaluate(() => document.querySelector('#work-body .w-pick').click()); await page.waitForSelector('#wset[open]'); await check('pay and hours');
+  if (!await page.evaluate(() => [...document.querySelectorAll('#wform input, #wform .val')].every((e) => parseFloat(getComputedStyle(e).fontSize) >= 16))) bad.push('a Pay and hours field is under 16 px');
+  await page.evaluate(() => document.querySelector('#wset').close());
+  await page.evaluate(() => document.querySelector('[data-tab="settings"]').click());
   await page.evaluate(() => document.querySelector('#settings [data-phone]').click()); await check('phone list');
   ok(!bad.length, `text size ${size}: every screen fits at 375 pt` + (bad.length ? ': ' + bad.join(', ') : ''));
   await ctx.close();
@@ -1044,6 +1223,7 @@ await Promise.all(Array.from({ length: 12 }, (_, size) => size).map(async (size)
   // The DOM serializer writes boolean attributes as checked="", so that style rule is off for live pages.
   const live = new HtmlValidate({ ...htmlRules, rules: { ...htmlRules.rules, 'attribute-boolean-style': 'off' } });
   const ctx = await phone(402, 874), page = await ctx.newPage();
+  await page.addInitScript((w) => localStorage.setItem('sr.work', JSON.stringify(w)), WORK_EXAMPLE);
   await page.goto(url);
   const check = async (state) => {
     const r = await live.validateString('<!DOCTYPE html>' + await page.evaluate(() => document.documentElement.outerHTML));
@@ -1053,6 +1233,8 @@ await Promise.all(Array.from({ length: 12 }, (_, size) => size).map(async (size)
   await page.locator('.card[data-id="golden-portrait"]').click(); await check('recipe');
   await page.click('[data-act="copy"]'); await check('editor');
   await page.keyboard.press('Escape'); await page.waitForSelector('#sheet[open]'); await close(page); await page.click('.lede [data-phone]'); await check('phone list');
+  await page.keyboard.press('Escape'); await page.click('[data-tab="work"]'); await check('Work');
+  await page.click('#work-body .w-pick'); await page.waitForSelector('#wset[open]'); await check('Pay and hours');
   await ctx.close();
 }
 
@@ -1256,8 +1438,9 @@ await Promise.all(Array.from({ length: 12 }, (_, size) => size).map(async (size)
 const axePath = new URL('../node_modules/axe-core/axe.min.js', import.meta.url).pathname;
 for (const colorScheme of ['light', 'dark']) {
   const ctx = await phone(402, 874, { colorScheme, reducedMotion: 'reduce' }), page = await ctx.newPage();
+  await page.addInitScript((w) => localStorage.setItem('sr.work', JSON.stringify(w)), WORK_EXAMPLE);
   await page.goto(url + 'app.html');
-  for (const view of ['list', 'settings', 'recipe', 'editor', 'phones', 'saved', 'near']) {
+  for (const view of ['list', 'settings', 'recipe', 'editor', 'phones', 'saved', 'near', 'work', 'pay and hours']) {
     if (view === 'settings') await page.click('[data-tab="settings"]');
     if (view === 'recipe') { await page.click('[data-tab="recipes"]'); await page.locator('.card[data-id="blue-hour-skyline"]').click(); }
     if (view === 'editor') await page.click('[data-act="copy"]');
@@ -1267,6 +1450,8 @@ for (const colorScheme of ['light', 'dark']) {
       await page.click('#edit [type="submit"]'); await page.waitForSelector('#sheet[open]'); await close(page);
     }
     if (view === 'near') { await page.click('[data-tab="recipes"]'); await page.fill('#q', 'birtday'); await page.waitForSelector('#list .near'); }
+    if (view === 'work') await page.click('[data-tab="work"]');
+    if (view === 'pay and hours') { await page.click('#work-body .w-pick'); await page.waitForSelector('#wset[open]'); }
     await page.addScriptTag({ path: axePath });
     const v = (await page.evaluate(() => axe.run(document, { runOnly: ['wcag2a', 'wcag2aa', 'best-practice'] }))).violations;
     ok(!v.length, `axe ${colorScheme} ${view}: ${v.map((x) => `${x.id} (${x.nodes.length}) ${x.nodes[0].target}`).join('; ') || 'no violations'}`);
@@ -1908,14 +2093,14 @@ for (const [dev, at48] of [['17p', true], ['17', true], ['18p', true], ['16p', t
     const ctx = await phone(466, 678, { fresh: true }), page = await ctx.newPage();
     await preset(ctx, { lang, dev: 'duo', auto: false, size, ...(size > 6 ? { ax: true } : {}) });
     await page.goto(url); await page.waitForFunction(() => document.documentElement.classList.contains('rail'));
-    for (const tab of ['saved', 'settings', 'recipes']) {
+    for (const tab of ['saved', 'work', 'settings', 'recipes']) {
       await page.click(`[data-tab="${tab}"]`); await page.waitForTimeout(50);
       const m = await page.evaluate(() => [...document.querySelectorAll('.tabs span')].map((x) => { const r = document.createRange(); r.selectNodeContents(x); return [x.textContent, Math.round(r.getBoundingClientRect().width * 10) / 10, Math.round(x.getBoundingClientRect().width * 10) / 10, parseFloat(getComputedStyle(x).fontSize), getComputedStyle(x).letterSpacing + ' ' + x.closest('.tabs').className]; }));
       for (const [label, text, boxW, px, how] of m) if (text > boxW + 0.01 || px < 10) cut.push(`${lang} ${size} ${tab}: ${label} ${text} > ${boxW} at ${px} px (${how})`);
     }
     await ctx.close();
   }
-  ok(!cut.length, `iPhone Duo's column: no label cut and none under 10 px in eleven languages at two sizes, whichever tab is current${cut.length ? ': ' + cut.slice(0, 6).join('; ') : ''}`);
+  ok(!cut.length, `iPhone Duo's column: no label cut and none under 10 px in eleven languages at two sizes, whichever of the four tabs is current${cut.length ? ': ' + cut.slice(0, 6).join('; ') : ''}`);
   {
     const ctx = await phone(466, 678, { fresh: true }), page = await ctx.newPage();
     await preset(ctx, { dev: 'duo', auto: false });

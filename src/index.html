@@ -9,6 +9,7 @@
   <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></symbol>
   <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
   <symbol id="i-phone" viewBox="0 0 24 24"><rect x="6.5" y="2.5" width="11" height="19" rx="3"/><path d="M10.5 5.5h3"/></symbol>
+  <symbol id="i-work" viewBox="0 0 24 24"><rect x="3.5" y="7" width="17" height="12.5" rx="2.5"/><path d="M9 7V5.5A1.5 1.5 0 0 1 10.5 4h3A1.5 1.5 0 0 1 15 5.5V7M3.5 12h17M12 11v2.5"/></symbol>
 </svg>
 
 <button type="button" id="skip" class="skip" data-t="skip">Skip to the recipes</button>
@@ -28,11 +29,22 @@
   <h2 id="list-title" class="page" data-t="tab.saved">Saved</h2>
   <div id="saved-bar" class="acts"><button type="button" class="btn" data-new><svg aria-hidden="true"><use href="#i-plus"/></svg><span data-t="new">New recipe</span></button></div>
   <div id="list" class="list"></div>
+  <section id="work" class="work" aria-labelledby="work-title">
+    <h2 id="work-title" class="page" data-t="tab.work">Work</h2>
+    <div id="work-body"></div>
+  </section>
   <section id="settings" class="set" aria-labelledby="set-title">
     <h2 id="set-title" class="page" data-t="tab.settings">Settings</h2>
     <div class="grp"><h3 id="phone-title" data-t="set.phone">My iPhone</h3>
       <button type="button" class="pick" data-phone aria-haspopup="dialog" aria-describedby="phone-title phone-why"><span id="phone-name">iPhone 17 Pro</span></button>
       <p id="phone-why" class="hint" data-t="phone.why">Every recipe adjusts to this iPhone.</p>
+    </div>
+    <div class="grp"><h3 id="work-set-title" data-t="w.settings">Pay and hours</h3>
+      <button type="button" class="pick" data-work-set aria-haspopup="dialog" aria-describedby="work-set-title work-set-why"><span class="work-sum">Not set yet</span></button>
+      <p id="work-set-why" class="hint" data-t="w.why">Counts your pay by the second as the workday goes by.</p>
+    </div>
+    <div class="grp"><h3 id="lang-title" data-t="set.lang">Language</h3>
+      <div class="dev sel"><span class="val" aria-hidden="true">Automatic</span><select id="lang" aria-labelledby="lang-title"><option value="auto">Automatic</option></select></div>
     </div>
     <div class="grp"><h3 id="text-title" data-t="set.text">Text Size</h3>
       <div class="text">
@@ -42,9 +54,6 @@
         <label class="sw"><span data-t="text.larger">Larger Accessibility Sizes</span><input type="checkbox" id="larger" role="switch"></label>
         <label class="sw"><span data-t="text.bold">Bold Text</span><input type="checkbox" id="bold" role="switch"></label>
       </div>
-    </div>
-    <div class="grp"><h3 id="lang-title" data-t="set.lang">Language</h3>
-      <div class="dev sel"><span class="val" aria-hidden="true">Automatic</span><select id="lang" aria-labelledby="lang-title"><option value="auto">Automatic</option></select></div>
     </div>
     <div class="grp"><h3 id="look-title" data-t="set.look">Appearance</h3>
       <div class="seg" role="group" aria-labelledby="look-title"><button type="button" data-look="system" data-t="look.system" aria-pressed="true">System</button><button type="button" data-look="light" data-t="look.light" aria-pressed="false">Light</button><button type="button" data-look="dark" data-t="look.dark" aria-pressed="false">Dark</button></div>
@@ -61,6 +70,7 @@
 <nav class="tabs" aria-label="Sections" data-t-aria="nav">
   <button type="button" data-tab="recipes"><svg aria-hidden="true"><use href="#i-all"/></svg><span data-t="tab.recipes">Recipes</span></button>
   <button type="button" data-tab="saved"><svg aria-hidden="true"><use href="#i-star"/></svg><span data-t="tab.saved">Saved</span></button>
+  <button type="button" data-tab="work"><svg aria-hidden="true"><use href="#i-work"/></svg><span data-t="tab.work">Work</span></button>
   <button type="button" data-tab="settings"><svg aria-hidden="true"><use href="#i-set"/></svg><span data-t="tab.settings">Settings</span></button>
 </nav>
 
@@ -74,6 +84,7 @@
   <p class="hint" data-t="phone.hint">Not sure? Open Settings › General › About and look at Model Name.</p>
   <p id="phone-other" class="hint" data-t="phone.other">Not in the list? Choose iPhone 16e if yours has one camera on the back, iPhone 15 if it has two, iPhone 15 Pro if it has three.</p>
 </div></dialog>
+<dialog id="wset" class="sheet" aria-labelledby="wset-title"><div class="xbar"><button type="button" class="x" data-close aria-label="Close" data-t-aria="close"><svg aria-hidden="true"><use href="#i-x"/></svg></button></div><div id="wform" class="sb" tabindex="-1"></div></dialog>
 <dialog id="edit" class="sheet" aria-labelledby="edit-title"><div class="xbar"><button type="submit" form="form" class="btn pri" data-t="save">Save</button><button type="button" class="x" data-close aria-label="Close" data-t-aria="close"><svg aria-hidden="true"><use href="#i-x"/></svg></button></div><form id="form" class="sb" novalidate tabindex="-1">
   <div id="form-body" class="sb"></div>
 </form></dialog>

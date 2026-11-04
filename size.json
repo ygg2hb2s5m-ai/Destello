@@ -1,9 +1,9 @@
 {
- "hash": "4be98786",
+ "hash": "43b4afe7",
  "files": {
   "app.html": {
-   "raw": 162504,
-   "gzip": 57045
+   "raw": 183166,
+   "gzip": 63372
   },
   "icon-180.png": {
    "raw": 1898,
@@ -18,8 +18,8 @@
    "gzip": 5778
   },
   "index.html": {
-   "raw": 163648,
-   "gzip": 57483
+   "raw": 184310,
+   "gzip": 63815
   },
   "manifest.webmanifest": {
    "raw": 510,

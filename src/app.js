@@ -1,6 +1,7 @@
 import { GROUPS, VIDEO_MODES, DEVICES, MODELS, SCREENS, OLDER, EVERYDAY, RECIPES, STYLES, OLD_STYLES, DEF, FOR, NEED, WORDS, norm } from './data.js';
 import { t, tr, setLang, detectLang, loadLang, lang, LANGS, EN } from './i18n.js';
 import { TZ } from './tz.js';
+import { CUR_FOR, CURRENCIES, BREAKS, PERS, safeWork, status, milestone, sameDay } from './pay.js';
 
 const $ = (s) => document.querySelector(s);
 const esc = (v) => String(v).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]);
@@ -1026,7 +1027,7 @@ function render() {
   if ($('#sun').textContent !== sunNow) $('#sun').textContent = sunNow;
   if (key) fl.querySelector(key)?.focus({ preventScroll: true });
   const any = home && (GROUPS.some(([g]) => S.f[g].length) || S.now || S.special);
-  let hits = home ? base.filter((r) => matches(r, S.f) && (!S.special || special(r))) : base;
+  let hits = home ? base.filter((r) => matches(r, S.f) && (!S.special || special(r))) : S.tab === 'work' ? [] : base;
   if (home && GROUPS.some(([g]) => S.f[g].length)) hits.sort((a, b) => score(b, S.f) - score(a, S.f));
   // Searching: recipes with every typed word, or when none has them all ("kids playing"), those with any of the
   // words; the most words matched first, then matches in the name before the note before the rest.
@@ -1056,9 +1057,10 @@ function render() {
   // The list is rebuilt only when what it shows changes: while typing, "sunse" and "sunset" find the same recipes.
   // One "These come close" line: none for the near matches when the whole list already is.
   const html = (near ? `<p class="near">${esc(t('search.near'))}</p>` : '') + hits.map((r) => card(r, d)).join('')
-    + (close.length ? (near ? '' : `<p class="near">${esc(t('search.close'))}</p>`) + close.map((r) => card(r, d)).join('') : '') || `<p class="empty">${esc(t(!home ? 'empty.saved' : S.q ? 'empty.all' : 'empty.choice'))}</p>`;
+    + (close.length ? (near ? '' : `<p class="near">${esc(t('search.close'))}</p>`) + close.map((r) => card(r, d)).join('') : '') || (S.tab === 'work' ? '' : `<p class="empty">${esc(t(!home ? 'empty.saved' : S.q ? 'empty.all' : 'empty.choice'))}</p>`);
   if (html !== shown) { $('#list').innerHTML = shown = html; fitCards(); }
   document.querySelectorAll('.tabs [data-tab]').forEach((b) => b.setAttribute('aria-current', b.dataset.tab === S.tab ? 'page' : 'false'));
+  renderWork();
   // The phone named in the header line and in Settings.
   const [a, b = ''] = t('lede', { phone: '\u0001' }).split('\u0001');
   // A particle written against the name (Korean 에, Japanese 向けの) stays on its line.
@@ -1134,24 +1136,28 @@ function applyStatic() {
   document.querySelectorAll('[data-t-ph]').forEach((el) => (el.placeholder = t(el.dataset.tPh)));
   document.querySelectorAll('[data-t-aria]').forEach((el) => el.setAttribute('aria-label', t(el.dataset.tAria)));
   $('#ver').textContent = t('version', { v: VERSION });
-  // Settings › Language: Automatic (showing what it resolves to), then every language by its own name.
-  const mode = store.get('lang', 'auto');
-  pick.innerHTML = `<option value="auto">${esc(t('lang.auto'))} · ${esc(LANGS[detectLang()])}</option>`
-    + Object.entries(LANGS).sort(([, x], [, y]) => x.localeCompare(y, 'en')).map(([c, n]) => `<option value="${c}" lang="${c}">${esc(n)}</option>`).join('');
-  pick.value = LANGS[mode] ? mode : 'auto';
+  pick.innerHTML = langOptions();
   mirror(pick);
   fitSearch(); fitBars();
 }
 // Language: Automatic follows the phone (Settings › General › Language & Region); a choice in Settings overrides it.
 const pick = $('#lang');
 const chosen = () => { const v = store.get('lang', 'auto'); return LANGS[v] ? v : detectLang(); };
+// The Language menu, in Settings and in Pay and hours: Automatic (showing what it resolves to), then every language by its own name.
+const langOptions = () => {
+  const mode = store.get('lang', 'auto'), cur = LANGS[mode] ? mode : 'auto';
+  return `<option value="auto"${cur === 'auto' ? ' selected' : ''}>${esc(t('lang.auto'))} · ${esc(LANGS[detectLang()])}</option>`
+    + Object.entries(LANGS).sort(([, x], [, y]) => x.localeCompare(y, 'en')).map(([c, n]) => `<option value="${c}" lang="${c}"${c === cur ? ' selected' : ''}>${esc(n)}</option>`).join('');
+};
+const chooseLang = (v) => { store.set('lang', v); useLang(chosen()); };
 async function useLang(l) {
   if (!(await loadLang(l))) l = 'en'; // offline before the pack was ever loaded: English
   setLang(l); applyStatic(); render();
   if (sheet.open) open(S.open);
   if (phones.open) choosePhone();
+  if (wset.open) openWorkSet(null, 'lang'); // its own language menu keeps the focus
 }
-pick.addEventListener('change', () => { mirror(pick); store.set('lang', pick.value); useLang(chosen()); });
+pick.addEventListener('change', () => { mirror(pick); chooseLang(pick.value); });
 // The search hint gives example words while they fit; otherwise "Search recipes", or just "Search", which at the
 // very largest sizes ends in "…" as on iPhone (never a cut letter).
 function fitSearch() {
@@ -1256,15 +1262,15 @@ function fitBars() {
   spans().forEach((x) => (x.style.fontSize = ''));
   if (over()) tabs.classList.add('tight');
   if (over() && document.documentElement.classList.contains('ax')) tabs.classList.add('tighter');
-  // The Duo's column is narrow: the longest label (Einstellungen, Αποθηκευμένα) sets the size, measured again after each
-  // step, since a fallback font (Telugu, Tamil) does not always shrink evenly; never under 10 px (the size of an iOS tab
-  // bar's labels), with the letters drawn a little closer if it must.
-  for (let i = 0; i < 5 && over() && RAIL(); i++) {
+  // Four labels at 375 points, or the Duo's narrow column: the longest label (Einstellungen, Αποθηκευμένα) sets the
+  // size, measured again after each step, since a fallback font (Telugu, Tamil) does not always shrink evenly; never
+  // under 10 px (the size of an iOS tab bar's labels), with the letters drawn a little closer if it must.
+  for (let i = 0; i < 5 && over(); i++) {
     const k = Math.min(...spans().map((x) => x.getBoundingClientRect().width / wide(x)));
     const px = Math.max(10, Math.floor(parseFloat(getComputedStyle(spans()[0]).fontSize) * Math.min(k, 0.97) * 10) / 10);
     spans().forEach((x) => (x.style.fontSize = px + 'px'));
   }
-  if (over() && RAIL()) tabs.classList.add('squeeze');
+  if (over()) tabs.classList.add('squeeze');
   tabs.classList.remove('measure');
   if (!seg.offsetParent) return; // measured when Settings shows
   seg.classList.remove('stack');
@@ -1313,6 +1319,181 @@ function setLook(v) {
 }
 $('.seg').addEventListener('click', (e) => { const b = e.target.closest('[data-look]'); if (b) setLook(b.dataset.look); });
 setLook(store.get('look', 'system'));
+
+// ---- Work: the day's pay, counted by the second --------------------------
+// What the person earns as the workday goes by, from the pay and hours set in Pay and hours (src/pay.js does the
+// arithmetic): the day's state, a countdown to the end, the amount so far to two decimals more than the currency
+// has, the rate per second, when the day's pay reaches its next round amount, the hours' progress and the month so far.
+// The screen is built once per change of what it is built from; each second only the numbers change, written in place,
+// so the focus, VoiceOver's place and the layout stay put.
+const WORK = { cfg: safeWork(store.get('work')), timer: 0, key: '', sig: '', pct: -1 };
+const saveWork = () => { store.set('work', WORK.cfg); };
+// The currency: chosen by hand, or the one that goes with the language.
+const curOf = () => WORK.cfg.cur || CUR_FOR[lang] || 'USD';
+const fmts = new Map();
+const fmt = (key, make) => { const k = lang + '|' + key; if (!fmts.has(k)) fmts.set(k, make()); return fmts.get(k); };
+// Money in the app language with Latin digits and the currency's short sign (¥, $, ₹), to its own decimals, plus
+// `extra` for the ticking amounts. A currency this browser does not know is shown as a plain number.
+const moneyFmt = (extra) => fmt(`money|${curOf()}|${extra}`, () => {
+  try {
+    const base = { style: 'currency', currency: curOf(), currencyDisplay: 'narrowSymbol', numberingSystem: 'latn' }, d = new Intl.NumberFormat(lang, base).resolvedOptions().maximumFractionDigits + extra;
+    return new Intl.NumberFormat(lang, { ...base, minimumFractionDigits: d, maximumFractionDigits: d });
+  } catch { return new Intl.NumberFormat(lang, { numberingSystem: 'latn', minimumFractionDigits: 2 + extra, maximumFractionDigits: 2 + extra }); }
+});
+const money = (v, extra = 0) => moneyFmt(extra).format(v);
+// A round amount (¥100, ₹5,000) without decimals it does not need.
+const moneyRound = (v) => (Number.isInteger(v) ? fmt('money0|' + curOf(), () => { try { return new Intl.NumberFormat(lang, { style: 'currency', currency: curOf(), currencyDisplay: 'narrowSymbol', numberingSystem: 'latn', minimumFractionDigits: 0 }); } catch { return new Intl.NumberFormat(lang, { numberingSystem: 'latn' }); } }).format(v) : money(v));
+const moneySign = () => { try { return moneyFmt(0).formatToParts(0).find((p) => p.type === 'currency')?.value || curOf(); } catch { return curOf(); } };
+// Hours, minutes and seconds in the language's own short units (2 hr 54 min 24 sec; 2 Std. 54 Min. 24 Sek.; 2小时54分钟24秒),
+// each number kept with its unit; a long duration wraps between them.
+const unit = (n, u, o = {}) => fmt(`unit|${u}|${JSON.stringify(o)}`, () => new Intl.NumberFormat(lang, { style: 'unit', unit: u, unitDisplay: 'short', numberingSystem: 'latn', maximumFractionDigits: 0, ...o })).format(n).replace(/\s/g, ' ');
+const dur = (s, secs = true) => { s = Math.max(0, Math.round(s)); const h = Math.floor(s / 3600), m = Math.floor((s % 3600) / 60); return [h && unit(h, 'hour'), (h || m) && unit(m, 'minute'), (secs || (!h && !m)) && unit(s % 60, 'second')].filter(Boolean).join(' '); };
+const hrs = (h) => unit(h, 'hour', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+const dateLine = (at) => fmt('date', () => new Intl.DateTimeFormat(lang, { weekday: 'long', day: 'numeric', month: 'long', numberingSystem: 'latn' })).format(at);
+const whenNext = (d) => d.toLocaleString(lang, { weekday: 'long', hour: 'numeric', minute: '2-digit', hourCycle: H, numberingSystem: 'latn' }).replace(/\s/g, ' ');
+const weekday = (d, w = 'short') => fmt('weekday|' + w, () => new Intl.DateTimeFormat(lang, { weekday: w })).format(new Date(2026, 10, 1 + d)); // 1 November 2026 is a Sunday
+// The week starts on the day it starts in the language's country (Sunday in the US, Saturday in Arabic, else Monday).
+const firstDay = () => { try { const L = new Intl.Locale(lang), w = L.getWeekInfo?.() ?? L.weekInfo; return w ? w.firstDay % 7 : 1; } catch { return 1; } };
+// The line about the next round amount the day's pay reaches.
+const fun = (st) => { const m = milestone(st); return !m ? '' : m.done ? t('w.full', { v: money(m.amount) }) : t('w.in', { t: dur(m.seconds, false), v: moneyRound(m.amount) }); };
+// A number is one line that never breaks inside: too wide for its card at a large text size, it shrinks (never under
+// six tenths of the Body size), measured only when its length or its room changes, so a ticking amount costs nothing.
+// Its box is clipped (.fit), so a wide number can never widen the page, as it would on a phone.
+const fitLine = (el) => {
+  const room = el.clientWidth;
+  if (el.dataset.len === String(el.textContent.length) && el.dataset.w === String(room)) return;
+  el.dataset.len = el.textContent.length; el.dataset.w = room;
+  el.style.fontSize = '';
+  const px = parseFloat(getComputedStyle(el).fontSize), floor = Math.max(17, parseFloat(getComputedStyle(document.body).fontSize) * 0.6);
+  if (el.scrollWidth > el.clientWidth + 1) el.style.fontSize = Math.max(floor, Math.floor(((px * el.clientWidth) / el.scrollWidth) * 10) / 10) + 'px';
+};
+const fitAmounts = () => document.querySelectorAll('#work-body .fit').forEach((el) => { delete el.dataset.w; fitLine(el); });
+addEventListener('resize', fitAmounts);
+const stopTick = () => { clearInterval(WORK.timer); clearTimeout(WORK.timer); WORK.timer = 0; };
+// Once a second, on the second, while the Work screen is on the screen.
+const startTick = () => { stopTick(); WORK.timer = setTimeout(() => { tickWork(); WORK.timer = setInterval(tickWork, 1000); }, 1000 - (Date.now() % 1000)); };
+const timeAt = (hmStr) => { const [h, m] = hmStr.split(':').map(Number); return new Date(2026, 0, 1, h, m); };
+function renderWork() {
+  const body = $('#work-body'), c = WORK.cfg;
+  if (c.off && !sameDay(new Date(c.off), new Date())) { c.off = 0; saveWork(); } // stopped on an earlier day: counting again
+  // What is set, in a line: the Pay and hours row in Settings and at the foot of the Work screen.
+  const sum = c.pay == null ? t('w.none') : `${t('w.per.' + c.per)} ${money(c.pay)} · ${hm(timeAt(c.start))}–${hm(timeAt(c.end))}`;
+  document.querySelectorAll('.work-sum').forEach((el) => { el.textContent = sum; });
+  if (S.tab !== 'work') return stopTick();
+  // Built again only when what it is built from changed (the language, the pay or the hours), so the focus and
+  // VoiceOver's place stay through every other render; otherwise just brought up to the second.
+  const sig = [lang, c.pay, c.per, c.cur, c.start, c.end, c.brk, c.brkMin, c.days.join('')].join('|');
+  if (sig === WORK.sig && body.firstElementChild) { if (c.pay != null) { tickWork(); startTick(); } return; }
+  WORK.sig = sig;
+  if (c.pay == null) { // first use
+    stopTick();
+    body.innerHTML = `<div class="w-start card"><h3>${esc(t('w.title'))}</h3><p>${esc(t('w.about'))}</p><div class="acts"><button type="button" class="btn pri" data-work-set aria-haspopup="dialog">${esc(t('w.setup'))}</button></div></div>`;
+    return;
+  }
+  body.innerHTML = `<section class="w-hero card" aria-labelledby="w-today"><p class="w-date"></p><p class="w-state" aria-live="polite"></p><p class="w-left"></p>
+<h3 id="w-today" class="w-label">${esc(t('w.today'))}</h3><p class="w-amount fit"></p><p class="w-rate"></p><p class="w-fun"></p>
+<div class="acts"><button type="button" id="w-toggle" class="btn"></button></div></section>
+<section class="w-card card" aria-labelledby="w-hours-h"><div class="w-ch"><h3 id="w-hours-h">${esc(t('w.hours'))}</h3><span class="w-pct fit" aria-hidden="true"></span></div><progress class="w-bar" max="100" value="0" aria-labelledby="w-hours-h"></progress><p class="w-worked"></p></section>
+<section class="w-card card" aria-labelledby="w-month-h"><div class="w-ch"><h3 id="w-month-h">${esc(t('w.month'))}</h3><span class="w-sum fit"></span></div><p class="hint">${esc(t('w.monthNote'))}</p>
+<dl class="w-rows"><div><dt>${esc(t('w.hourly'))}</dt><dd class="w-hourly fit"></dd></div><div><dt>${esc(t('w.dayPay'))}</dt><dd class="w-day fit"></dd></div><div><dt>${esc(t('w.monthPay'))}</dt><dd class="w-monthfull fit"></dd></div></dl></section>
+<button type="button" class="pick w-pick" data-work-set aria-haspopup="dialog"><span><span class="w-pick-h">${esc(t('w.settings'))}</span><span class="work-sum w-pick-v">${esc(sum)}</span></span></button>`;
+  WORK.key = ''; WORK.pct = -1; // the new bar starts empty
+  tickWork();
+  startTick();
+}
+function tickWork() {
+  const body = $('#work-body'), hero = body.querySelector('.w-hero');
+  if (!hero || document.visibilityState === 'hidden') return;
+  const c = WORK.cfg;
+  if (c.off && !sameDay(new Date(c.off), new Date())) { c.off = 0; saveWork(); } // midnight passed with the screen open
+  const st = status(c);
+  const set = (sel, v) => { const el = body.querySelector(sel); if (el.textContent === v) return; el.textContent = v; if (el.classList.contains('fit')) fitLine(el); };
+  const key = [st.state, st.frozen, st.at.getDate(), lang, c.cur].join();
+  if (key !== WORK.key) { // the day's state changed (or the screen was just built): the lines that depend on it
+    WORK.key = key;
+    hero.classList.toggle('off', st.frozen);
+    set('.w-date', dateLine(st.at));
+    set('.w-state', st.frozen ? t('w.paused') : t('w.' + st.state));
+    const b = $('#w-toggle'); b.textContent = t(st.frozen ? 'w.start' : 'w.stop'); b.classList.toggle('pri', st.frozen); // Start is the one dark button
+    set('.w-hourly', money(st.hourly)); set('.w-day', money(st.dayPay)); set('.w-monthfull', money(st.monthFull));
+  }
+  set('.w-left', st.frozen ? t('w.stoppedAt', { t: hm(st.at) }) : st.state === 'working' ? t('w.untilEnd', { t: dur(st.left) }) : st.state === 'lunch' ? t('w.backAt', { t: hm(st.lunchEnd) })
+    : st.state === 'before' ? t('w.untilStart', { t: dur(st.untilStart) }) : st.next ? t('w.next', { d: whenNext(st.next) }) : '');
+  set('.w-amount', money(st.earned, 2));
+  set('.w-rate', t('w.rate', { v: money(st.perSecond, 2) }));
+  set('.w-fun', fun(st));
+  // The bar moves a tenth of a percent at a time, so VoiceOver resting on it is not told every second.
+  const pct = Math.round(st.pct * 10) / 10;
+  set('.w-pct', fmt('pct', () => new Intl.NumberFormat(lang, { style: 'percent', numberingSystem: 'latn', minimumFractionDigits: 1, maximumFractionDigits: 1 })).format(pct / 100));
+  if (pct !== WORK.pct) { WORK.pct = pct; body.querySelector('.w-bar').value = pct; }
+  set('.w-worked', t('w.worked', { a: hrs(st.worked / 3600), b: hrs(st.paid / 3600) }));
+  set('.w-sum', money(st.monthSoFar));
+}
+$('#work-body').addEventListener('click', (e) => {
+  if (!e.target.closest('#w-toggle')) return;
+  WORK.cfg.off = WORK.cfg.off ? 0 : Date.now(); // stopped: today's numbers stay as they are until Start, or the next day
+  saveWork(); tickWork();
+  if (NATIVE) shell('haptic', 'tick');
+});
+document.addEventListener('visibilitychange', () => { if (S.tab !== 'work') return; document.visibilityState === 'visible' ? renderWork() : stopTick(); });
+// Another tab of the app changed the pay or hours: this one follows.
+addEventListener('storage', (e) => { if (e.key === 'sr.work') { WORK.cfg = safeWork(store.get('work')); if (wset.open) openWorkSet(null); renderWork(); } });
+
+// Pay and hours: a sheet, from the Work screen's row or its first-use button, or from Settings. Every change takes
+// effect at once and is kept; the X closes it.
+const wset = $('#wset'), wform = $('#wform');
+let wsetBack = null; // where it was opened from, for the focus when it closes
+const fieldsOf = () => Object.fromEntries([...wform.querySelectorAll('[name]')].map((el) => [el.name, el.value]));
+function openWorkSet(from, focusName) {
+  wsetBack = from || wsetBack;
+  const c = WORK.cfg, auto = CUR_FOR[lang] || 'USD';
+  const opt = (v, label, on) => `<option value="${esc(v)}"${on ? ' selected' : ''}>${esc(label)}</option>`;
+  const names = (() => { try { return new Intl.DisplayNames(lang, { type: 'currency' }); } catch { return null; } })();
+  const curName = (code) => { let n = ''; try { n = names?.of(code) || ''; } catch { /* unknown to this browser */ } return n && n !== code ? `${n} (${code})` : code; };
+  const sel = (name, options) => `<span class="sel"><span class="val" aria-hidden="true"></span><select name="${name}">${options}</select></span>`;
+  const day = (d) => `<button type="button" class="chip" data-day="${d}" aria-pressed="${c.days.includes(d)}" aria-label="${esc(weekday(d, 'long'))}">${esc(weekday(d))}</button>`; // VoiceOver hears the whole name
+  const first = firstDay();
+  wform.innerHTML = `<div class="sh"><h2 id="wset-title" tabindex="-1">${esc(t('w.settings'))}</h2></div><p class="hint">${esc(t('w.kept'))}</p>
+<section><h3>${esc(t('w.g.lang'))}</h3><div class="grid">
+<label class="fld"><span>${esc(t('set.lang'))}</span>${sel('lang', langOptions())}</label>
+<label class="fld"><span>${esc(t('w.f.cur'))}</span>${sel('cur', opt('', `${t('lang.auto')} · ${curName(auto)}`, !c.cur) + CURRENCIES.map((k) => opt(k, curName(k), c.cur === k)).join(''))}</label>
+</div></section>
+<section><h3>${esc(t('w.g.pay'))}</h3><div class="grid">
+<label class="fld"><span>${esc(t('w.f.per'))}</span>${sel('per', PERS.map((p) => opt(p, t('w.per.' + p), c.per === p)).join(''))}</label>
+<label class="fld"><span>${esc(t('w.f.pay'))}</span><span class="money"><b aria-hidden="true">${esc(moneySign())}</b><input type="number" name="pay" inputmode="decimal" min="0" step="any" value="${c.pay ?? ''}" placeholder="0" autocomplete="off"></span></label>
+</div></section>
+<section><h3>${esc(t('w.g.hours'))}</h3><div class="grid">
+<label class="fld"><span>${esc(t('w.f.start'))}</span><input type="time" name="start" value="${c.start}" required></label>
+<label class="fld"><span>${esc(t('w.f.end'))}</span><input type="time" name="end" value="${c.end}" required></label>
+<label class="fld"><span>${esc(t('w.f.brk'))}</span><input type="time" name="brk" value="${c.brk}" required></label>
+<label class="fld"><span>${esc(t('w.f.brkMin'))}</span>${sel('brkMin', BREAKS.map((m) => opt(m, m ? unit(m, 'minute') : t('w.noBreak'), c.brkMin === m)).join(''))}</label>
+</div>
+<div class="fld" role="group" aria-labelledby="w-days-h"><span id="w-days-h">${esc(t('w.f.days'))}</span><div class="chips days">${Array.from({ length: 7 }, (_, i) => day((first + i) % 7)).join('')}</div></div></section>`;
+  wform.querySelectorAll('select').forEach(mirror);
+  if (!wset.open) wset.showModal();
+  fitTitles();
+  wset.scrollTop = 0;
+  (focusName ? wform.querySelector(`[name="${focusName}"]`) : $('#wset-title')).focus({ preventScroll: true });
+}
+// Every field takes effect as it changes; the days as they are tapped. The sheet itself stays as it is (a time
+// picker in use is not dismissed); only the screen behind it follows.
+const applyWork = () => {
+  WORK.cfg = safeWork({ ...WORK.cfg, ...fieldsOf(), days: [...wform.querySelectorAll('[data-day][aria-pressed="true"]')].map((b) => +b.dataset.day) });
+  saveWork(); renderWork();
+  const sign = wform.querySelector('.money b'); if (sign && sign.textContent !== moneySign()) sign.textContent = moneySign(); // the currency changed
+};
+wform.addEventListener('input', (e) => {
+  const el = e.target;
+  if (el.tagName === 'SELECT') mirror(el);
+  if (el.name === 'lang') return chooseLang(el.value); // the whole app, this sheet included (useLang builds it again)
+  applyWork();
+});
+wform.addEventListener('click', (e) => { const b = e.target.closest('[data-day]'); if (b) { b.setAttribute('aria-pressed', b.getAttribute('aria-pressed') !== 'true'); applyWork(); } });
+wform.addEventListener('keydown', (e) => { if (e.key === 'Enter' && e.target.tagName === 'INPUT') { e.preventDefault(); e.target.blur(); } });
+wset.addEventListener('click', (e) => { if (e.target === wset || e.target.closest('[data-close]')) wset.close(); });
+// Back to the row or button it was opened from, or to the row that is on the screen (Set up has gone once pay is set).
+wset.addEventListener('close', () => { const b = wsetBack?.offsetParent ? wsetBack : [...document.querySelectorAll('[data-work-set]')].find((x) => x.offsetParent); b?.focus({ preventScroll: true }); });
+document.addEventListener('click', (e) => { const b = e.target.closest('[data-work-set]'); if (b) openWorkSet(b); });
 
 // A link ending in #recipe-id opens that recipe; #r=… carries someone's own recipe, which is added to Saved.
 function fromHash() {
