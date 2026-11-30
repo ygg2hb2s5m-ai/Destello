@@ -92,7 +92,13 @@ ok(href('privacy') && href('help') && STORE.every((l) => meta(l, 'privacy_url') 
 // The support page and privacy policy App Review opens: valid HTML, and the support page names every iPhone in the app.
 for (const p of ['privacy', 'support', 'sources']) ok((await new HtmlValidate(htmlRules).validateFile(new URL(`../site/${p}.html`, import.meta.url).pathname)).valid, `site/${p}.html is valid HTML`);
 ok(['privacy', 'support', 'sources'].every((p) => existsSync(new URL(`../dist/${p}.html`, import.meta.url)) && readFileSync(new URL(`../dist/${p}.html`, import.meta.url), 'utf8') === readFileSync(new URL(`../site/${p}.html`, import.meta.url), 'utf8')), 'the three site pages are built beside the app, so Deploy app publishes them at its address');
-ok(href('help').startsWith('https://ygg2hb2s5m-ai.github.io/destello/') && readFileSync(new URL('../.github/ISSUE_TEMPLATE/config.yml', import.meta.url), 'utf8').includes(href('help')), 'the app, the listings and the issue template point at the one public address, the app\'s own');
+// The web app's address follows main: Deploy app runs on every push and publishes once Pages is on, saying so (not
+// failing) while it is off; the repository's name sets the address's case, as GitHub Pages paths are case-sensitive.
+{ const wf = readFileSync(new URL('../.github/workflows/pages.yml', import.meta.url), 'utf8');
+  ok(wf.includes('on:\n  push:\n    branches: [main]\n  workflow_dispatch:') && wf.includes("if: needs.build.outputs.pages == 'true'") && wf.includes('gh api "repos/${{ github.repository }}/pages"'),
+    'Deploy app publishes on every push to main, and only once GitHub Pages is on');
+  ok(href('help') === 'https://ygg2hb2s5m-ai.github.io/Destello/support.html' && !/github\.io\/destello\//.test(readFileSync(new URL('../README.md', import.meta.url), 'utf8') + HTML), 'the address is spelled as the repository is named, Destello'); }
+ok(href('help').startsWith('https://ygg2hb2s5m-ai.github.io/Destello/') && readFileSync(new URL('../.github/ISSUE_TEMPLATE/config.yml', import.meta.url), 'utf8').includes(href('help')), 'the app, the listings and the issue template point at the one public address, the app\'s own');
 const SUPPORT = readFileSync(new URL('../site/support.html', import.meta.url), 'utf8');
 ok(DEVICES.every((d) => SUPPORT.includes(d.name + ',') || SUPPORT.includes(d.name + ' and') || SUPPORT.includes(d.name + '.')), 'the support page lists every iPhone the app knows');
 // Its answers match the app: Delete is at the bottom of your own recipe (not in the editor), and no link leads to a
@@ -1830,6 +1836,42 @@ for (const [dev, at48] of [['17p', true], ['17', true], ['18p', true], ['16p', t
   await ctx.close();
 }
 
+// In Safari on an iPhone, before the web app is on the Home Screen, a card on Recipes says how to put it there (after the
+// phone question, until it is closed), and Settings › About keeps the same line. Not on the Home Screen, not elsewhere.
+{
+  const UA_SAFARI = 'Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/27.0 Mobile/15E148 Safari/604.1';
+  const HOW = 'In Safari, tap Share (or ⋯, then Share), then Add to Home Screen. Destello then opens like an app and works offline.';
+  const visible = (p, sel) => p.evaluate((s) => { const el = document.querySelector(s); return !!el && !el.closest('[hidden]') && el.getBoundingClientRect().height > 0; }, sel);
+  let ctx = await phone(402, 874, { fresh: true, userAgent: UA_SAFARI }), page = await ctx.newPage();
+  await page.goto(url); await page.waitForSelector('#phones[open]');
+  ok(!(await visible(page, '#install')), 'Safari, first visit: no install card over the phone question');
+  await page.click('#phones [data-dev="17p"]'); await page.waitForSelector('#phones:not([open])', { state: 'attached' });
+  ok((await visible(page, '#install')) && (await text(page, '#install p')) === HOW && (await text(page, '#install h2')) === 'Put Destello on your Home Screen', 'Safari on an iPhone: the card says how to add Destello to the Home Screen');
+  const r = await page.evaluate(() => { const c = document.querySelector('#install').getBoundingClientRect(), q = document.querySelector('#q').getBoundingClientRect(); return { left: c.left, right: c.right, below: q.top >= c.bottom, sw: document.documentElement.scrollWidth }; });
+  ok(r.left >= 0 && r.right <= 402 && r.below && r.sw <= 402, 'the card sits above the search, within the screen ' + JSON.stringify(r));
+  await page.click('[data-install-close]');
+  ok(!(await visible(page, '#install')) && (await page.evaluate(() => document.activeElement?.id)) === 'q' && (await page.evaluate(() => localStorage.getItem('sr.install'))) === '"no"', 'closing the card hides it and moves on to the search');
+  await page.reload(); await page.waitForSelector('#q');
+  ok(!(await visible(page, '#install')), 'once closed, it stays closed');
+  await page.click('[data-tab="settings"]');
+  ok((await visible(page, '#install-how')) && (await text(page, '#install-how')) === HOW, 'Settings › About keeps the same line');
+  await ctx.close();
+  ctx = await phone(402, 874, { fresh: true, userAgent: UA_SAFARI }); page = await ctx.newPage();
+  await ctx.addInitScript(() => { localStorage.setItem('sr.dev', '"17p"'); Object.defineProperty(navigator, 'standalone', { get: () => true }); });
+  await page.goto(url); await page.waitForSelector('#q'); await page.click('[data-tab="settings"]');
+  ok(!(await visible(page, '#install')) && !(await visible(page, '#install-how')), 'on the Home Screen already: neither the card nor the line');
+  await ctx.close();
+  ctx = await phone(402, 874); page = await ctx.newPage();
+  await page.goto(url); await page.waitForSelector('#q');
+  ok(!(await visible(page, '#install')), 'not an iPhone or iPad: no card');
+  await ctx.close();
+  ctx = await phone(375, 667, { fresh: true, userAgent: UA_SAFARI }); page = await ctx.newPage();
+  await ctx.addInitScript(() => { for (const [k, v] of Object.entries({ dev: '"17p"', size: '11', ax: 'true', lang: '"de"' })) localStorage.setItem('sr.' + k, v); });
+  await page.goto(url); await page.waitForFunction(() => document.documentElement.lang === 'de');
+  ok(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth && document.querySelector('#install').getBoundingClientRect().right <= innerWidth), 'at the largest text size, in German, the card fits the screen');
+  await ctx.close();
+}
+
 // The settings audit of all 17 models (October 2026): a tip about a control the phone lacks is gated, the Duo's selfies
 // start closed (its Center Stage camera is on the outer display), and the back-camera selfie explains itself elsewhere.
 {
@@ -2125,7 +2167,7 @@ for (const [l, q, ok1, why] of [['en', 'kids at sunset', (ids) => !ids.includes(
   ok((await page.locator('#list .card[data-id^="u"]').count()) === 2 && (await page.locator('#list .card[data-id^="u"] [data-edit]').count()) === 2, 'own recipes list on Recipes too, with Edit');
   await page.click('[data-tab="settings"]');
   ok((await page.getAttribute('#help', 'href')).endsWith('/support.html') && (await text(page, '#help')) === 'Help and contact' && (await page.getAttribute('#privacy', 'href')).endsWith('/privacy.html')
-    && (await page.getAttribute('#sources', 'href')).endsWith('/destello/sources.html') && (await text(page, '#sources')) === 'Where the settings come from', 'About links to help, the privacy policy and where the settings come from');
+    && (await page.getAttribute('#sources', 'href')).endsWith('/Destello/sources.html') && (await text(page, '#sources')) === 'Where the settings come from', 'About links to help, the privacy policy and where the settings come from');
   ok((await text(page, '#phone-why')) === 'Every recipe adjusts to this iPhone.' && (await page.getAttribute('[data-phone].pick', 'aria-describedby')).includes('phone-why'), 'Settings says recipes follow the chosen iPhone');
   ok(!errors.length, 'own recipes: no page errors ' + errors.join(' | '));
   await ctx.close();

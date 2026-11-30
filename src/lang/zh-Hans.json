@@ -23,6 +23,8 @@
   "about.privacy": "隐私政策",
   "about.help": "帮助与联系",
   "about.sources": "设置的来源",
+  "install.title": "将 Destello 添加到主屏幕",
+  "install.how": "在 Safari 中轻点“共享”（或轻点 ⋯，再轻点“共享”），然后轻点“添加到主屏幕”。之后，Destello 会像 App 一样打开，离线也能使用。",
   "set.phone": "我的 iPhone",
   "set.text": "文字大小",
   "text.about": "拖动滑块，直到这段文字看起来清楚易读。",

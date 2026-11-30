@@ -1,6 +1,6 @@
 {
  "version": "0.1",
- "iteration": 210,
+ "iteration": 211,
  "log": [
   {
    "n": 1,
@@ -901,12 +901,17 @@
   {
    "n": 209,
    "change": "A browser address, and the help pages travel with it",
-   "details": "The app, the App Store listings and the issue template pointed at a public site (ygg2hb2s5m-ai.github.io/destello-site) that was never created, so every help, privacy and sources link on the web was dead. They now point at the app's own address, https://ygg2hb2s5m-ai.github.io/destello/, where the Deploy app workflow publishes the three site pages beside the app (the build copies site/*.html into dist/). README opens with that address ('Try it in your browser'), its Get it section gives the owner's three steps (make the repository public, Settings › Pages › Source: GitHub Actions, Actions › Deploy app), its screenshots are regenerated from the current build and described screen by screen, and APPSTORE.md no longer asks for a second repository. Tests: the pages are built beside the app, and the app, listings and issue template share the one address. The repository's visibility and Pages settings cannot be changed from this environment and stay with the owner."
+   "details": "The app, the App Store listings and the issue template pointed at a public site (ygg2hb2s5m-ai.github.io/Destello-site) that was never created, so every help, privacy and sources link on the web was dead. They now point at the app's own address, https://ygg2hb2s5m-ai.github.io/Destello/, where the Deploy app workflow publishes the three site pages beside the app (the build copies site/*.html into dist/). README opens with that address ('Try it in your browser'), its Get it section gives the owner's three steps (make the repository public, Settings › Pages › Source: GitHub Actions, Actions › Deploy app), its screenshots are regenerated from the current build and described screen by screen, and APPSTORE.md no longer asks for a second repository. Tests: the pages are built beside the app, and the app, listings and issue template share the one address. The repository's visibility and Pages settings cannot be changed from this environment and stay with the owner."
   },
   {
    "n": 210,
    "change": "Tone goes up for soft looks, down for deep blacks",
    "details": "The photographic review of November 2026 (three photographers over the 92 recipes, each finding re-verified by an independent checker) found the Tone axis of Photographic Styles used backwards in several recipes: on Apple's pad, Tone up lifts the shadows and softens contrast, Tone down deepens them and adds contrast. Instant Square and Film Portrait (soft, pastel, gentle shadows) now set Tone +30, and their tip reads 'Tone +30 keeps the dark parts soft and light' in all 33 languages (the number's sign, the same in every pack); Faded Film 35 and Ski Trip '84 (faded looks) go to Tone +30; Midday Shadows (deep shadows) and Noir Rain (high-contrast black and white) go to Tone −30. Three 0.5x recipes (Coastline Blue, Starry Sky, Northern Lights) carried an iPhone 18 Pro aperture the Ultra Wide cannot set, which never became a step and only showed as a contradiction when copied; it is dropped. Campfire turns Night mode off, since its seconds-long capture smears flames and faces; Playground Burst no longer locks focus on children who run toward the camera, as Sidelines already advised. The field comment states Tone's direction; the tip gate recognises a positive Tone. APPSTORE.md keeps the note on hosting the pages elsewhere."
+  },
+  {
+   "n": 211,
+   "change": "Add to Home Screen from Safari, at the right address",
+   "details": "So that Destello can be saved to the Home Screen from Safari: the repository's new name, Destello, sets the web app's address, https://ygg2hb2s5m-ai.github.io/Destello/ (GitHub Pages paths are case-sensitive, so every link in the app, the 33 App Store listings, the issue template and the docs now spells it so). The Deploy app workflow publishes the app, with its support, privacy and sources pages, on every push to main once Settings › Pages › Source: GitHub Actions is on; until then it builds, checks and says so instead of failing. In Safari on an iPhone or iPad, before the app is on the Home Screen, a card above the search says how to add it (Share, or ⋯ then Share on iOS 26, then Add to Home Screen; it then opens like an app and works offline): it appears after the phone question, goes once closed, and never shows on the Home Screen, in the App Store app or in the claude.ai preview; Settings › About keeps the same line. Both strings translated into the 32 languages with Apple's own labels where iOS has them, each checked by a second native-level reviewer. The screenshot tools keep the card out of the screenshots; README, FRAMEWORK and the support page give the address and the steps."
   }
  ]
 }

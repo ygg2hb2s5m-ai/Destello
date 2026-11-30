@@ -23,6 +23,8 @@
   "about.privacy": "Politique de confidentialité",
   "about.help": "Aide et contact",
   "about.sources": "D’où viennent les réglages",
+  "install.title": "Mettez Destello sur votre écran d’accueil",
+  "install.how": "Dans Safari, touchez Partager (ou ⋯, puis Partager), puis touchez Sur l’écran d’accueil. Destello s’ouvre alors comme une app et fonctionne hors ligne.",
   "set.phone": "Mon iPhone",
   "set.text": "Taille du texte",
   "text.about": "Faites glisser le curseur jusqu’à ce que ce texte soit facile à lire.",

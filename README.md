@@ -2,9 +2,9 @@
 
 **Step-by-step iPhone Camera settings for what you are shooting, made for your exact iPhone.**
 
-[![Checks](https://github.com/ygg2hb2s5m-ai/destello/actions/workflows/checks.yml/badge.svg)](https://github.com/ygg2hb2s5m-ai/destello/actions/workflows/checks.yml)
+[![Checks](https://github.com/ygg2hb2s5m-ai/Destello/actions/workflows/checks.yml/badge.svg)](https://github.com/ygg2hb2s5m-ai/Destello/actions/workflows/checks.yml)
 
-**Try it in your browser: [ygg2hb2s5m-ai.github.io/destello](https://ygg2hb2s5m-ai.github.io/destello/)** (on an
+**Try it in your browser: [ygg2hb2s5m-ai.github.io/Destello](https://ygg2hb2s5m-ai.github.io/Destello/)** (on an
 iPhone, open it in Safari and add it to the Home Screen; it then works offline).
 
 Destello is a guide to the iPhone Camera app: 92 step-by-step camera settings ("recipes") for a
@@ -60,7 +60,7 @@ reviews for iOS 26 and 27 (October 2026); they are the `DEVICES` list in `src/da
 ### Where the settings come from
 
 Every capability flag of the 17 profiles, and every notable feature a model lacks, has a source in
-[docs/SOURCES.md](docs/SOURCES.md) (and, for the app's users, [sources.html](https://ygg2hb2s5m-ai.github.io/destello/sources.html) beside the support page): Apple's tech
+[docs/SOURCES.md](docs/SOURCES.md) (and, for the app's users, [sources.html](https://ygg2hb2s5m-ai.github.io/Destello/sources.html) beside the support page): Apple's tech
 specs, iPhone User Guide and newsroom first, a named review where Apple's page is silent, with the words quoted. A test
 keeps the list complete and both pages current.
 
@@ -74,15 +74,15 @@ chosen in Settings.
 
 ## Get it
 
-- **In the browser.** Open [ygg2hb2s5m-ai.github.io/destello](https://ygg2hb2s5m-ai.github.io/destello/) in
-  Safari on the iPhone, tap **Share › Add to Home Screen**, and open it from the Home Screen. It
+- **In the browser.** Open [ygg2hb2s5m-ai.github.io/Destello](https://ygg2hb2s5m-ai.github.io/Destello/) in
+  Safari on the iPhone, tap **Share** (on iOS 26 and later, **⋯ › Share**) **› Add to Home Screen**, and open it from
+  the Home Screen. In Safari the app shows the same steps on its first screen until you close them. It
   runs full screen and works offline after the first visit. The support page, the privacy policy and
-  [where the settings come from](https://ygg2hb2s5m-ai.github.io/destello/sources.html) live at the same
+  [where the settings come from](https://ygg2hb2s5m-ai.github.io/Destello/sources.html) live at the same
   address. Every push to `main` and every pull request is checked on GitHub: lint, build, HTML
   validation and the full test suite (`.github/workflows/checks.yml`). The address is served by GitHub
-  Pages from this repository: it needs the repository public (or a paid plan), **Settings › Pages ›
-  Source: GitHub Actions**, and **Actions › Deploy app › Run workflow** (`.github/workflows/pages.yml`)
-  after each change worth publishing.
+  Pages from this repository: once **Settings › Pages › Source: GitHub Actions** is on, every push to `main`
+  publishes the app there (`.github/workflows/pages.yml`; **Actions › Deploy app › Run workflow** does it by hand).
 - **From the App Store.** `ios/Destello.xcodeproj` wraps the same app in a WKWebView served from
   the app bundle: it recognises the iPhone model and uses the system share sheet and haptics.
   [APPSTORE.md](APPSTORE.md) is the step-by-step release guide, from Apple Developer enrolment to
@@ -139,7 +139,7 @@ node tools/iterate.mjs "Short summary" "What changed and why."
 
 Lints, builds, runs every test and, if all pass, commits one iteration locally with the summary as
 the subject (`Iteration N: …`, at most 72 characters) and the details as the body; `git push`
-sends it to GitHub, which runs the checks (publishing the web app is the separate Deploy app workflow). The version stays 0.1 during development and changes only when the owner asks; there
+sends it to GitHub, which runs the checks and publishes the web app (the Deploy app workflow). The version stays 0.1 during development and changes only when the owner asks; there
 is no changelog beyond `iterations.json` and the commit history.
 
 ## Contributing

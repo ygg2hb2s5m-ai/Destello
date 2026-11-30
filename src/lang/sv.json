@@ -23,6 +23,8 @@
   "about.privacy": "Integritetspolicy",
   "about.help": "Hjälp och kontakt",
   "about.sources": "Varifrån inställningarna kommer",
+  "install.title": "Lägg Destello på din hemskärm",
+  "install.how": "Tryck på Dela i Safari (eller på ⋯ och sedan på Dela) och därefter på Lägg till på hemskärmen. Då öppnas Destello som en app och fungerar offline.",
   "set.phone": "Min iPhone",
   "set.text": "Textstorlek",
   "text.about": "Dra reglaget tills den här texten är lätt att läsa.",

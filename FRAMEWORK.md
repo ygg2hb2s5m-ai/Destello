@@ -27,8 +27,9 @@ Non-goals (for now): controlling the camera directly, cloud sync, accounts.
 **Progressive Web App (PWA), plain HTML/CSS/JS, one app file plus one small file per language.**
 
 - A native SwiftUI app needs Xcode on a Mac plus Apple signing. A PWA runs on
-  iPhone today: open the URL in Safari → Share → *Add to Home Screen*. It then
-  launches full-screen with its own icon and works offline.
+  iPhone today: open https://ygg2hb2s5m-ai.github.io/Destello/ in Safari → Share (iOS 26: ⋯ → Share) →
+  *Add to Home Screen*. It then launches full-screen with its own icon and works offline. In Safari, a card on
+  Recipes (until closed) and a line in Settings › About say how; every push to `main` publishes the site.
 - One HTML file with inline CSS/JS (and English) = one request, easy to cache, easy to host
   (GitHub Pages, Netlify, any static host). Other languages are `lang/<code>.json` files, loaded by the page only
   when used; the service worker stores all of them at install, so any language works offline from the first visit
@@ -328,6 +329,9 @@ about 2.6 MB: one app file plus one file per language, all stored for offline us
     addresses; the property lists, the privacy manifest against the Swift code, the Xcode project, the bundled
     web app, the icon and the screenshots; then the placeholders still to fill in (a reminder, not a failure)
   - every recipe's sheet reads cleanly, with steps, on all 17 phones; no tip names a control the phone lacks
+  - the web app's address: the Deploy app workflow publishes on every push once Pages is on, at the address spelled
+    as the repository is named; in Safari on an iPhone, the Add to Home Screen card (after the phone question, until
+    closed, never on the Home Screen) and its line in Settings › About
   - messages at the largest text size keep their button on screen (German, Hungarian, Tamil; the Duo too); the Duo's
     column cuts no label in eleven languages at two sizes, whichever tab is current; a dimmed choice's message
   - recognising the iPhone: the screen table (every model has its screen, only the Air and the Duo one of their own,

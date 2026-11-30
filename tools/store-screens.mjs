@@ -42,7 +42,7 @@ async function run(locale, dir, size, shots) {
   }));
   const page = await ctx.newPage();
   await page.clock.setFixedTime(new Date('2026-10-12T16:50:00Z')); // 17:50 in London: golden hour
-  await page.addInitScript((dev) => localStorage.setItem('sr.dev', JSON.stringify(dev)), size === 'duo' ? 'duo' : '17pm');
+  await page.addInitScript((dev) => { localStorage.setItem('sr.dev', JSON.stringify(dev)); localStorage.setItem('sr.install', '"no"'); }, size === 'duo' ? 'duo' : '17pm');
   await page.goto(`http://localhost:${server.address().port}/`);
   await page.waitForFunction((l) => document.documentElement.lang === l, detectLang([locale])); // the language pack is in
   const shot = (name) => page.screenshot({ path: join(out, dir, `${size}-${name}.png`) });

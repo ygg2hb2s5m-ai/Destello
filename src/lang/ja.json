@@ -23,6 +23,8 @@
   "about.privacy": "プライバシーポリシー",
   "about.help": "ヘルプとお問い合わせ",
   "about.sources": "設定の出どころ",
+  "install.title": "Destelloをホーム画面に追加しましょう",
+  "install.how": "Safariで「共有」（または「⋯」のあと「共有」）をタップしてから、「ホーム画面に追加」をタップします。その後は、DestelloがAppのように開き、オフラインでも使えます。",
   "set.phone": "お使いのiPhone",
   "set.text": "テキストサイズ",
   "text.about": "この文字が読みやすくなるまで、スライダをドラッグします。",

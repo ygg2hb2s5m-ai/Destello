@@ -138,6 +138,10 @@ const sameIds = (raw, list) => JSON.stringify([].concat(raw || []).map((r) => r?
 // Inside the App Store app a native shell runs this page. Before any script runs it sets
 // window.destello = { native: true, model: 'iPhone18,1' }; messages to it go through window.webkit.
 const NATIVE = window.destello?.native ? window.destello : null;
+// The web app in Safari on an iPhone or iPad, not yet on the Home Screen: a card on Recipes (until it is closed) and a
+// line in Settings › About say how to put it there. Not in the App Store app, the claude.ai preview or a Home Screen app.
+const CAN_INSTALL = PWA && !NATIVE && !(navigator.standalone === true || matchMedia('(display-mode: standalone)').matches)
+  && (/\biP(hone|od|ad)\b/.test(navigator.userAgent) || (/Macintosh/.test(navigator.userAgent) && navigator.maxTouchPoints > 1));
 const shell = (name, body) => { try { window.webkit.messageHandlers[name].postMessage(body ?? ''); } catch { /* no shell listening */ } };
 const SEEN = seen(); // the iPhone this is, as far as the page can tell (which iPhone, below)
 // sr.dev stays the model the steps are for; sr.auto is what it was recognised from while it follows the iPhone
@@ -548,6 +552,7 @@ phones.addEventListener('click', (e) => {
 // (After a linked recipe opens, so it shows in the recipe.)
 phones.addEventListener('close', () => { if (store.get('dev') == null) setTimeout(() => { if (!toastWaits && !$('#toast').childElementCount) toast(t('phone.assumed', { dev: device().name }), t('phone.pick'), choosePhone); }); });
 document.addEventListener('click', (e) => { if (e.target.closest('[data-phone]')) choosePhone(); });
+$('[data-install-close]').addEventListener('click', () => { store.set('install', 'no'); $('#install').hidden = true; $('#q').focus({ preventScroll: true }); });
 
 // ---- editor ("Make my version") -----------------------------------------
 const form = $('#form'), editDlg = $('#edit'), fe = (n) => form.elements.namedItem(n);
@@ -1016,6 +1021,8 @@ function filters(base) {
 let shown = ''; // the list as last rendered
 function render() {
   fitRail(); // the phone may have changed
+  $('#install').hidden = !(CAN_INSTALL && store.get('dev') != null && store.get('install') !== 'no'); // after the phone question
+  $('#install-how').hidden = !CAN_INSTALL;
   const d = device(), home = S.tab === 'recipes', base = pool();
   document.body.dataset.view = S.tab; // Saved hides the questions; Settings swaps the list for the settings page
   // The questions are rebuilt on every change; keep keyboard focus on the chip that was used.

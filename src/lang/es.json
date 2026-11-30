@@ -23,6 +23,8 @@
   "about.privacy": "Política de privacidad",
   "about.help": "Ayuda y contacto",
   "about.sources": "De dónde vienen los ajustes",
+  "install.title": "Pon Destello en tu pantalla de inicio",
+  "install.how": "En Safari, toca Compartir (o ⋯ y luego Compartir) y después Añadir a pantalla de inicio. A partir de ahí, Destello se abre como una app y funciona sin conexión.",
   "set.phone": "Mi iPhone",
   "set.text": "Tamaño del texto",
   "text.about": "Arrastra el regulador hasta que este texto se lea bien.",

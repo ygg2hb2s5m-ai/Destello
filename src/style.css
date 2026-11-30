@@ -215,6 +215,11 @@ details[open] > summary > span::before { transform: rotate(45deg) }
 .opt[aria-pressed="true"] { background: var(--fg); color: var(--bg) }
 #phones .all { display: flex; width: 100%; min-height: 52px; padding-inline: min(1rem, 16px); justify-content: flex-start; text-align: start; white-space: normal; overflow-wrap: anywhere } /* wraps at the largest sizes, long words too */
 .hint { margin: 0; color: var(--mut); font-size: var(--t-co) }
+/* In Safari, before the web app is on the Home Screen: how to put it there, until closed */
+.install { display: flex; align-items: flex-start; gap: .75rem; margin: 0 0 1rem; padding: .85rem min(1rem, 18px); border-radius: 18px; background: var(--card) }
+.install > div { flex: 1; min-width: 0 }
+.install h2 { margin: 0 0 .25rem; font-size: var(--t-sh); font-weight: var(--w7); line-height: 1.25 }
+.install p { margin: 0; color: var(--mut); font-size: var(--t-co) }
 .grp .hint { padding-inline: 4px }
 #form-body .hint { margin: -.35rem 0 1rem }
 

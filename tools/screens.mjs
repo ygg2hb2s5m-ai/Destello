@@ -87,6 +87,7 @@ const UA = 'Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/6
 for (const [name, w, h, tour] of [['duo-closed', 466, 678, async (p) => { await p.tap('[data-special]'); await p.evaluate(() => scrollTo(0, 0)); await p.waitForTimeout(400); }],
   ['duo-open', 951, 669, async (p) => { await p.tap('.card[data-id="golden-portrait"] .open'); await p.waitForTimeout(400); await p.evaluate(() => document.querySelector('#sheet').scrollBy({ top: 300, behavior: 'instant' })); for (const n of [1, 2]) await p.tap(`.check li:nth-child(${n}) input`); await p.waitForTimeout(400); }]]) {
   const duo = await browser.newContext({ viewport: { width: w, height: h }, screen: { width: w, height: h }, deviceScaleFactor: 3, isMobile: true, hasTouch: true, serviceWorkers: 'block', userAgent: UA, timezoneId: 'Europe/London', locale: 'en-GB' });
+  await duo.addInitScript(() => localStorage.setItem('sr.install', '"no"')); // no install card in the screenshots
   await duo.addInitScript(() => addEventListener('DOMContentLoaded', () => {
     const st = document.createElement('style');
     st.textContent = ':root{--sar:84px!important;--sab:34px!important;--dock-b:28px!important}.sb{padding-bottom:58px!important}';

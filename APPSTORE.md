@@ -11,7 +11,7 @@ Apple's own pages in October 2026. Where a step happens on Apple's site, the pat
 | `ios/Destello/` | Five short Swift files, `Info.plist`, the privacy manifest, the icon set and `Web/` (the built app; `node tools/build.mjs` refreshes it). |
 | `fastlane/metadata/` | The App Store text in all 33 languages: name, subtitle, description, keywords, promotional text, URLs; plus category, copyright and the notes for App Review. |
 | `fastlane/screenshots/` | App Store screenshots in English and Spanish at the required size (1206 × 2622), the large one (1320 × 2868) and the iPhone Duo's (2853 × 2007), made by `node tools/store-screens.mjs` (which makes them in any of the 33 store languages on request). |
-| `site/privacy.html`, `site/support.html`, `site/sources.html` | The privacy policy and support page the App Store asks for, and the page that traces every setting to Apple's pages (the support page links to it). They are published with the app at `https://ygg2hb2s5m-ai.github.io/destello/` (step 0). |
+| `site/privacy.html`, `site/support.html`, `site/sources.html` | The privacy policy and support page the App Store asks for, and the page that traces every setting to Apple's pages (the support page links to it). They are published with the app at `https://ygg2hb2s5m-ai.github.io/Destello/` (step 0). |
 | `.github/workflows/ios.yml` | Builds and uploads the app from GitHub without a Mac (started by hand). |
 
 `node tools/test.mjs` checks this package too, no Mac needed: the property lists parse, the privacy manifest covers
@@ -39,11 +39,11 @@ technology (Guidelines 2.5.2 and 4.2).
    inner display; built with an older one, it runs there in a smaller window). **Without a Mac**, the GitHub workflow in this repository builds and uploads the app
    on GitHub's macOS computers (step 5B).
 3. **Two web pages**: the privacy policy and the support page must be reachable by Apple's reviewers (Guideline 2.1
-   rejects placeholder or dead links). The pages are published with the app at `https://ygg2hb2s5m-ai.github.io/destello/`: make the
+   rejects placeholder or dead links). The pages are published with the app at `https://ygg2hb2s5m-ai.github.io/Destello/`: make the
    repository **public** (Settings › General › Danger Zone › Change visibility; a private repository needs a paid plan
    for Pages), turn on **Settings › Pages › Source: GitHub Actions**, then run **Actions › Deploy app › Run workflow**,
    which builds the app and copies the three files from `site/` beside it. The addresses are then
-   `https://ygg2hb2s5m-ai.github.io/destello/privacy.html`, `…/support.html` and `…/sources.html`, which is what the app, the
+   `https://ygg2hb2s5m-ai.github.io/Destello/privacy.html`, `…/support.html` and `…/sources.html`, which is what the app, the
    listings (`fastlane/metadata/*/privacy_url.txt`, `support_url.txt`) and the issue template already link to. If you host them
    elsewhere, change that address in `src/index.html` (the three links in Settings › About), in every
    `fastlane/metadata/*/privacy_url.txt` and `support_url.txt` and in `.github/ISSUE_TEMPLATE/config.yml`, and rebuild; the

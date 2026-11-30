@@ -8,6 +8,7 @@ export const EN = {
   'tab.recipes': 'Recipes', 'tab.saved': 'Saved', 'tab.settings': 'Settings', 'nav': 'Sections', 'skip': 'Skip to the recipes', 'filters': 'Filters',
   'count': '{n} recipe|{n} recipes', 'fine': 'Checked against Apple\'s iOS 27 Camera pages and reviews, October 2026. Values are starting points.',
   'version': 'Version {v}.', 'about.privacy': 'Privacy Policy', 'about.help': 'Help and contact', 'about.sources': 'Where the settings come from',
+  'install.title': 'Put Destello on your Home Screen', 'install.how': 'In Safari, tap Share (or ⋯, then Share), then Add to Home Screen. Destello then opens like an app and works offline.',
   'set.phone': 'My iPhone', 'set.text': 'Text Size', 'text.about': 'Drag the slider until this text is easy to read.', 'text.larger': 'Larger Accessibility Sizes', 'text.bold': 'Bold Text',
   'set.look': 'Appearance', 'set.about': 'About', 'set.lang': 'Language', 'lang.auto': 'Automatic', 'look.system': 'System', 'look.light': 'Light', 'look.dark': 'Dark',
   'phone.title': 'Which iPhone do you have?', 'phone.hint': 'Not sure? Open Settings › General › About and look at Model Name.',

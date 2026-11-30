@@ -23,6 +23,8 @@
   "about.privacy": "Polityka prywatności",
   "about.help": "Pomoc i kontakt",
   "about.sources": "Skąd pochodzą ustawienia",
+  "install.title": "Umieść Destello na ekranie początkowym",
+  "install.how": "W Safari stuknij w Udostępnij (lub w ⋯, a potem w Udostępnij), a następnie w Do ekranu początkowego. Destello otwiera się wtedy jak aplikacja i działa offline.",
   "set.phone": "Mój iPhone",
   "set.text": "Wielkość tekstu",
   "text.about": "Przeciągaj suwak, aż ten tekst będzie łatwo czytać.",

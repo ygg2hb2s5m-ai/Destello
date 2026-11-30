@@ -23,6 +23,8 @@
   "about.privacy": "Adatvédelmi irányelvek",
   "about.help": "Súgó és kapcsolat",
   "about.sources": "Honnan származnak a beállítások",
+  "install.title": "Tegye a Destello appot a Főképernyőre",
+  "install.how": "A Safariban koppintson a Megosztás gombra (vagy a ⋯, majd a Megosztás gombra), aztán a Főképernyőhöz adás lehetőségre. A Destello ezután úgy nyílik meg, mint egy app, és internet nélkül is működik.",
   "set.phone": "Az én iPhone-om",
   "set.text": "Szövegméret",
   "text.about": "Húzza a csúszkát, amíg ez a szöveg jól olvasható nem lesz.",
