@@ -34,9 +34,9 @@ technology (Guidelines 2.5.2 and 4.2).
    Nothing can be uploaded without it. After enrolling, open https://appstoreconnect.apple.com once and accept the
    agreements under Business (the Account Holder must do this before an app record can be created). A free app needs
    no Paid Apps Agreement, tax forms or bank details.
-2. **A Mac with Xcode 27.1 or later** is the simplest way to build (Xcode 26 also works, and Apple requires Xcode 26
-   or newer for uploads since April 2026, but only the iOS 27.1 SDK in Xcode 27.1 lets the app fill the iPhone Duo's
-   inner display; built with an older one, it runs there in a smaller window). **Without a Mac**, the GitHub workflow in this repository builds and uploads the app
+2. **A Mac with Xcode 27.1 or later** is the simplest way to build (Apple requires Xcode 26 or newer for uploads since
+   April 2026 and the iOS 27 SDK from April 2027, and only the iOS 27.1 SDK in Xcode 27.1 lets the app fill the iPhone
+   Duo's inner display; built with an older one, it runs there in a smaller window). **Without a Mac**, the GitHub workflow in this repository builds and uploads the app
    on GitHub's macOS computers (step 5B).
 3. **Two web pages**: the privacy policy and the support page must be reachable by Apple's reviewers (Guideline 2.1
    rejects placeholder or dead links). The pages are published with the app at `https://ygg2hb2s5m-ai.github.io/Destello/`: make the
@@ -163,6 +163,7 @@ first, as in step 3):
 | General › App Information › Age Rating | answer **None** / **No** to every question (including “Unrestricted Web Access”, the social-media questions, medical, gambling, loot boxes) → **4+** | |
 | General › App Privacy | Privacy Policy URL; then Get Started › **No, we do not collect data from this app** › Publish (the label reads “Data Not Collected”) | |
 | General › Pricing and Availability | Price **Free**; all countries; under “iPhone and iPad Apps on Apple Vision Pro” and “… on Apple Silicon Mac” you may untick availability (the app is laid out for iPhone) | |
+| App Accessibility (Accessibility Nutrition Labels, iPhone) | **Yes**, then tick **Larger Text** (Text Size reaches 310%), **Dark Interface**, **Differentiate Without Color Alone** (chosen choices are filled, not only coloured: check once in Grayscale), **Sufficient Contrast** (contrast checked in light and dark; Bold Text, Increase Contrast and Reduce Transparency followed) and **Reduced Motion**. Tick **VoiceOver** and **Voice Control** only after doing the common tasks with each on your iPhone, as Apple's criteria ask: the tests check names, roles and focus, not the screen reader itself. Leave **Captions** and **Audio Descriptions** unticked (no video or audio). Accessibility URL: `https://ygg2hb2s5m-ai.github.io/Destello/support.html#accessibility`. Voluntary for now and required later; it can be published once a version is live. | Apple's “Overview of Accessibility Nutrition Labels” and evaluation criteria |
 | App Review Information | contact name, phone (international format), e-mail; Sign-in required: **No**; Notes | `fastlane/metadata/review_information/notes.txt` |
 | Version Release | Manually release, or automatically after review | |
 
@@ -192,10 +193,28 @@ phone-model recognition, system share sheet, haptics, Dynamic Type, appearance, 
 device. If a reviewer still objects, reply with those points in the Resolution Center; the documented reversals of
 4.2 rejections came from exactly such an explanation plus the absence of any web-loaded content.
 
+## Apple's iPhone Duo checklist
+
+Apple's “Three steps to make your app shine on iPhone Duo” (developer.apple.com/iphone-duo/prepare, read December 2026),
+and where Destello stands:
+
+- **Build with the iOS 27.1 SDK.** The app then fills the whole display, with tab bars vertical below the status bar.
+  The upload workflow builds with Xcode 27.1, and the page puts its navigation in a column at the right edge there.
+- **Fix patterns.** The Swift shell uses none of `UIScreen.main`, device or interface orientation, idiom checks or fixed
+  screen sizes; the test suite fails if one appears. The page lays out from its own window size and lays out again on
+  every resize. Screen sizes are read only to recognise the iPhone model, which decides the camera steps, never the
+  layout. The one model-based layout choice is the Duo's side column, chosen from the recognised model and the window's
+  shape, because Safari keeps web pages out of the Duo's status column, so its safe-area insets cannot tell.
+- **Test resizing** in the iPhone Duo simulator in Xcode 27.1, folding and unfolding (needs a Mac: M6 in FRAMEWORK.md).
+- **Product page.** The 2853 × 2007 screenshots show the “optimized for iPhone Duo” badge. In a featuring nomination,
+  Helpful Details can say the app is optimized for iPhone Duo, in every pose.
+
 ## Later releases
 
 `node tools/build.mjs` refreshes `ios/Destello/Web/` from the current source; commit it with the rest. Raise
 `MARKETING_VERSION` in `project.pbxproj`, upload a new build (step 5), write the “What's New” text, submit. From
-April 2027 Apple requires iPhone Duo screenshots of every app built with the iOS 27.1 SDK or newer; `fastlane/screenshots`
-already has them (App Store Connect takes the outer display's 1398 × 2034 or the inner display's 2007 × 2853, upright
-or turned). Apple has not yet announced a minimum SDK for 2027; it has raised it every April so far, so expect Xcode 27.
+April 2027 Apple requires iOS apps to be built with the iOS 27 SDK or later and to target iOS 15 or later
+(developer.apple.com/app-store/submitting, December 2026): Destello builds with Xcode 27.1 and targets iOS 26, so it
+meets both, and the test suite keeps the target at iOS 15 or later. Apple also requires iPhone Duo screenshots of every
+app built with the iOS 27.1 SDK or newer; `fastlane/screenshots` already has them (App Store Connect takes the outer
+display's 1398 × 2034 or the inner display's 2007 × 2853, upright or turned).

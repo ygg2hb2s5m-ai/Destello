@@ -92,6 +92,19 @@ ok(href('privacy') && href('help') && STORE.every((l) => meta(l, 'privacy_url') 
 // The support page and privacy policy App Review opens: valid HTML, and the support page names every iPhone in the app.
 for (const p of ['privacy', 'support', 'sources']) ok((await new HtmlValidate(htmlRules).validateFile(new URL(`../site/${p}.html`, import.meta.url).pathname)).valid, `site/${p}.html is valid HTML`);
 ok(['privacy', 'support', 'sources'].every((p) => existsSync(new URL(`../dist/${p}.html`, import.meta.url)) && readFileSync(new URL(`../dist/${p}.html`, import.meta.url), 'utf8') === readFileSync(new URL(`../site/${p}.html`, import.meta.url), 'utf8')), 'the three site pages are built beside the app, so Deploy app publishes them at its address');
+// Apple's requirements, read December 2026 (developer.apple.com/app-store/submitting and /iphone-duo/prepare): from
+// April 2027 apps target iOS 15 or later, and the iPhone Duo checklist bans sizing from the main screen, layout by
+// orientation or idiom, and windows made from the screen's bounds. The support page carries the accessibility details
+// the Accessibility Nutrition Labels link to, and Text Size reaches the 200% Apple's Larger Text criteria ask for.
+{ const pbx = readFileSync(new URL('../ios/Destello.xcodeproj/project.pbxproj', import.meta.url), 'utf8');
+  const targets = [...pbx.matchAll(/IPHONEOS_DEPLOYMENT_TARGET = ([\d.]+);/g)].map((m) => parseFloat(m[1]));
+  ok(targets.length && targets.every((v) => v >= 15), `the app targets iOS 15 or later, as Apple requires from April 2027 (${targets.join(', ')})`);
+  const swift = readdirSync(new URL('../ios/Destello/', import.meta.url)).filter((f) => f.endsWith('.swift')).map((f) => readFileSync(new URL('../ios/Destello/' + f, import.meta.url), 'utf8')).join('\n');
+  const banned = [/UIScreen\.main/, /UIDevice\.current\.orientation/, /statusBarOrientation/, /interfaceOrientation/, /userInterfaceIdiom/, /UIWindow\(frame:/].filter((re) => re.test(swift));
+  ok(!banned.length, 'the Swift shell avoids what Apple\'s iPhone Duo checklist names: main-screen sizes, orientation, idiom ' + banned.join(' '));
+  const sup = readFileSync(new URL('../site/support.html', import.meta.url), 'utf8'), pct = readFileSync(new URL('../src/app.js', import.meta.url), 'utf8').match(/const PCT = \[([\d, ]+)\]/)[1].split(',').map(Number);
+  ok(sup.includes('<h2 id="accessibility">Accessibility</h2>') && sup.includes(`up to ${Math.max(...pct)}%`) && Math.max(...pct) >= 200 && readFileSync(new URL('../APPSTORE.md', import.meta.url), 'utf8').includes('support.html#accessibility'),
+    `the support page's accessibility section, named as the Accessibility URL, says Text Size reaches ${Math.max(...pct)}% (Apple's Larger Text asks for 200%)`); }
 // The web app's address follows main: Deploy app runs on every push and publishes once Pages is on, saying so (not
 // failing) while it is off; the repository's name sets the address's case, as GitHub Pages paths are case-sensitive.
 { const wf = readFileSync(new URL('../.github/workflows/pages.yml', import.meta.url), 'utf8');

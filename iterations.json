@@ -1,6 +1,6 @@
 {
  "version": "0.1",
- "iteration": 211,
+ "iteration": 212,
  "log": [
   {
    "n": 1,
@@ -912,6 +912,11 @@
    "n": 211,
    "change": "Add to Home Screen from Safari, at the right address",
    "details": "So that Destello can be saved to the Home Screen from Safari: the repository's new name, Destello, sets the web app's address, https://ygg2hb2s5m-ai.github.io/Destello/ (GitHub Pages paths are case-sensitive, so every link in the app, the 33 App Store listings, the issue template and the docs now spells it so). The Deploy app workflow publishes the app, with its support, privacy and sources pages, on every push to main once Settings › Pages › Source: GitHub Actions is on; until then it builds, checks and says so instead of failing. In Safari on an iPhone or iPad, before the app is on the Home Screen, a card above the search says how to add it (Share, or ⋯ then Share on iOS 26, then Add to Home Screen; it then opens like an app and works offline): it appears after the phone question, goes once closed, and never shows on the Home Screen, in the App Store app or in the claude.ai preview; Settings › About keeps the same line. Both strings translated into the 32 languages with Apple's own labels where iOS has them, each checked by a second native-level reviewer. The screenshot tools keep the card out of the screenshots; README, FRAMEWORK and the support page give the address and the steps."
+  },
+  {
+   "n": 212,
+   "change": "Apple's December 2026 requirements, checked",
+   "details": "Apple's Submitting page and its iPhone Duo guide, read in December 2026, checked against the App Store package. From April 2027 apps must be built with the iOS 27 SDK and target iOS 15 or later: Destello builds with Xcode 27.1 and targets iOS 26, and a test keeps the target at iOS 15 or later. Apple's iPhone Duo checklist: the Swift shell uses none of the APIs it names (main-screen sizes, device or interface orientation, idiom, windows from the screen's bounds), which a test now guards; APPSTORE.md has a section on where Destello stands on each step, including the one model-based layout choice (the Duo's side column) and why. Accessibility Nutrition Labels: APPSTORE.md says which to tick (Larger Text, Text Size reaching 310%; Dark Interface; Differentiate Without Color Alone; Sufficient Contrast; Reduced Motion), that VoiceOver and Voice Control need a pass on the iPhone first, as Apple's criteria ask, and that captions and audio descriptions do not apply. The support page gains an Accessibility section, the URL the label links to; a test checks it and the 200% Apple asks for."
   }
  ]
 }

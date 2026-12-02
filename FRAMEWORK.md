@@ -310,6 +310,9 @@ choice visible, text that grows with the iPhone's Text Size.
 - [x] **M11** Audit every model's profile and steps against Apple's pages (done 29 Oct 2026: two verified rounds over
   the 17 models and the Camera app wording on iOS 26 and 27; the profiles held, six tips and steps were put right,
   and the Palette tab and the name Depth Control were checked and left as they are)
+- [x] **M12** Apple's submission requirements, read December 2026: the iOS 27 SDK and iOS 15 target from April 2027,
+  the iPhone Duo checklist and the Accessibility Nutrition Labels (APPSTORE.md; the tests guard the target, the Swift
+  shell's APIs and the accessibility page)
 - [ ] **M9** (later) SwiftUI port (§9)
 
 ## 7. Size
